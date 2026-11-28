@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 19:47:57 UTC",
+  "last_updated": "2026-11-28 20:19:59 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -337,6 +337,12 @@
     "total_sales": 1,
     "total_revenue_usd": 3.99,
     "products": [
+      {
+        "name": "SC Pulse Studio",
+        "sales": 0,
+        "revenue_usd": 0.0,
+        "price": "$14.99"
+      },
       {
         "name": "SC ROM & Disc Smith",
         "sales": 0,
@@ -984,11 +990,11 @@
           },
           {
             "name": "PulseStudio_Setup_v1.2.6.exe",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
@@ -1020,7 +1026,7 @@
           },
           {
             "name": "sc-pulse-studio_1.2.6_amd64.deb",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "sc-rom-disc-smith_1.2.6_amd64.deb",
@@ -1196,7 +1202,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 63
+            "download_count": 64
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2468,7 +2474,7 @@
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
@@ -3603,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 19:49:08 UTC"
+    "fetched": "2026-11-28 20:21:08 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
