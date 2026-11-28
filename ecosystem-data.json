@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 23:00:14 UTC",
+  "last_updated": "2026-11-28 23:32:02 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -990,7 +990,7 @@
           },
           {
             "name": "PulseStudio_Setup_v1.2.6.exe",
-            "download_count": 2
+            "download_count": 4
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
@@ -3609,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 23:01:25 UTC"
+    "fetched": "2026-11-28 23:33:13 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
