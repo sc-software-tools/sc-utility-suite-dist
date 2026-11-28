@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 21:23:58 UTC",
+  "last_updated": "2026-11-28 21:56:02 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -2514,11 +2514,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 1
           }
         ]
       },
@@ -2580,7 +2580,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 57
+            "download_count": 58
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3609,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 21:25:13 UTC"
+    "fetched": "2026-11-28 21:57:20 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
