@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 21:56:02 UTC",
+  "last_updated": "2026-11-28 22:28:12 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -2514,7 +2514,7 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
@@ -3609,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 21:57:20 UTC"
+    "fetched": "2026-11-28 22:29:28 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
