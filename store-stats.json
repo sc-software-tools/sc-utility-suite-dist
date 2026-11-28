@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 20:19:59 UTC",
+  "last_updated": "2026-11-28 20:51:56 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -926,11 +926,11 @@
         "assets": [
           {
             "name": "checksums_expansion_linux_v1.2.6.sha256",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "checksums_expansion_windows_v1.2.6.sha256",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
@@ -990,11 +990,11 @@
           },
           {
             "name": "PulseStudio_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 3
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
@@ -2474,7 +2474,7 @@
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
@@ -2514,7 +2514,7 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "update-manifest.json.sig",
@@ -3609,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 20:21:08 UTC"
+    "fetched": "2026-11-28 20:53:16 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
