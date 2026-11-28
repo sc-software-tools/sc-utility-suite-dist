@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 22:28:12 UTC",
+  "last_updated": "2026-11-28 23:00:14 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -926,11 +926,11 @@
         "assets": [
           {
             "name": "checksums_expansion_linux_v1.2.6.sha256",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "checksums_expansion_windows_v1.2.6.sha256",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
@@ -990,7 +990,7 @@
           },
           {
             "name": "PulseStudio_Setup_v1.2.6.exe",
-            "download_count": 5
+            "download_count": 2
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
@@ -2514,11 +2514,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 1
+            "download_count": 0
           }
         ]
       },
@@ -2580,7 +2580,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 58
+            "download_count": 59
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3609,7 +3609,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 22:29:28 UTC"
+    "fetched": "2026-11-28 23:01:25 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
