@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 17:40:04 UTC",
+  "last_updated": "2026-11-28 18:12:01 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -1264,7 +1264,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 64
+            "download_count": 65
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2412,7 +2412,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "FileFlow_v1.2.6_Portable.zip",
@@ -2468,11 +2468,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 2
+            "download_count": 3
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 1
+            "download_count": 2
           }
         ]
       },
@@ -3563,7 +3563,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 17:41:22 UTC"
+    "fetched": "2026-11-28 18:13:12 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
