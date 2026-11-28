@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 18:43:47 UTC",
+  "last_updated": "2026-11-28 19:15:50 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -920,11 +920,11 @@
         "assets": [
           {
             "name": "checksums_expansion_linux_v1.2.6.sha256",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "checksums_expansion_windows_v1.2.6.sha256",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
@@ -1008,7 +1008,7 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
@@ -3563,7 +3563,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 18:44:52 UTC"
+    "fetched": "2026-11-28 19:17:14 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
