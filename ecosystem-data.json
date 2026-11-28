@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 19:15:50 UTC",
+  "last_updated": "2026-11-28 19:47:57 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -920,99 +920,119 @@
         "assets": [
           {
             "name": "checksums_expansion_linux_v1.2.6.sha256",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "checksums_expansion_windows_v1.2.6.sha256",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "CreatorForge-1.2.6-x86_64.AppImage",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "CreatorForge_Setup_v1.2.6.exe",
-            "download_count": 8
+            "download_count": 0
           },
           {
             "name": "CreatorForge_v1.2.6_Portable.zip",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "FileFlow-1.2.6-linux-x64.tar.gz",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "FileFlow-1.2.6-x86_64.AppImage",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "FileFlow_Setup_v1.2.6.exe",
-            "download_count": 7
+            "download_count": 0
           },
           {
             "name": "FileFlow_v1.2.6_Portable.zip",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "PaperTrail-1.2.6-linux-x64.tar.gz",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "PaperTrail-1.2.6-x86_64.AppImage",
-            "download_count": 3
+            "download_count": 0
           },
           {
             "name": "PaperTrail_Setup_v1.2.6.exe",
-            "download_count": 7
+            "download_count": 0
           },
           {
             "name": "PaperTrail_v1.2.6_Portable.zip",
-            "download_count": 2
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.6-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.6-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_Setup_v1.2.6.exe",
+            "download_count": 1
+          },
+          {
+            "name": "PulseStudio_v1.2.6_Portable.zip",
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith-1.2.6-x86_64.AppImage",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.6.exe",
-            "download_count": 7
+            "download_count": 0
           },
           {
             "name": "RomDiscSmith_v1.2.6_Portable.zip",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "sc-creator-forge_1.2.6_amd64.deb",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "sc-file-flow_1.2.6_amd64.deb",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "sc-paper-trail_1.2.6_amd64.deb",
-            "download_count": 2
+            "download_count": 0
+          },
+          {
+            "name": "sc-pulse-studio_1.2.6_amd64.deb",
+            "download_count": 1
           },
           {
             "name": "sc-rom-disc-smith_1.2.6_amd64.deb",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "update-manifest.json",
-            "download_count": 2
+            "download_count": 0
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 1
+            "download_count": 0
           }
         ]
       },
@@ -2412,7 +2432,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.6.exe",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "FileFlow_v1.2.6_Portable.zip",
@@ -2428,10 +2448,26 @@
           },
           {
             "name": "PaperTrail_Setup_v1.2.6.exe",
-            "download_count": 1
+            "download_count": 0
           },
           {
             "name": "PaperTrail_v1.2.6_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.6-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.6-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_Setup_v1.2.6.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_v1.2.6_Portable.zip",
             "download_count": 0
           },
           {
@@ -2463,16 +2499,20 @@
             "download_count": 0
           },
           {
+            "name": "sc-pulse-studio_1.2.6_amd64.deb",
+            "download_count": 0
+          },
+          {
             "name": "sc-rom-disc-smith_1.2.6_amd64.deb",
             "download_count": 0
           },
           {
             "name": "update-manifest.json",
-            "download_count": 3
+            "download_count": 1
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 2
+            "download_count": 0
           }
         ]
       },
@@ -3563,7 +3603,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 19:17:14 UTC"
+    "fetched": "2026-11-28 19:49:08 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
