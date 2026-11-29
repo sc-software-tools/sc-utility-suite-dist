@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 16:17:33 UTC",
+  "last_updated": "2026-11-29 16:49:27 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 60,
@@ -84,6 +84,19 @@
     }
   ],
   "sales_history": [
+    {
+      "source": "Microsoft Store",
+      "app": "ROM & Disc Smith",
+      "product_id": "9NV49B669CKN",
+      "addon_name": "SC ROM & Disc Smith (app purchase)",
+      "addon_id": "",
+      "date": "2026-11-29",
+      "market": "Store",
+      "country": "Microsoft Store",
+      "quantity": 1,
+      "revenue_usd": 7.46,
+      "os": ""
+    },
     {
       "source": "Gumroad",
       "app": "HEIC Studio PRO - Lifetime License",
@@ -475,8 +488,8 @@
       "store_id": "9NV49B669CKN",
       "snap": "sc-rom-disc-smith",
       "gumroad_product": "SC ROM & Disc Smith",
-      "store_sales": 0,
-      "store_revenue_usd": 0.0,
+      "store_sales": 1,
+      "store_revenue_usd": 7.46,
       "store_installs": 2,
       "crashes": 0
     }
@@ -971,7 +984,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "CreatorForge_v1.2.6_Portable.zip",
@@ -987,7 +1000,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "FileFlow_v1.2.6_Portable.zip",
@@ -1003,7 +1016,7 @@
           },
           {
             "name": "PaperTrail_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "PaperTrail_v1.2.6_Portable.zip",
@@ -1019,7 +1032,7 @@
           },
           {
             "name": "PulseStudio_Setup_v1.2.6.exe",
-            "download_count": 4
+            "download_count": 5
           },
           {
             "name": "PulseStudio_v1.2.6_Portable.zip",
@@ -1035,7 +1048,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.6.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "RomDiscSmith_v1.2.6_Portable.zip",
@@ -2543,11 +2556,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 0
+            "download_count": 4
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 4
           }
         ]
       },
@@ -3638,7 +3651,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 16:18:41 UTC"
+    "fetched": "2026-11-29 16:50:44 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
