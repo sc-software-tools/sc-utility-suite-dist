@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 23:32:02 UTC",
+  "last_updated": "2026-11-29 00:03:52 UTC",
   "date_range": "all time to 2026-11-28",
   "summary": {
     "total_acquisitions": 57,
@@ -651,10 +651,6 @@
         "count": 0
       },
       {
-        "os": "rhel/10.3",
-        "count": 0
-      },
-      {
         "os": "rocky/10.3",
         "count": 0
       },
@@ -664,10 +660,6 @@
       },
       {
         "os": "ubuntu/11.26.10",
-        "count": 0
-      },
-      {
-        "os": "ubuntu/22.10",
         "count": 0
       },
       {
@@ -3609,7 +3601,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-28 23:33:13 UTC"
+    "fetched": "2026-11-29 00:05:04 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
