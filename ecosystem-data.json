@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 04:01:52 UTC",
+  "last_updated": "2026-11-29 04:33:38 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 57,
@@ -507,8 +507,8 @@
       {
         "name": "PDF Knife",
         "snap": "sc-pdf-knife",
-        "installs": 3,
-        "as_of": "2026-11-27"
+        "installs": 2,
+        "as_of": "2026-11-28"
       },
       {
         "name": "Screen Lens",
@@ -549,14 +549,14 @@
       {
         "name": "ROM & Disc Smith",
         "snap": "sc-rom-disc-smith",
-        "installs": 0,
-        "as_of": ""
+        "installs": 1,
+        "as_of": "2026-11-28"
       }
     ],
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 164
+        "count": 165
       },
       {
         "os": "ubuntu/24.04",
@@ -572,7 +572,7 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 11
+        "count": 10
       },
       {
         "os": "ubuntu/25.10",
@@ -706,7 +706,7 @@
       },
       {
         "code": "IN",
-        "count": 11
+        "count": 10
       },
       {
         "code": "NL",
@@ -717,12 +717,12 @@
         "count": 8
       },
       {
-        "code": "IT",
+        "code": "ES",
         "count": 8
       },
       {
-        "code": "ES",
-        "count": 7
+        "code": "IT",
+        "count": 8
       },
       {
         "code": "RU",
@@ -1314,7 +1314,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 65
+            "download_count": 66
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -3633,7 +3633,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 04:03:08 UTC"
+    "fetched": "2026-11-29 04:34:52 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
