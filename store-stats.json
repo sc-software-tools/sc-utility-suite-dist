@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29 16:49:27 UTC",
+  "last_updated": "2026-11-29 17:22:14 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
-    "total_acquisitions": 60,
+    "total_acquisitions": 61,
     "total_installs": 78,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 27,
+      "acquisitions": 28,
       "installs": 31,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -962,6 +962,128 @@
   },
   "github": {
     "releases": [
+      {
+        "tag_name": "expansion-v1.2.7",
+        "published_at": "2026-11-29T17:17:30Z",
+        "assets": [
+          {
+            "name": "checksums_expansion_linux_v1.2.7.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "checksums_expansion_windows_v1.2.7.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.7-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.7-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_Setup_v1.2.7.exe",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_v1.2.7_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.7-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.7-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_Setup_v1.2.7.exe",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_v1.2.7_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.7-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.7-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_Setup_v1.2.7.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_v1.2.7_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.7-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.7-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_Setup_v1.2.7.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_v1.2.7_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith-1.2.7-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith-1.2.7-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith_Setup_v1.2.7.exe",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith_v1.2.7_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "sc-creator-forge_1.2.7_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-file-flow_1.2.7_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-paper-trail_1.2.7_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-pulse-studio_1.2.7_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-rom-disc-smith_1.2.7_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json.sig",
+            "download_count": 0
+          }
+        ]
+      },
       {
         "tag_name": "expansion-v1.2.6",
         "published_at": "2026-11-23T13:49:50Z",
@@ -2447,120 +2569,120 @@
         "published_at": "2026-11-22T17:27:17Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.6.sha256",
+            "name": "checksums_expansion_linux_v1.2.7.sha256",
             "download_count": 0
           },
           {
-            "name": "checksums_expansion_windows_v1.2.6.sha256",
+            "name": "checksums_expansion_windows_v1.2.7.sha256",
             "download_count": 0
           },
           {
-            "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
+            "name": "CreatorForge-1.2.7-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "CreatorForge-1.2.6-x86_64.AppImage",
+            "name": "CreatorForge-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
-            "name": "CreatorForge_Setup_v1.2.6.exe",
+            "name": "CreatorForge_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
-            "name": "CreatorForge_v1.2.6_Portable.zip",
+            "name": "CreatorForge_v1.2.7_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "FileFlow-1.2.6-linux-x64.tar.gz",
+            "name": "FileFlow-1.2.7-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "FileFlow-1.2.6-x86_64.AppImage",
+            "name": "FileFlow-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
-            "name": "FileFlow_Setup_v1.2.6.exe",
+            "name": "FileFlow_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
-            "name": "FileFlow_v1.2.6_Portable.zip",
+            "name": "FileFlow_v1.2.7_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "PaperTrail-1.2.6-linux-x64.tar.gz",
+            "name": "PaperTrail-1.2.7-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "PaperTrail-1.2.6-x86_64.AppImage",
+            "name": "PaperTrail-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
-            "name": "PaperTrail_Setup_v1.2.6.exe",
+            "name": "PaperTrail_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
-            "name": "PaperTrail_v1.2.6_Portable.zip",
+            "name": "PaperTrail_v1.2.7_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "PulseStudio-1.2.6-linux-x64.tar.gz",
+            "name": "PulseStudio-1.2.7-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "PulseStudio-1.2.6-x86_64.AppImage",
+            "name": "PulseStudio-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
-            "name": "PulseStudio_Setup_v1.2.6.exe",
+            "name": "PulseStudio_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
-            "name": "PulseStudio_v1.2.6_Portable.zip",
+            "name": "PulseStudio_v1.2.7_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "RomDiscSmith-1.2.6-linux-x64.tar.gz",
+            "name": "RomDiscSmith-1.2.7-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "RomDiscSmith-1.2.6-x86_64.AppImage",
+            "name": "RomDiscSmith-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
-            "name": "RomDiscSmith_Setup_v1.2.6.exe",
+            "name": "RomDiscSmith_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
-            "name": "RomDiscSmith_v1.2.6_Portable.zip",
+            "name": "RomDiscSmith_v1.2.7_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "sc-creator-forge_1.2.6_amd64.deb",
+            "name": "sc-creator-forge_1.2.7_amd64.deb",
             "download_count": 0
           },
           {
-            "name": "sc-file-flow_1.2.6_amd64.deb",
+            "name": "sc-file-flow_1.2.7_amd64.deb",
             "download_count": 0
           },
           {
-            "name": "sc-paper-trail_1.2.6_amd64.deb",
+            "name": "sc-paper-trail_1.2.7_amd64.deb",
             "download_count": 0
           },
           {
-            "name": "sc-pulse-studio_1.2.6_amd64.deb",
+            "name": "sc-pulse-studio_1.2.7_amd64.deb",
             "download_count": 0
           },
           {
-            "name": "sc-rom-disc-smith_1.2.6_amd64.deb",
+            "name": "sc-rom-disc-smith_1.2.7_amd64.deb",
             "download_count": 0
           },
           {
             "name": "update-manifest.json",
-            "download_count": 4
+            "download_count": 0
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 4
+            "download_count": 0
           }
         ]
       },
@@ -3651,7 +3773,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 16:50:44 UTC"
+    "fetched": "2026-11-29 17:23:33 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -3804,12 +3926,12 @@
         "2026-11-28|TR|Windows 11": 1
       },
       "acquisitions": {
+        "2026-11-29": 4,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
-        "2026-11-28": 4,
-        "2026-11-29": 3
+        "2026-11-28": 4
       },
       "failures": {
         "?": 0
