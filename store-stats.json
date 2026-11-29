@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 20:36:16 UTC",
+  "last_updated": "2026-11-29 21:08:42 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 63,
@@ -1016,7 +1016,7 @@
           },
           {
             "name": "PaperTrail_Setup_v1.2.8.exe",
-            "download_count": 4
+            "download_count": 5
           },
           {
             "name": "PaperTrail_v1.2.8_Portable.zip",
@@ -1488,7 +1488,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 68
+            "download_count": 69
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -1576,7 +1576,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 69
+            "download_count": 70
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 20:37:43 UTC"
+    "fetched": "2026-11-29 21:09:47 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
