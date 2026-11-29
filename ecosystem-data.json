@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 07:13:20 UTC",
+  "last_updated": "2026-11-29 07:44:54 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 57,
@@ -538,7 +538,7 @@
         "name": "FileFlow",
         "snap": "sc-file-flow",
         "installs": 1,
-        "as_of": "2026-11-26"
+        "as_of": "2026-11-28"
       },
       {
         "name": "PaperTrail",
@@ -1226,7 +1226,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 65
+            "download_count": 66
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2604,7 +2604,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 60
+            "download_count": 61
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -2852,7 +2852,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
-            "download_count": 37
+            "download_count": 38
           },
           {
             "name": "HeicStudio_v1.2.0_Portable.zip",
@@ -3633,7 +3633,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 07:14:23 UTC"
+    "fetched": "2026-11-29 07:46:13 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
