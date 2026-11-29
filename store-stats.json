@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29 00:03:52 UTC",
-  "date_range": "all time to 2026-11-28",
+  "last_updated": "2026-11-29 00:50:01 UTC",
+  "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 57,
     "total_installs": 68,
@@ -1194,7 +1194,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 64
+            "download_count": 65
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2208,7 +2208,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 14
+            "download_count": 15
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -2216,7 +2216,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.2.exe",
-            "download_count": 15
+            "download_count": 16
           },
           {
             "name": "PaperTrail-1.2.2-linux-x64.tar.gz",
@@ -2232,7 +2232,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.2.exe",
-            "download_count": 14
+            "download_count": 15
           },
           {
             "name": "sc-creator-forge_1.2.2_amd64.deb",
@@ -2572,7 +2572,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 59
+            "download_count": 60
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -2588,7 +2588,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.2.exe",
-            "download_count": 14
+            "download_count": 15
           },
           {
             "name": "MediaTrim_v1.2.2_Portable.zip",
@@ -2604,7 +2604,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.2.exe",
-            "download_count": 16
+            "download_count": 17
           },
           {
             "name": "PdfKnife_v1.2.2_Portable.zip",
@@ -2652,7 +2652,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.2.exe",
-            "download_count": 12
+            "download_count": 13
           },
           {
             "name": "ScreenLens_v1.2.2_Portable.zip",
@@ -2660,7 +2660,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.2.exe",
-            "download_count": 10
+            "download_count": 11
           },
           {
             "name": "SC_Utility_Suite_v1.2.2_Portable.zip",
@@ -2980,7 +2980,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 64
+            "download_count": 65
           },
           {
             "name": "HeicStudio_v1.1.2_Portable.zip",
@@ -3601,7 +3601,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 00:05:04 UTC"
+    "fetched": "2026-11-29 00:51:16 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
