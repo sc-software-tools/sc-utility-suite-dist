@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-29 09:53:24 UTC",
+  "last_updated": "2026-11-29 10:25:52 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 58,
-    "total_installs": 68,
+    "total_installs": 78,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
     "total_inapp_revenue_usd": 4.42,
@@ -14,7 +14,7 @@
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
       "acquisitions": 13,
-      "installs": 22,
+      "installs": 24,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -59,7 +59,7 @@
       "name": "Screen Lens",
       "product_id": "9N7V2FVFL4BN",
       "acquisitions": 3,
-      "installs": 3,
+      "installs": 4,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -68,7 +68,7 @@
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
       "acquisitions": 25,
-      "installs": 24,
+      "installs": 31,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -115,13 +115,23 @@
   ],
   "markets": [
     {
+      "code": "US",
+      "country": "United States",
+      "count": 5
+    },
+    {
       "code": "PL",
       "country": "PL",
       "count": 5
     },
     {
-      "code": "US",
-      "country": "United States",
+      "code": "ID",
+      "country": "ID",
+      "count": 4
+    },
+    {
+      "code": "TR",
+      "country": "TR",
       "count": 4
     },
     {
@@ -130,18 +140,13 @@
       "count": 4
     },
     {
+      "code": "DE",
+      "country": "Germany",
+      "count": 4
+    },
+    {
       "code": "UA",
       "country": "UA",
-      "count": 3
-    },
-    {
-      "code": "ID",
-      "country": "ID",
-      "count": 3
-    },
-    {
-      "code": "TR",
-      "country": "TR",
       "count": 3
     },
     {
@@ -150,8 +155,13 @@
       "count": 3
     },
     {
-      "code": "DE",
-      "country": "Germany",
+      "code": "CA",
+      "country": "Canada",
+      "count": 3
+    },
+    {
+      "code": "IT",
+      "country": "Italy",
       "count": 3
     },
     {
@@ -175,6 +185,11 @@
       "count": 2
     },
     {
+      "code": "ES",
+      "country": "Spain",
+      "count": 2
+    },
+    {
       "code": "SE",
       "country": "SE",
       "count": 2
@@ -185,8 +200,8 @@
       "count": 2
     },
     {
-      "code": "IT",
-      "country": "Italy",
+      "code": "CO",
+      "country": "CO",
       "count": 2
     },
     {
@@ -217,11 +232,6 @@
     {
       "code": "BF",
       "country": "BF",
-      "count": 1
-    },
-    {
-      "code": "ES",
-      "country": "Spain",
       "count": 1
     },
     {
@@ -260,11 +270,6 @@
       "count": 1
     },
     {
-      "code": "CA",
-      "country": "Canada",
-      "count": 1
-    },
-    {
       "code": "AU",
       "country": "Australia",
       "count": 1
@@ -300,11 +305,6 @@
       "count": 1
     },
     {
-      "code": "CO",
-      "country": "CO",
-      "count": 1
-    },
-    {
       "code": "PE",
       "country": "PE",
       "count": 1
@@ -318,18 +318,23 @@
       "code": "TH",
       "country": "TH",
       "count": 1
+    },
+    {
+      "code": "IL",
+      "country": "IL",
+      "count": 1
     }
   ],
   "os_breakdown": [
     {
       "os": "Windows 11",
-      "count": 50,
-      "percent": 73.5
+      "count": 58,
+      "percent": 74.4
     },
     {
       "os": "Windows 10",
-      "count": 18,
-      "percent": 26.5
+      "count": 20,
+      "percent": 25.6
     }
   ],
   "gumroad": {
@@ -3633,7 +3638,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 09:54:43 UTC"
+    "fetched": "2026-11-29 10:27:04 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -3659,7 +3664,9 @@
         "2026-11-26|ID|Windows 10": 1,
         "2026-11-26|NL|Windows 11": 1,
         "2026-11-26|PL|Windows 10": 1,
-        "2026-11-27|SE|Windows 11": 1
+        "2026-11-27|SE|Windows 11": 1,
+        "2026-11-28|ES|Windows 11": 1,
+        "2026-11-28|US|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-12": 1,
@@ -3742,7 +3749,8 @@
       "installs": {
         "2026-11-18|MX|Windows 11": 1,
         "2026-11-20|IT|Windows 10": 1,
-        "2026-11-23|PK|Windows 11": 1
+        "2026-11-23|PK|Windows 11": 1,
+        "2026-11-28|ID|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-19": 1,
@@ -3774,7 +3782,13 @@
         "2026-11-27|SE|Windows 11": 1,
         "2026-11-27|TH|Windows 11": 1,
         "2026-11-27|TR|Windows 11": 1,
-        "2026-11-27|US|Windows 11": 2
+        "2026-11-27|US|Windows 11": 2,
+        "2026-11-28|CA|Windows 11": 2,
+        "2026-11-28|CO|Windows 10": 1,
+        "2026-11-28|DE|Windows 11": 1,
+        "2026-11-28|IL|Windows 11": 1,
+        "2026-11-28|IT|Windows 10": 1,
+        "2026-11-28|TR|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-29": 1,
