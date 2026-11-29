@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 01:54:03 UTC",
+  "last_updated": "2026-11-29 02:25:58 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 57,
@@ -1334,7 +1334,7 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 13
+            "download_count": 14
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
@@ -3621,7 +3621,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 01:55:21 UTC"
+    "fetched": "2026-11-29 02:26:57 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
