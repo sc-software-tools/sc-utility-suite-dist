@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 08:49:42 UTC",
+  "last_updated": "2026-11-29 09:21:36 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 58,
@@ -490,7 +490,7 @@
         "name": "Dup Scrub",
         "snap": "sc-dup-scrub",
         "installs": 10,
-        "as_of": "2026-11-27"
+        "as_of": "2026-11-28"
       },
       {
         "name": "HEIC Studio",
@@ -556,19 +556,19 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 169
+        "count": 168
       },
       {
         "os": "ubuntu/24.04",
-        "count": 62
-      },
-      {
-        "os": "zorin/18",
-        "count": 20
+        "count": 63
       },
       {
         "os": "ubuntu/26.10",
-        "count": 18
+        "count": 19
+      },
+      {
+        "os": "zorin/18",
+        "count": 19
       },
       {
         "os": "ubuntu/22.04",
@@ -686,11 +686,11 @@
       },
       {
         "code": "DE",
-        "count": 28
+        "count": 29
       },
       {
         "code": "BR",
-        "count": 18
+        "count": 17
       },
       {
         "code": "FR",
@@ -702,7 +702,7 @@
       },
       {
         "code": "GB",
-        "count": 11
+        "count": 10
       },
       {
         "code": "NL",
@@ -713,12 +713,12 @@
         "count": 9
       },
       {
-        "code": "AU",
+        "code": "ES",
         "count": 8
       },
       {
-        "code": "ES",
-        "count": 8
+        "code": "AU",
+        "count": 7
       },
       {
         "code": "IN",
@@ -733,11 +733,11 @@
         "count": 6
       },
       {
-        "code": "IR",
-        "count": 5
+        "code": "PL",
+        "count": 6
       },
       {
-        "code": "PL",
+        "code": "IR",
         "count": 5
       },
       {
@@ -858,6 +858,10 @@
       },
       {
         "code": "CY",
+        "count": 1
+      },
+      {
+        "code": "GR",
         "count": 1
       },
       {
@@ -3633,7 +3637,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 08:50:59 UTC"
+    "fetched": "2026-11-29 09:22:36 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -3777,12 +3781,12 @@
         "2026-11-27|US|Windows 11": 2
       },
       "acquisitions": {
-        "2026-11-29": 1,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
-        "2026-11-28": 4
+        "2026-11-28": 4,
+        "2026-11-29": 1
       },
       "failures": {
         "?": 0
