@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 19:30:33 UTC",
+  "last_updated": "2026-11-29 20:03:57 UTC",
   "date_range": "all time to 2026-11-29",
   "summary": {
     "total_acquisitions": 62,
@@ -963,19 +963,141 @@
   "github": {
     "releases": [
       {
+        "tag_name": "expansion-v1.2.8",
+        "published_at": "2026-11-29T20:03:06Z",
+        "assets": [
+          {
+            "name": "CreatorForge-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "checksums_expansion_linux_v1.2.8.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "checksums_expansion_windows_v1.2.8.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "RomDiscSmith_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "sc-creator-forge_1.2.8_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-file-flow_1.2.8_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-paper-trail_1.2.8_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-pulse-studio_1.2.8_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "sc-rom-disc-smith_1.2.8_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json.sig",
+            "download_count": 0
+          }
+        ]
+      },
+      {
         "tag_name": "expansion-v1.2.7",
         "published_at": "2026-11-29T17:17:30Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.7.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_expansion_windows_v1.2.7.sha256",
-            "download_count": 1
+            "name": "CreatorForge_Setup_v1.2.7.exe",
+            "download_count": 6
           },
           {
             "name": "CreatorForge-1.2.7-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_expansion_linux_v1.2.7.sha256",
             "download_count": 1
           },
           {
@@ -983,8 +1105,8 @@
             "download_count": 1
           },
           {
-            "name": "CreatorForge_Setup_v1.2.7.exe",
-            "download_count": 6
+            "name": "checksums_expansion_windows_v1.2.7.sha256",
+            "download_count": 1
           },
           {
             "name": "CreatorForge_v1.2.7_Portable.zip",
@@ -1089,24 +1211,24 @@
         "published_at": "2026-11-23T13:49:50Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.6.sha256",
-            "download_count": 1
-          },
-          {
             "name": "checksums_expansion_windows_v1.2.6.sha256",
             "download_count": 1
-          },
-          {
-            "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
-            "download_count": 0
           },
           {
             "name": "CreatorForge-1.2.6-x86_64.AppImage",
             "download_count": 0
           },
           {
+            "name": "checksums_expansion_linux_v1.2.6.sha256",
+            "download_count": 1
+          },
+          {
             "name": "CreatorForge_Setup_v1.2.6.exe",
             "download_count": 1
+          },
+          {
+            "name": "CreatorForge-1.2.6-linux-x64.tar.gz",
+            "download_count": 0
           },
           {
             "name": "CreatorForge_v1.2.6_Portable.zip",
@@ -1211,16 +1333,12 @@
         "published_at": "2026-11-23T08:54:51Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.5.sha256",
-            "download_count": 1
+            "name": "CreatorForge-1.2.5-linux-x64.tar.gz",
+            "download_count": 2
           },
           {
             "name": "checksums_expansion_windows_v1.2.5.sha256",
             "download_count": 1
-          },
-          {
-            "name": "CreatorForge-1.2.5-linux-x64.tar.gz",
-            "download_count": 2
           },
           {
             "name": "CreatorForge-1.2.5-x86_64.AppImage",
@@ -1229,6 +1347,10 @@
           {
             "name": "CreatorForge_Setup_v1.2.5.exe",
             "download_count": 7
+          },
+          {
+            "name": "checksums_expansion_linux_v1.2.5.sha256",
+            "download_count": 1
           },
           {
             "name": "CreatorForge_v1.2.5_Portable.zip",
@@ -1317,32 +1439,20 @@
             "download_count": 5
           },
           {
-            "name": "ArchiveUnpacker-1.2.7-x86_64.AppImage",
-            "download_count": 5
-          },
-          {
-            "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 14
-          },
-          {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
             "download_count": 3
           },
           {
-            "name": "checksums_appimage_v1.2.7.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_linux_v1.2.7.sha256",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_windows_v1.2.7.sha256",
-            "download_count": 3
+            "name": "ArchiveUnpacker-1.2.7-x86_64.AppImage",
+            "download_count": 5
           },
           {
             "name": "DupScrub-1.2.7-linux-x64.tar.gz",
             "download_count": 3
+          },
+          {
+            "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
+            "download_count": 14
           },
           {
             "name": "DupScrub-1.2.7-x86_64.AppImage",
@@ -1405,6 +1515,66 @@
             "download_count": 2
           },
           {
+            "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
+            "download_count": 69
+          },
+          {
+            "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.7-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.7.exe",
+            "download_count": 7
+          },
+          {
+            "name": "ScreenLens_v1.2.7_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.7-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.7-x86_64.AppImage",
+            "download_count": 5
+          },
+          {
+            "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
+            "download_count": 5
+          },
+          {
+            "name": "UsbFlasher-1.2.7-x86_64.AppImage",
+            "download_count": 6
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.7.exe",
+            "download_count": 14
+          },
+          {
+            "name": "UsbFlasher_v1.2.7_Portable.zip",
+            "download_count": 8
+          },
+          {
+            "name": "checksums_appimage_v1.2.7.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_linux_v1.2.7.sha256",
+            "download_count": 3
+          },
+          {
+            "name": "checksums_windows_v1.2.7.sha256",
+            "download_count": 3
+          },
+          {
             "name": "sc-archive-unpacker_1.2.7_amd64.deb",
             "download_count": 6
           },
@@ -1437,60 +1607,12 @@
             "download_count": 11
           },
           {
-            "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.7-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.7.exe",
-            "download_count": 7
-          },
-          {
-            "name": "ScreenLens_v1.2.7_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 69
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "SuiteHub-1.2.7-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.7-x86_64.AppImage",
-            "download_count": 5
-          },
-          {
             "name": "update-manifest.json",
             "download_count": 48
           },
           {
             "name": "update-manifest.json.sig",
             "download_count": 49
-          },
-          {
-            "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
-            "download_count": 5
-          },
-          {
-            "name": "UsbFlasher-1.2.7-x86_64.AppImage",
-            "download_count": 6
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 14
-          },
-          {
-            "name": "UsbFlasher_v1.2.7_Portable.zip",
-            "download_count": 8
           }
         ]
       },
@@ -1498,10 +1620,6 @@
         "tag_name": "suite-v1.2.6",
         "published_at": "2026-11-22T19:25:44Z",
         "assets": [
-          {
-            "name": "ArchiveUnpacker-1.2.6-linux-x64.tar.gz",
-            "download_count": 4
-          },
           {
             "name": "ArchiveUnpacker-1.2.6-x86_64.AppImage",
             "download_count": 2
@@ -1511,24 +1629,16 @@
             "download_count": 6
           },
           {
-            "name": "ArchiveUnpacker_v1.2.6_Portable.zip",
+            "name": "DupScrub-1.2.6-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ArchiveUnpacker-1.2.6-linux-x64.tar.gz",
             "download_count": 4
           },
           {
-            "name": "checksums_appimage_v1.2.6.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_linux_v1.2.6.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_windows_v1.2.6.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "DupScrub-1.2.6-linux-x64.tar.gz",
-            "download_count": 3
+            "name": "ArchiveUnpacker_v1.2.6_Portable.zip",
+            "download_count": 4
           },
           {
             "name": "DupScrub-1.2.6-x86_64.AppImage",
@@ -1591,6 +1701,66 @@
             "download_count": 2
           },
           {
+            "name": "SC_Utility_Suite_Setup_v1.2.6.exe",
+            "download_count": 7
+          },
+          {
+            "name": "SC_Utility_Suite_v1.2.6_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.6-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.6-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.6.exe",
+            "download_count": 6
+          },
+          {
+            "name": "ScreenLens_v1.2.6_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.6-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.6-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher-1.2.6-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher-1.2.6-x86_64.AppImage",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.6.exe",
+            "download_count": 5
+          },
+          {
+            "name": "UsbFlasher_v1.2.6_Portable.zip",
+            "download_count": 4
+          },
+          {
+            "name": "checksums_appimage_v1.2.6.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_linux_v1.2.6.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_windows_v1.2.6.sha256",
+            "download_count": 2
+          },
+          {
             "name": "sc-archive-unpacker_1.2.6_amd64.deb",
             "download_count": 2
           },
@@ -1623,60 +1793,12 @@
             "download_count": 2
           },
           {
-            "name": "ScreenLens-1.2.6-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.6-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.6.exe",
-            "download_count": 6
-          },
-          {
-            "name": "ScreenLens_v1.2.6_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.6.exe",
-            "download_count": 7
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.6_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.6-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.6-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
             "name": "update-manifest.json",
             "download_count": 7
           },
           {
             "name": "update-manifest.json.sig",
             "download_count": 6
-          },
-          {
-            "name": "UsbFlasher-1.2.6-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher-1.2.6-x86_64.AppImage",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.2.6.exe",
-            "download_count": 5
-          },
-          {
-            "name": "UsbFlasher_v1.2.6_Portable.zip",
-            "download_count": 4
           }
         ]
       },
@@ -1684,6 +1806,10 @@
         "tag_name": "suite-v1.2.5",
         "published_at": "2026-11-22T17:54:04Z",
         "assets": [
+          {
+            "name": "DupScrub-1.2.5-linux-x64.tar.gz",
+            "download_count": 3
+          },
           {
             "name": "ArchiveUnpacker-1.2.5-linux-x64.tar.gz",
             "download_count": 3
@@ -1693,28 +1819,12 @@
             "download_count": 2
           },
           {
-            "name": "ArchiveUnpacker_Setup_v1.2.5.exe",
-            "download_count": 6
-          },
-          {
             "name": "ArchiveUnpacker_v1.2.5_Portable.zip",
             "download_count": 2
           },
           {
-            "name": "checksums_appimage_v1.2.5.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_linux_v1.2.5.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_windows_v1.2.5.sha256",
-            "download_count": 3
-          },
-          {
-            "name": "DupScrub-1.2.5-linux-x64.tar.gz",
-            "download_count": 3
+            "name": "ArchiveUnpacker_Setup_v1.2.5.exe",
+            "download_count": 6
           },
           {
             "name": "DupScrub-1.2.5-x86_64.AppImage",
@@ -1777,6 +1887,66 @@
             "download_count": 2
           },
           {
+            "name": "SC_Utility_Suite_Setup_v1.2.5.exe",
+            "download_count": 7
+          },
+          {
+            "name": "SC_Utility_Suite_v1.2.5_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens-1.2.5-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.5-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.5.exe",
+            "download_count": 6
+          },
+          {
+            "name": "ScreenLens_v1.2.5_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "SuiteHub-1.2.5-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.5-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher-1.2.5-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher-1.2.5-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.5.exe",
+            "download_count": 5
+          },
+          {
+            "name": "UsbFlasher_v1.2.5_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_appimage_v1.2.5.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_linux_v1.2.5.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_windows_v1.2.5.sha256",
+            "download_count": 3
+          },
+          {
             "name": "sc-archive-unpacker_1.2.5_amd64.deb",
             "download_count": 2
           },
@@ -1809,60 +1979,12 @@
             "download_count": 2
           },
           {
-            "name": "ScreenLens-1.2.5-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.5-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.5.exe",
-            "download_count": 6
-          },
-          {
-            "name": "ScreenLens_v1.2.5_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.5.exe",
-            "download_count": 7
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.5_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "SuiteHub-1.2.5-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.5-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
             "name": "update-manifest.json",
             "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
             "download_count": 1
-          },
-          {
-            "name": "UsbFlasher-1.2.5-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher-1.2.5-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.2.5.exe",
-            "download_count": 5
-          },
-          {
-            "name": "UsbFlasher_v1.2.5_Portable.zip",
-            "download_count": 2
           }
         ]
       },
@@ -1875,32 +1997,20 @@
             "download_count": 3
           },
           {
-            "name": "ArchiveUnpacker-1.2.4-x86_64.AppImage",
-            "download_count": 2
+            "name": "ArchiveUnpacker_v1.2.4_Portable.zip",
+            "download_count": 3
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.4.exe",
             "download_count": 6
           },
           {
-            "name": "ArchiveUnpacker_v1.2.4_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_appimage_v1.2.4.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_linux_v1.2.4.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_windows_v1.2.4.sha256",
-            "download_count": 2
-          },
-          {
             "name": "DupScrub-1.2.4-linux-x64.tar.gz",
             "download_count": 3
+          },
+          {
+            "name": "ArchiveUnpacker-1.2.4-x86_64.AppImage",
+            "download_count": 2
           },
           {
             "name": "DupScrub-1.2.4-x86_64.AppImage",
@@ -1963,6 +2073,66 @@
             "download_count": 2
           },
           {
+            "name": "SC_Utility_Suite_Setup_v1.2.4.exe",
+            "download_count": 6
+          },
+          {
+            "name": "SC_Utility_Suite_v1.2.4_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens-1.2.4-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.4-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.4.exe",
+            "download_count": 5
+          },
+          {
+            "name": "ScreenLens_v1.2.4_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "SuiteHub-1.2.4-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "SuiteHub-1.2.4-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher-1.2.4-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher-1.2.4-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.4.exe",
+            "download_count": 6
+          },
+          {
+            "name": "UsbFlasher_v1.2.4_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_appimage_v1.2.4.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_linux_v1.2.4.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_windows_v1.2.4.sha256",
+            "download_count": 2
+          },
+          {
             "name": "sc-archive-unpacker_1.2.4_amd64.deb",
             "download_count": 2
           },
@@ -1993,54 +2163,6 @@
           {
             "name": "sc-usb-flasher_1.2.4_amd64.deb",
             "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.4-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.4-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.4.exe",
-            "download_count": 5
-          },
-          {
-            "name": "ScreenLens_v1.2.4_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.4.exe",
-            "download_count": 6
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.4_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "SuiteHub-1.2.4-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.4-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "UsbFlasher-1.2.4-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher-1.2.4-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.2.4.exe",
-            "download_count": 6
-          },
-          {
-            "name": "UsbFlasher_v1.2.4_Portable.zip",
-            "download_count": 2
           }
         ]
       },
@@ -2057,28 +2179,16 @@
             "download_count": 1
           },
           {
-            "name": "ArchiveUnpacker_Setup_v1.2.3.exe",
-            "download_count": 4
-          },
-          {
             "name": "ArchiveUnpacker_v1.2.3_Portable.zip",
             "download_count": 1
           },
           {
-            "name": "checksums_appimage_v1.2.3.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_linux_v1.2.3.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_windows_v1.2.3.sha256",
-            "download_count": 2
-          },
-          {
             "name": "DupScrub-1.2.3-linux-x64.tar.gz",
             "download_count": 2
+          },
+          {
+            "name": "ArchiveUnpacker_Setup_v1.2.3.exe",
+            "download_count": 4
           },
           {
             "name": "DupScrub-1.2.3-x86_64.AppImage",
@@ -2141,6 +2251,66 @@
             "download_count": 1
           },
           {
+            "name": "SC_Utility_Suite_v1.2.3_Portable.zip",
+            "download_count": 1
+          },
+          {
+            "name": "SC_Utility_Suite_Setup_v1.2.3.exe",
+            "download_count": 7
+          },
+          {
+            "name": "ScreenLens-1.2.3-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens-1.2.3-x86_64.AppImage",
+            "download_count": 1
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.3.exe",
+            "download_count": 5
+          },
+          {
+            "name": "ScreenLens_v1.2.3_Portable.zip",
+            "download_count": 1
+          },
+          {
+            "name": "SuiteHub-1.2.3-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "SuiteHub-1.2.3-x86_64.AppImage",
+            "download_count": 1
+          },
+          {
+            "name": "UsbFlasher-1.2.3-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher-1.2.3-x86_64.AppImage",
+            "download_count": 1
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.3.exe",
+            "download_count": 4
+          },
+          {
+            "name": "UsbFlasher_v1.2.3_Portable.zip",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_appimage_v1.2.3.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_linux_v1.2.3.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_windows_v1.2.3.sha256",
+            "download_count": 2
+          },
+          {
             "name": "sc-archive-unpacker_1.2.3_amd64.deb",
             "download_count": 1
           },
@@ -2171,54 +2341,6 @@
           {
             "name": "sc-usb-flasher_1.2.3_amd64.deb",
             "download_count": 1
-          },
-          {
-            "name": "ScreenLens-1.2.3-linux-x64.tar.gz",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens-1.2.3-x86_64.AppImage",
-            "download_count": 1
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.3.exe",
-            "download_count": 5
-          },
-          {
-            "name": "ScreenLens_v1.2.3_Portable.zip",
-            "download_count": 1
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.3.exe",
-            "download_count": 7
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.3_Portable.zip",
-            "download_count": 1
-          },
-          {
-            "name": "SuiteHub-1.2.3-linux-x64.tar.gz",
-            "download_count": 2
-          },
-          {
-            "name": "SuiteHub-1.2.3-x86_64.AppImage",
-            "download_count": 1
-          },
-          {
-            "name": "UsbFlasher-1.2.3-linux-x64.tar.gz",
-            "download_count": 2
-          },
-          {
-            "name": "UsbFlasher-1.2.3-x86_64.AppImage",
-            "download_count": 1
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.2.3.exe",
-            "download_count": 4
-          },
-          {
-            "name": "UsbFlasher_v1.2.3_Portable.zip",
-            "download_count": 1
           }
         ]
       },
@@ -2231,10 +2353,6 @@
             "download_count": 1
           },
           {
-            "name": "checksums_expansion_windows_v1.2.4.sha256",
-            "download_count": 1
-          },
-          {
             "name": "CreatorForge-1.2.4-linux-x64.tar.gz",
             "download_count": 1
           },
@@ -2244,6 +2362,10 @@
           },
           {
             "name": "FileFlow-1.2.4-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_expansion_windows_v1.2.4.sha256",
             "download_count": 1
           },
           {
@@ -2301,19 +2423,19 @@
             "download_count": 1
           },
           {
-            "name": "checksums_expansion_windows_v1.2.3.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "CreatorForge-1.2.3-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
             "name": "CreatorForge_Setup_v1.2.3.exe",
             "download_count": 6
           },
           {
+            "name": "checksums_expansion_windows_v1.2.3.sha256",
+            "download_count": 1
+          },
+          {
             "name": "FileFlow-1.2.3-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "CreatorForge-1.2.3-linux-x64.tar.gz",
             "download_count": 1
           },
           {
@@ -2367,15 +2489,15 @@
         "published_at": "2026-11-22T18:36:52Z",
         "assets": [
           {
+            "name": "CreatorForge-1.2.2-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
             "name": "checksums_expansion_linux_v1.2.2.sha256",
             "download_count": 1
           },
           {
-            "name": "checksums_expansion_windows_v1.2.2.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "CreatorForge-1.2.2-linux-x64.tar.gz",
+            "name": "FileFlow-1.2.2-linux-x64.tar.gz",
             "download_count": 1
           },
           {
@@ -2383,7 +2505,7 @@
             "download_count": 15
           },
           {
-            "name": "FileFlow-1.2.2-linux-x64.tar.gz",
+            "name": "checksums_expansion_windows_v1.2.2.sha256",
             "download_count": 1
           },
           {
@@ -2437,11 +2559,7 @@
         "published_at": "2026-11-22T17:27:15Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.1.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_expansion_windows_v1.2.1.sha256",
+            "name": "FileFlow-1.2.1-linux-x64.tar.gz",
             "download_count": 1
           },
           {
@@ -2449,11 +2567,15 @@
             "download_count": 1
           },
           {
+            "name": "checksums_expansion_windows_v1.2.1.sha256",
+            "download_count": 1
+          },
+          {
             "name": "CreatorForge_Setup_v1.2.1.exe",
             "download_count": 5
           },
           {
-            "name": "FileFlow-1.2.1-linux-x64.tar.gz",
+            "name": "checksums_expansion_linux_v1.2.1.sha256",
             "download_count": 1
           },
           {
@@ -2507,51 +2629,27 @@
         "published_at": "2026-11-22T14:55:49Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.0.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_expansion_windows_v1.2.0.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "CreatorForge-1.2.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "CreatorForge_Setup_v1.2.0.exe",
-            "download_count": 7
-          },
-          {
-            "name": "FileFlow-1.2.0-linux-x64.tar.gz",
-            "download_count": 2
+            "name": "PaperTrail_Setup_v1.2.0.exe",
+            "download_count": 6
           },
           {
             "name": "FileFlow_Setup_v1.2.0.exe",
             "download_count": 6
           },
           {
-            "name": "PaperTrail-1.2.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "PaperTrail_Setup_v1.2.0.exe",
-            "download_count": 6
-          },
-          {
-            "name": "RomDiscSmith-1.2.0-linux-x64.tar.gz",
-            "download_count": 1
+            "name": "CreatorForge_Setup_v1.2.0.exe",
+            "download_count": 7
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.0.exe",
             "download_count": 7
           },
           {
-            "name": "sc-creator-forge_1.2.0_amd64.deb",
+            "name": "checksums_expansion_windows_v1.2.0.sha256",
             "download_count": 1
           },
           {
-            "name": "sc-file-flow_1.2.0_amd64.deb",
+            "name": "sc-rom-disc-smith_1.2.0_amd64.deb",
             "download_count": 1
           },
           {
@@ -2559,7 +2657,31 @@
             "download_count": 1
           },
           {
-            "name": "sc-rom-disc-smith_1.2.0_amd64.deb",
+            "name": "sc-file-flow_1.2.0_amd64.deb",
+            "download_count": 1
+          },
+          {
+            "name": "CreatorForge-1.2.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "sc-creator-forge_1.2.0_amd64.deb",
+            "download_count": 1
+          },
+          {
+            "name": "FileFlow-1.2.0-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "PaperTrail-1.2.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "checksums_expansion_linux_v1.2.0.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "RomDiscSmith-1.2.0-linux-x64.tar.gz",
             "download_count": 1
           }
         ]
@@ -2569,11 +2691,7 @@
         "published_at": "2026-11-22T17:27:17Z",
         "assets": [
           {
-            "name": "checksums_expansion_linux_v1.2.7.sha256",
-            "download_count": 0
-          },
-          {
-            "name": "checksums_expansion_windows_v1.2.7.sha256",
+            "name": "CreatorForge_Setup_v1.2.7.exe",
             "download_count": 0
           },
           {
@@ -2581,11 +2699,15 @@
             "download_count": 0
           },
           {
-            "name": "CreatorForge-1.2.7-x86_64.AppImage",
+            "name": "checksums_expansion_windows_v1.2.7.sha256",
             "download_count": 0
           },
           {
-            "name": "CreatorForge_Setup_v1.2.7.exe",
+            "name": "checksums_expansion_linux_v1.2.7.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.7-x86_64.AppImage",
             "download_count": 0
           },
           {
@@ -2683,6 +2805,70 @@
           {
             "name": "update-manifest.json.sig",
             "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "checksums_expansion_linux_v1.2.8.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "checksums_expansion_windows_v1.2.8.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "CreatorForge_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "FileFlow_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail-1.2.8-x86_64.AppImage",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_Setup_v1.2.8.exe",
+            "download_count": 0
+          },
+          {
+            "name": "PaperTrail_v1.2.8_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.8-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseStudio-1.2.8-x86_64.AppImage",
+            "download_count": 0
           }
         ]
       },
@@ -2691,44 +2877,24 @@
         "published_at": "2026-11-21T17:27:50Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.2.2-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ArchiveUnpacker-1.2.2-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
             "name": "ArchiveUnpacker_Setup_v1.2.2.exe",
             "download_count": 10
           },
           {
-            "name": "ArchiveUnpacker_v1.2.2_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_appimage_v1.2.2.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_linux_v1.2.2.sha256",
-            "download_count": 4
-          },
-          {
-            "name": "checksums_windows_v1.2.2.sha256",
-            "download_count": 4
+            "name": "DupScrub_Setup_v1.2.2.exe",
+            "download_count": 10
           },
           {
             "name": "DupScrub-1.2.2-linux-x64.tar.gz",
             "download_count": 3
           },
           {
-            "name": "DupScrub-1.2.2-x86_64.AppImage",
-            "download_count": 2
+            "name": "ArchiveUnpacker-1.2.2-linux-x64.tar.gz",
+            "download_count": 3
           },
           {
-            "name": "DupScrub_Setup_v1.2.2.exe",
-            "download_count": 10
+            "name": "ArchiveUnpacker_v1.2.2_Portable.zip",
+            "download_count": 3
           },
           {
             "name": "DupScrub_v1.2.2_Portable.zip",
@@ -2737,10 +2903,6 @@
           {
             "name": "HeicStudio-1.2.2-linux-x64.tar.gz",
             "download_count": 4
-          },
-          {
-            "name": "HeicStudio-1.2.2-x86_64.AppImage",
-            "download_count": 2
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
@@ -2755,10 +2917,6 @@
             "download_count": 3
           },
           {
-            "name": "MediaTrim-1.2.2-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
             "name": "MediaTrim_Setup_v1.2.2.exe",
             "download_count": 15
           },
@@ -2771,16 +2929,56 @@
             "download_count": 3
           },
           {
-            "name": "PdfKnife-1.2.2-x86_64.AppImage",
-            "download_count": 2
-          },
-          {
             "name": "PdfKnife_Setup_v1.2.2.exe",
             "download_count": 17
           },
           {
             "name": "PdfKnife_v1.2.2_Portable.zip",
             "download_count": 16
+          },
+          {
+            "name": "SC_Utility_Suite_Setup_v1.2.2.exe",
+            "download_count": 11
+          },
+          {
+            "name": "SC_Utility_Suite_v1.2.2_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.2-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.2.exe",
+            "download_count": 13
+          },
+          {
+            "name": "ScreenLens_v1.2.2_Portable.zip",
+            "download_count": 36
+          },
+          {
+            "name": "SuiteHub-1.2.2-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher-1.2.2-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.2.2.exe",
+            "download_count": 10
+          },
+          {
+            "name": "UsbFlasher_v1.2.2_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "checksums_linux_v1.2.2.sha256",
+            "download_count": 4
+          },
+          {
+            "name": "checksums_windows_v1.2.2.sha256",
+            "download_count": 4
           },
           {
             "name": "sc-archive-unpacker_1.2.2_amd64.deb",
@@ -2815,39 +3013,31 @@
             "download_count": 6
           },
           {
-            "name": "ScreenLens-1.2.2-linux-x64.tar.gz",
-            "download_count": 3
+            "name": "HeicStudio-1.2.2-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "DupScrub-1.2.2-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "MediaTrim-1.2.2-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "PdfKnife-1.2.2-x86_64.AppImage",
+            "download_count": 2
+          },
+          {
+            "name": "ArchiveUnpacker-1.2.2-x86_64.AppImage",
+            "download_count": 2
           },
           {
             "name": "ScreenLens-1.2.2-x86_64.AppImage",
             "download_count": 2
           },
           {
-            "name": "ScreenLens_Setup_v1.2.2.exe",
-            "download_count": 13
-          },
-          {
-            "name": "ScreenLens_v1.2.2_Portable.zip",
-            "download_count": 36
-          },
-          {
-            "name": "SC_Utility_Suite_Setup_v1.2.2.exe",
-            "download_count": 11
-          },
-          {
-            "name": "SC_Utility_Suite_v1.2.2_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "SuiteHub-1.2.2-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
             "name": "SuiteHub-1.2.2-x86_64.AppImage",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher-1.2.2-linux-x64.tar.gz",
             "download_count": 3
           },
           {
@@ -2855,12 +3045,8 @@
             "download_count": 4
           },
           {
-            "name": "UsbFlasher_Setup_v1.2.2.exe",
-            "download_count": 10
-          },
-          {
-            "name": "UsbFlasher_v1.2.2_Portable.zip",
-            "download_count": 3
+            "name": "checksums_appimage_v1.2.2.sha256",
+            "download_count": 2
           }
         ]
       },
@@ -2869,16 +3055,32 @@
         "published_at": "2026-11-21T09:25:33Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.2.1-linux-x64.tar.gz",
+            "name": "sc-archive-unpacker_1.2.1_amd64.deb",
             "download_count": 3
           },
           {
-            "name": "checksums_linux_v1.2.1.sha256",
-            "download_count": 1
+            "name": "sc-heic-studio_1.2.1_amd64.deb",
+            "download_count": 3
           },
           {
-            "name": "checksums_windows_v1.2.1.sha256",
-            "download_count": 2
+            "name": "sc-pdf-knife_1.2.1_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-dup-scrub_1.2.1_amd64.deb",
+            "download_count": 4
+          },
+          {
+            "name": "sc-media-trim_1.2.1_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-screen-lens_1.2.1_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "ArchiveUnpacker-1.2.1-linux-x64.tar.gz",
+            "download_count": 3
           },
           {
             "name": "DupScrub-1.2.1-linux-x64.tar.gz",
@@ -2893,47 +3095,19 @@
             "download_count": 3
           },
           {
+            "name": "PdfKnife-1.2.1-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.1-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
             "name": "MediaTrim_Setup_v1.2.1.exe",
             "download_count": 5
           },
           {
             "name": "MediaTrim_v1.2.1_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "PdfKnife-1.2.1-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "sc-archive-unpacker_1.2.1_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-dup-scrub_1.2.1_amd64.deb",
-            "download_count": 4
-          },
-          {
-            "name": "sc-heic-studio_1.2.1_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-media-trim_1.2.1_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-pdf-knife_1.2.1_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-screen-lens_1.2.1_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-suite-hub_1.2.1_amd64.deb",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens-1.2.1-linux-x64.tar.gz",
             "download_count": 3
           },
           {
@@ -2945,8 +3119,20 @@
             "download_count": 1
           },
           {
+            "name": "checksums_windows_v1.2.1.sha256",
+            "download_count": 2
+          },
+          {
             "name": "SuiteHub-1.2.1-linux-x64.tar.gz",
             "download_count": 3
+          },
+          {
+            "name": "sc-suite-hub_1.2.1_amd64.deb",
+            "download_count": 2
+          },
+          {
+            "name": "checksums_linux_v1.2.1.sha256",
+            "download_count": 1
           }
         ]
       },
@@ -2955,104 +3141,48 @@
         "published_at": "2026-11-20T23:24:13Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
             "name": "ArchiveUnpacker_Setup_v1.2.0.exe",
             "download_count": 6
-          },
-          {
-            "name": "ArchiveUnpacker_v1.2.0_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_linux_v1.2.0.sha256",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_windows_v1.2.0.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "DupScrub-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
           },
           {
             "name": "DupScrub_Setup_v1.2.0.exe",
             "download_count": 6
           },
           {
-            "name": "DupScrub_v1.2.0_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "HeicStudio-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
+            "name": "PdfKnife_Setup_v1.2.0.exe",
+            "download_count": 5
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
             "download_count": 38
           },
           {
-            "name": "HeicStudio_v1.2.0_Portable.zip",
+            "name": "MediaTrim_Setup_v1.2.0.exe",
+            "download_count": 5
+          },
+          {
+            "name": "ScreenLens_Setup_v1.2.0.exe",
+            "download_count": 5
+          },
+          {
+            "name": "ArchiveUnpacker_v1.2.0_Portable.zip",
             "download_count": 2
           },
           {
-            "name": "MediaTrim-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
+            "name": "DupScrub_v1.2.0_Portable.zip",
+            "download_count": 2
           },
           {
-            "name": "MediaTrim_Setup_v1.2.0.exe",
-            "download_count": 5
+            "name": "HeicStudio_v1.2.0_Portable.zip",
+            "download_count": 2
           },
           {
             "name": "MediaTrim_v1.2.0_Portable.zip",
             "download_count": 2
           },
           {
-            "name": "PdfKnife-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "PdfKnife_Setup_v1.2.0.exe",
-            "download_count": 5
-          },
-          {
             "name": "PdfKnife_v1.2.0_Portable.zip",
             "download_count": 2
-          },
-          {
-            "name": "sc-archive-unpacker_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-dup-scrub_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-heic-studio_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-media-trim_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-pdf-knife_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "sc-screen-lens_1.2.0_amd64.deb",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens-1.2.0-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "ScreenLens_Setup_v1.2.0.exe",
-            "download_count": 5
           },
           {
             "name": "ScreenLens_v1.2.0_Portable.zip",
@@ -3065,6 +3195,62 @@
           {
             "name": "SC_Utility_Suite_v1.2.0_Portable.zip",
             "download_count": 1
+          },
+          {
+            "name": "checksums_windows_v1.2.0.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "sc-heic-studio_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-archive-unpacker_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-pdf-knife_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-media-trim_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-dup-scrub_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "sc-screen-lens_1.2.0_amd64.deb",
+            "download_count": 3
+          },
+          {
+            "name": "ArchiveUnpacker-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "DupScrub-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "HeicStudio-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "MediaTrim-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "PdfKnife-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens-1.2.0-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "checksums_linux_v1.2.0.sha256",
+            "download_count": 2
           }
         ]
       },
@@ -3073,11 +3259,11 @@
         "published_at": "2026-11-20T07:28:44Z",
         "assets": [
           {
-            "name": "magick-native-2026.1101.825-corresponding-source.zip",
+            "name": "SHA256SUMS",
             "download_count": 2
           },
           {
-            "name": "SHA256SUMS",
+            "name": "magick-native-2026.1101.825-corresponding-source.zip",
             "download_count": 2
           }
         ]
@@ -3087,11 +3273,11 @@
         "published_at": "2026-11-20T07:24:43Z",
         "assets": [
           {
-            "name": "ffmpeg-sc-lgpl-android2-corresponding-source.zip",
+            "name": "SHA256SUMS",
             "download_count": 2
           },
           {
-            "name": "SHA256SUMS",
+            "name": "ffmpeg-sc-lgpl-android2-corresponding-source.zip",
             "download_count": 2
           }
         ]
@@ -3115,71 +3301,35 @@
         "published_at": "2026-11-17T13:43:59Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.1.2-linux-x64.tar.gz",
-            "download_count": 9
-          },
-          {
-            "name": "ArchiveUnpacker_Setup_v1.1.2.exe",
-            "download_count": 9
-          },
-          {
-            "name": "ArchiveUnpacker_v1.1.2_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_linux_v1.1.2.sha256",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_windows_v1.1.2.sha256",
-            "download_count": 3
-          },
-          {
-            "name": "DupScrub-1.1.2-linux-x64.tar.gz",
-            "download_count": 8
-          },
-          {
-            "name": "DupScrub_Setup_v1.1.2.exe",
-            "download_count": 8
-          },
-          {
-            "name": "DupScrub_v1.1.2_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "HeicStudio-1.1.2-linux-x64.tar.gz",
-            "download_count": 9
-          },
-          {
-            "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 66
-          },
-          {
-            "name": "HeicStudio_v1.1.2_Portable.zip",
-            "download_count": 3
-          },
-          {
             "name": "MediaTrim-1.1.2-linux-x64.tar.gz",
             "download_count": 10
-          },
-          {
-            "name": "MediaTrim_Setup_v1.1.2.exe",
-            "download_count": 9
-          },
-          {
-            "name": "MediaTrim_v1.1.2_Portable.zip",
-            "download_count": 6
           },
           {
             "name": "PdfKnife-1.1.2-linux-x64.tar.gz",
             "download_count": 8
           },
           {
-            "name": "PdfKnife_Setup_v1.1.2.exe",
-            "download_count": 7
+            "name": "ArchiveUnpacker-1.1.2-linux-x64.tar.gz",
+            "download_count": 9
           },
           {
-            "name": "PdfKnife_v1.1.2_Portable.zip",
+            "name": "DupScrub-1.1.2-linux-x64.tar.gz",
+            "download_count": 8
+          },
+          {
+            "name": "HeicStudio-1.1.2-linux-x64.tar.gz",
+            "download_count": 9
+          },
+          {
+            "name": "ScreenLens-1.1.2-linux-x64.tar.gz",
+            "download_count": 8
+          },
+          {
+            "name": "UsbFlasher-1.1.2-linux-x64.tar.gz",
+            "download_count": 8
+          },
+          {
+            "name": "checksums_linux_v1.1.2.sha256",
             "download_count": 3
           },
           {
@@ -3211,15 +3361,43 @@
             "download_count": 5
           },
           {
-            "name": "ScreenLens-1.1.2-linux-x64.tar.gz",
+            "name": "ArchiveUnpacker_Setup_v1.1.2.exe",
+            "download_count": 9
+          },
+          {
+            "name": "ArchiveUnpacker_v1.1.2_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "DupScrub_Setup_v1.1.2.exe",
             "download_count": 8
           },
           {
-            "name": "ScreenLens_Setup_v1.1.2.exe",
-            "download_count": 8
+            "name": "DupScrub_v1.1.2_Portable.zip",
+            "download_count": 3
           },
           {
-            "name": "ScreenLens_v1.1.2_Portable.zip",
+            "name": "HeicStudio_Setup_v1.1.2.exe",
+            "download_count": 66
+          },
+          {
+            "name": "HeicStudio_v1.1.2_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "MediaTrim_Setup_v1.1.2.exe",
+            "download_count": 9
+          },
+          {
+            "name": "MediaTrim_v1.1.2_Portable.zip",
+            "download_count": 6
+          },
+          {
+            "name": "PdfKnife_Setup_v1.1.2.exe",
+            "download_count": 7
+          },
+          {
+            "name": "PdfKnife_v1.1.2_Portable.zip",
             "download_count": 3
           },
           {
@@ -3231,8 +3409,12 @@
             "download_count": 3
           },
           {
-            "name": "UsbFlasher-1.1.2-linux-x64.tar.gz",
+            "name": "ScreenLens_Setup_v1.1.2.exe",
             "download_count": 8
+          },
+          {
+            "name": "ScreenLens_v1.1.2_Portable.zip",
+            "download_count": 3
           },
           {
             "name": "UsbFlasher_Setup_v1.1.2.exe",
@@ -3241,6 +3423,10 @@
           {
             "name": "UsbFlasher_v1.1.2_Portable.zip",
             "download_count": 5
+          },
+          {
+            "name": "checksums_windows_v1.1.2.sha256",
+            "download_count": 3
           }
         ]
       },
@@ -3249,7 +3435,7 @@
         "published_at": "2026-11-16T17:36:27Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.1.1-linux-x64.tar.gz",
+            "name": "PdfKnife_Setup_v1.1.1.exe",
             "download_count": 2
           },
           {
@@ -3257,19 +3443,7 @@
             "download_count": 2
           },
           {
-            "name": "ArchiveUnpacker_v1.1.1_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "checksums_linux_v1.1.1.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_windows_v1.1.1.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "DupScrub-1.1.1-linux-x64.tar.gz",
+            "name": "HeicStudio_Setup_v1.1.1.exe",
             "download_count": 2
           },
           {
@@ -3277,44 +3451,56 @@
             "download_count": 2
           },
           {
+            "name": "MediaTrim_Setup_v1.1.1.exe",
+            "download_count": 2
+          },
+          {
+            "name": "SC_Utility_Suite_AllInOne_Setup_v1.1.1.exe",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_Setup_v1.1.1.exe",
+            "download_count": 2
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.1.1.exe",
+            "download_count": 4
+          },
+          {
+            "name": "ArchiveUnpacker_v1.1.1_Portable.zip",
+            "download_count": 3
+          },
+          {
             "name": "DupScrub_v1.1.1_Portable.zip",
             "download_count": 3
-          },
-          {
-            "name": "HeicStudio-1.1.1-linux-x64.tar.gz",
-            "download_count": 3
-          },
-          {
-            "name": "HeicStudio_Setup_v1.1.1.exe",
-            "download_count": 2
           },
           {
             "name": "HeicStudio_v1.1.1_Portable.zip",
             "download_count": 3
           },
           {
-            "name": "MediaTrim-1.1.1-linux-x64.tar.gz",
-            "download_count": 2
-          },
-          {
-            "name": "MediaTrim_Setup_v1.1.1.exe",
-            "download_count": 2
-          },
-          {
             "name": "MediaTrim_v1.1.1_Portable.zip",
             "download_count": 3
           },
           {
-            "name": "PdfKnife-1.1.1-linux-x64.tar.gz",
-            "download_count": 2
-          },
-          {
-            "name": "PdfKnife_Setup_v1.1.1.exe",
-            "download_count": 2
-          },
-          {
             "name": "PdfKnife_v1.1.1_Portable.zip",
             "download_count": 3
+          },
+          {
+            "name": "SC_Utility_Suite_AllInOne_v1.1.1_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "ScreenLens_v1.1.1_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "UsbFlasher_v1.1.1_Portable.zip",
+            "download_count": 6
+          },
+          {
+            "name": "checksums_windows_v1.1.1.sha256",
+            "download_count": 1
           },
           {
             "name": "sc-archive-unpacker_1.1.1_amd64.deb",
@@ -3345,36 +3531,36 @@
             "download_count": 2
           },
           {
+            "name": "ArchiveUnpacker-1.1.1-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "DupScrub-1.1.1-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "HeicStudio-1.1.1-linux-x64.tar.gz",
+            "download_count": 3
+          },
+          {
+            "name": "MediaTrim-1.1.1-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
+            "name": "PdfKnife-1.1.1-linux-x64.tar.gz",
+            "download_count": 2
+          },
+          {
             "name": "ScreenLens-1.1.1-linux-x64.tar.gz",
             "download_count": 2
-          },
-          {
-            "name": "ScreenLens_Setup_v1.1.1.exe",
-            "download_count": 2
-          },
-          {
-            "name": "ScreenLens_v1.1.1_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "SC_Utility_Suite_AllInOne_Setup_v1.1.1.exe",
-            "download_count": 2
-          },
-          {
-            "name": "SC_Utility_Suite_AllInOne_v1.1.1_Portable.zip",
-            "download_count": 3
           },
           {
             "name": "UsbFlasher-1.1.1-linux-x64.tar.gz",
             "download_count": 2
           },
           {
-            "name": "UsbFlasher_Setup_v1.1.1.exe",
-            "download_count": 4
-          },
-          {
-            "name": "UsbFlasher_v1.1.1_Portable.zip",
-            "download_count": 6
+            "name": "checksums_linux_v1.1.1.sha256",
+            "download_count": 1
           }
         ]
       },
@@ -3383,27 +3569,7 @@
         "published_at": "2026-11-16T14:43:18Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker-1.1.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "checksums_linux_v1.1.0.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "DupScrub-1.1.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "HeicStudio-1.1.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "MediaTrim-1.1.0-linux-x64.tar.gz",
-            "download_count": 1
-          },
-          {
-            "name": "PdfKnife-1.1.0-linux-x64.tar.gz",
+            "name": "sc-pdf-knife_1.1.0_amd64.deb",
             "download_count": 1
           },
           {
@@ -3423,15 +3589,31 @@
             "download_count": 1
           },
           {
-            "name": "sc-pdf-knife_1.1.0_amd64.deb",
-            "download_count": 1
-          },
-          {
             "name": "sc-screen-lens_1.1.0_amd64.deb",
             "download_count": 1
           },
           {
             "name": "sc-usb-flasher_1.1.0_amd64.deb",
+            "download_count": 1
+          },
+          {
+            "name": "ArchiveUnpacker-1.1.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "DupScrub-1.1.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "HeicStudio-1.1.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "MediaTrim-1.1.0-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "PdfKnife-1.1.0-linux-x64.tar.gz",
             "download_count": 1
           },
           {
@@ -3441,6 +3623,10 @@
           {
             "name": "UsbFlasher-1.1.0-linux-x64.tar.gz",
             "download_count": 1
+          },
+          {
+            "name": "checksums_linux_v1.1.0.sha256",
+            "download_count": 1
           }
         ]
       },
@@ -3449,16 +3635,40 @@
         "published_at": "2026-11-15T19:38:12Z",
         "assets": [
           {
+            "name": "FFmpeg-Sources-android-x64-image.zip",
+            "download_count": 2
+          },
+          {
+            "name": "FFmpeg-Sources-android-arm64-full.zip",
+            "download_count": 2
+          },
+          {
+            "name": "FFmpeg-Sources-android-arm64-image.zip",
+            "download_count": 2
+          },
+          {
+            "name": "FFmpeg-Sources-android-x64-full.zip",
+            "download_count": 2
+          },
+          {
+            "name": "FFmpeg-Sources-android-arm64-screen.zip",
+            "download_count": 2
+          },
+          {
+            "name": "FFmpeg-Sources-android-x64-screen.zip",
+            "download_count": 2
+          },
+          {
             "name": "BUILD-android-arm64-full.json",
+            "download_count": 1
+          },
+          {
+            "name": "BUILD-android-arm64-screen.json",
             "download_count": 1
           },
           {
             "name": "BUILD-android-arm64-image.json",
             "download_count": 2
-          },
-          {
-            "name": "BUILD-android-arm64-screen.json",
-            "download_count": 1
           },
           {
             "name": "BUILD-android-x64-full.json",
@@ -3473,35 +3683,11 @@
             "download_count": 1
           },
           {
-            "name": "BUILD-linux-x64.json",
+            "name": "FFmpeg-Sources-linux-x64.zip",
             "download_count": 1
           },
           {
-            "name": "FFmpeg-Sources-android-arm64-full.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-android-arm64-image.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-android-arm64-screen.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-android-x64-full.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-android-x64-image.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-android-x64-screen.zip",
-            "download_count": 2
-          },
-          {
-            "name": "FFmpeg-Sources-linux-x64.zip",
+            "name": "BUILD-linux-x64.json",
             "download_count": 1
           }
         ]
@@ -3511,15 +3697,11 @@
         "published_at": "2026-11-13T20:49:45Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker_Setup_v1.0.3.exe",
+            "name": "PdfKnife_Setup_v1.0.3.exe",
             "download_count": 2
           },
           {
-            "name": "ArchiveUnpacker_v1.0.3_Portable.zip",
-            "download_count": 4
-          },
-          {
-            "name": "checksums_distribution_v1.0.3.sha256",
+            "name": "HeicStudio_Setup_v1.0.3.exe",
             "download_count": 2
           },
           {
@@ -3527,39 +3709,51 @@
             "download_count": 2
           },
           {
-            "name": "DupScrub_v1.0.3_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "HeicStudio_Setup_v1.0.3.exe",
+            "name": "ArchiveUnpacker_Setup_v1.0.3.exe",
             "download_count": 2
-          },
-          {
-            "name": "HeicStudio_v1.0.3_Portable.zip",
-            "download_count": 3
           },
           {
             "name": "MediaTrim_Setup_v1.0.4.exe",
             "download_count": 2
           },
           {
-            "name": "MediaTrim_v1.0.4_Portable.zip",
+            "name": "ScreenLens_Setup_v1.0.3.exe",
+            "download_count": 2
+          },
+          {
+            "name": "ArchiveUnpacker_v1.0.3_Portable.zip",
+            "download_count": 4
+          },
+          {
+            "name": "UsbFlasher_Setup_v1.0.3.exe",
+            "download_count": 2
+          },
+          {
+            "name": "DupScrub_v1.0.3_Portable.zip",
             "download_count": 3
           },
           {
-            "name": "PdfKnife_Setup_v1.0.3.exe",
-            "download_count": 2
+            "name": "HeicStudio_v1.0.3_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "MediaTrim_v1.0.4_Portable.zip",
+            "download_count": 3
           },
           {
             "name": "PdfKnife_v1.0.3_Portable.zip",
             "download_count": 4
           },
           {
-            "name": "ScreenLens_Setup_v1.0.3.exe",
-            "download_count": 2
+            "name": "ScreenLens_v1.0.3_Portable.zip",
+            "download_count": 3
           },
           {
-            "name": "ScreenLens_v1.0.3_Portable.zip",
+            "name": "UsbFlasher_v1.0.3_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "SC_Utility_Suite_AllInOne_v1.0.3_Portable.zip",
             "download_count": 3
           },
           {
@@ -3567,16 +3761,8 @@
             "download_count": 4
           },
           {
-            "name": "SC_Utility_Suite_AllInOne_v1.0.3_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "UsbFlasher_Setup_v1.0.3.exe",
+            "name": "checksums_distribution_v1.0.3.sha256",
             "download_count": 2
-          },
-          {
-            "name": "UsbFlasher_v1.0.3_Portable.zip",
-            "download_count": 3
           }
         ]
       },
@@ -3585,19 +3771,15 @@
         "published_at": "2026-11-13T17:07:30Z",
         "assets": [
           {
-            "name": "ArchiveUnpacker_Setup_v1.0.2.exe",
+            "name": "HeicStudio_Setup_v1.0.2.exe",
             "download_count": 1
-          },
-          {
-            "name": "ArchiveUnpacker_v1.0.2_Portable.zip",
-            "download_count": 1
-          },
-          {
-            "name": "checksums.sha256",
-            "download_count": 2
           },
           {
             "name": "DupScrub_Setup_v1.0.2.exe",
+            "download_count": 1
+          },
+          {
+            "name": "ArchiveUnpacker_Setup_v1.0.2.exe",
             "download_count": 1
           },
           {
@@ -3605,7 +3787,7 @@
             "download_count": 2
           },
           {
-            "name": "HeicStudio_Setup_v1.0.2.exe",
+            "name": "ArchiveUnpacker_v1.0.2_Portable.zip",
             "download_count": 1
           },
           {
@@ -3637,20 +3819,24 @@
             "download_count": 2
           },
           {
-            "name": "SC_Utility_Suite_AllInOne_Setup_v1.0.2.exe",
-            "download_count": 1
-          },
-          {
-            "name": "SC_Utility_Suite_AllInOne_v1.0.2_Portable.zip",
-            "download_count": 1
-          },
-          {
             "name": "UsbFlasher_Setup_v1.0.2.exe",
             "download_count": 1
           },
           {
             "name": "UsbFlasher_v1.0.2_Portable.zip",
             "download_count": 2
+          },
+          {
+            "name": "SC_Utility_Suite_AllInOne_v1.0.2_Portable.zip",
+            "download_count": 1
+          },
+          {
+            "name": "checksums.sha256",
+            "download_count": 2
+          },
+          {
+            "name": "SC_Utility_Suite_AllInOne_Setup_v1.0.2.exe",
+            "download_count": 1
           }
         ]
       },
@@ -3659,20 +3845,20 @@
         "published_at": "2026-11-13T12:47:45Z",
         "assets": [
           {
-            "name": "checksums.sha256",
-            "download_count": 1
-          },
-          {
-            "name": "MediaTrim_1.0.2.0_x64.msix",
-            "download_count": 1
+            "name": "MediaTrim_v1.0.2_Portable.zip",
+            "download_count": 3
           },
           {
             "name": "MediaTrim_Setup_v1.0.2.exe",
             "download_count": 1
           },
           {
-            "name": "MediaTrim_v1.0.2_Portable.zip",
-            "download_count": 3
+            "name": "checksums.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "MediaTrim_1.0.2.0_x64.msix",
+            "download_count": 1
           }
         ]
       },
@@ -3681,20 +3867,20 @@
         "published_at": "2026-11-13T08:39:39Z",
         "assets": [
           {
-            "name": "ffmpeg-9.0.2-sc1-sources.zip",
-            "download_count": 12
-          },
-          {
             "name": "ffmpeg-9.0.2-sc1-sources.zip.sha256",
             "download_count": 1
           },
           {
-            "name": "ffmpeg-9.0.2-sc1-win-x64-with-sources.zip",
-            "download_count": 7
-          },
-          {
             "name": "source-review.json",
             "download_count": 1
+          },
+          {
+            "name": "ffmpeg-9.0.2-sc1-sources.zip",
+            "download_count": 12
+          },
+          {
+            "name": "ffmpeg-9.0.2-sc1-win-x64-with-sources.zip",
+            "download_count": 7
           }
         ]
       },
@@ -3707,73 +3893,73 @@
             "download_count": 4
           },
           {
-            "name": "ArchiveUnpacker_v1.0.1_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "checksums_distribution.sha256",
-            "download_count": 1
+            "name": "HeicStudio_Setup_v1.0.1.exe",
+            "download_count": 7
           },
           {
             "name": "DupScrub_Setup_v1.0.1.exe",
             "download_count": 6
           },
           {
-            "name": "DupScrub_v1.0.1_Portable.zip",
-            "download_count": 3
-          },
-          {
-            "name": "HeicStudio_Setup_v1.0.1.exe",
+            "name": "PdfKnife_Setup_v1.0.1.exe",
             "download_count": 7
-          },
-          {
-            "name": "HeicStudio_v1.0.1_Portable.zip",
-            "download_count": 2
           },
           {
             "name": "MediaTrim_Setup_v1.0.1.exe",
             "download_count": 5
           },
           {
-            "name": "MediaTrim_v1.0.1_Portable.zip",
-            "download_count": 2
-          },
-          {
-            "name": "PdfKnife_Setup_v1.0.1.exe",
-            "download_count": 7
-          },
-          {
-            "name": "PdfKnife_v1.0.1_Portable.zip",
-            "download_count": 2
+            "name": "SC_Utility_Suite_AllInOne_Setup_v1.0.1.exe",
+            "download_count": 6
           },
           {
             "name": "ScreenLens_Setup_v1.0.1.exe",
             "download_count": 5
           },
           {
-            "name": "ScreenLens_v1.0.1_Portable.zip",
+            "name": "UsbFlasher_Setup_v1.0.1.exe",
+            "download_count": 4
+          },
+          {
+            "name": "ArchiveUnpacker_v1.0.1_Portable.zip",
             "download_count": 2
           },
           {
-            "name": "SC_Utility_Suite_AllInOne_Setup_v1.0.1.exe",
-            "download_count": 6
+            "name": "DupScrub_v1.0.1_Portable.zip",
+            "download_count": 3
+          },
+          {
+            "name": "HeicStudio_v1.0.1_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "MediaTrim_v1.0.1_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "PdfKnife_v1.0.1_Portable.zip",
+            "download_count": 2
+          },
+          {
+            "name": "ScreenLens_v1.0.1_Portable.zip",
+            "download_count": 2
           },
           {
             "name": "SC_Utility_Suite_AllInOne_v1.0.1_Portable.zip",
             "download_count": 6
           },
           {
-            "name": "UsbFlasher_Setup_v1.0.1.exe",
-            "download_count": 4
-          },
-          {
             "name": "UsbFlasher_v1.0.1_Portable.zip",
             "download_count": 2
+          },
+          {
+            "name": "checksums_distribution.sha256",
+            "download_count": 1
           }
         ]
       }
     ],
-    "fetched": "2026-11-29 19:31:42 UTC"
+    "fetched": "2026-11-29 20:05:23 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
