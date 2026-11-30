@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 01:24:17 UTC",
+  "last_updated": "2026-11-30 01:58:34 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
-    "total_acquisitions": 65,
+    "total_acquisitions": 68,
     "total_installs": 78,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -49,7 +49,7 @@
     {
       "name": "PDF Knife",
       "product_id": "9NQLSS021G6T",
-      "acquisitions": 8,
+      "acquisitions": 9,
       "installs": 7,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 31,
+      "acquisitions": 33,
       "installs": 31,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -1048,7 +1048,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.8.exe",
-            "download_count": 6
+            "download_count": 7
           },
           {
             "name": "RomDiscSmith_v1.2.8_Portable.zip",
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 01:25:37 UTC"
+    "fetched": "2026-11-30 01:59:51 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -3994,12 +3994,12 @@
         "2026-11-27|BE|Windows 10": 1
       },
       "acquisitions": {
+        "2026-11-29": 2,
         "2026-11-11": 1,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-17": 2,
-        "2026-11-25": 2,
-        "2026-11-29": 1
+        "2026-11-25": 2
       },
       "failures": {}
     },
@@ -4054,7 +4054,7 @@
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 7
+        "2026-11-29": 9
       },
       "failures": {
         "?": 0
