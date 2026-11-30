@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 01:58:34 UTC",
+  "last_updated": "2026-11-30 02:30:26 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
-    "total_acquisitions": 68,
+    "total_acquisitions": 67,
     "total_installs": 78,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -49,7 +49,7 @@
     {
       "name": "PDF Knife",
       "product_id": "9NQLSS021G6T",
-      "acquisitions": 9,
+      "acquisitions": 8,
       "installs": 7,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 01:59:51 UTC"
+    "fetched": "2026-11-30 02:31:43 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -3994,12 +3994,12 @@
         "2026-11-27|BE|Windows 10": 1
       },
       "acquisitions": {
-        "2026-11-29": 2,
         "2026-11-11": 1,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-17": 2,
-        "2026-11-25": 2
+        "2026-11-25": 2,
+        "2026-11-29": 1
       },
       "failures": {}
     },
