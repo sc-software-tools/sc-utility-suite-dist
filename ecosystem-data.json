@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 06:14:18 UTC",
+  "last_updated": "2026-11-30 06:46:15 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
-    "total_acquisitions": 67,
+    "total_acquisitions": 68,
     "total_installs": 78,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -58,7 +58,7 @@
     {
       "name": "Screen Lens",
       "product_id": "9N7V2FVFL4BN",
-      "acquisitions": 3,
+      "acquisitions": 4,
       "installs": 4,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 06:15:26 UTC"
+    "fetched": "2026-11-30 06:47:32 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4011,6 +4011,7 @@
         "2026-11-28|ID|Windows 11": 1
       },
       "acquisitions": {
+        "2026-11-30": 1,
         "2026-11-19": 1,
         "2026-11-20": 1,
         "2026-11-28": 1
@@ -4049,12 +4050,12 @@
         "2026-11-28|TR|Windows 11": 1
       },
       "acquisitions": {
+        "2026-11-29": 9,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
-        "2026-11-28": 4,
-        "2026-11-29": 9
+        "2026-11-28": 4
       },
       "failures": {
         "?": 0
