@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 12:07:09 UTC",
+  "last_updated": "2026-11-30 12:39:33 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 68,
@@ -546,7 +546,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 324,
+    "total_installs": 325,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -557,8 +557,8 @@
       {
         "name": "Dup Scrub",
         "snap": "sc-dup-scrub",
-        "installs": 10,
-        "as_of": "2026-11-28"
+        "installs": 11,
+        "as_of": "2026-11-29"
       },
       {
         "name": "HEIC Studio",
@@ -624,15 +624,15 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 175
+        "count": 177
       },
       {
         "os": "ubuntu/24.04",
-        "count": 58
+        "count": 57
       },
       {
         "os": "ubuntu/26.10",
-        "count": 27
+        "count": 26
       },
       {
         "os": "zorin/18",
@@ -683,6 +683,10 @@
         "count": 1
       },
       {
+        "os": "manjaro/",
+        "count": 1
+      },
+      {
         "os": "linuxmint/22",
         "count": 1
       },
@@ -727,10 +731,6 @@
         "count": 0
       },
       {
-        "os": "manjaro/",
-        "count": 0
-      },
-      {
         "os": "omarchy/4.5.0",
         "count": 0
       },
@@ -754,7 +754,7 @@
     "countries": [
       {
         "code": "US",
-        "count": 74
+        "count": 76
       },
       {
         "code": "DE",
@@ -786,7 +786,7 @@
       },
       {
         "code": "IN",
-        "count": 9
+        "count": 10
       },
       {
         "code": "IT",
@@ -797,11 +797,11 @@
         "count": 8
       },
       {
-        "code": "PL",
-        "count": 7
+        "code": "MX",
+        "count": 6
       },
       {
-        "code": "MX",
+        "code": "PL",
         "count": 6
       },
       {
@@ -878,10 +878,6 @@
       },
       {
         "code": "TR",
-        "count": 2
-      },
-      {
-        "code": "GR",
         "count": 2
       },
       {
@@ -966,6 +962,10 @@
       },
       {
         "code": "GA",
+        "count": 1
+      },
+      {
+        "code": "GR",
         "count": 1
       },
       {
@@ -3933,7 +3933,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 12:08:39 UTC"
+    "fetched": "2026-11-30 12:41:01 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4050,10 +4050,10 @@
         "2026-11-28|ID|Windows 11": 1
       },
       "acquisitions": {
+        "2026-11-30": 1,
         "2026-11-19": 1,
         "2026-11-20": 1,
-        "2026-11-28": 1,
-        "2026-11-30": 1
+        "2026-11-28": 1
       },
       "failures": {}
     },
@@ -4101,12 +4101,12 @@
         "2026-11-29|TR|Windows 11": 1
       },
       "acquisitions": {
+        "2026-11-29": 9,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
-        "2026-11-28": 4,
-        "2026-11-29": 9
+        "2026-11-28": 4
       },
       "failures": {
         "?": 0
