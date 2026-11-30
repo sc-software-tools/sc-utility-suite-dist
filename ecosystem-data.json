@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 06:46:15 UTC",
+  "last_updated": "2026-11-30 07:18:14 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 68,
@@ -496,7 +496,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 313,
+    "total_installs": 312,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -531,8 +531,8 @@
       {
         "name": "Screen Lens",
         "snap": "sc-screen-lens",
-        "installs": 25,
-        "as_of": "2026-11-28"
+        "installs": 24,
+        "as_of": "2026-11-29"
       },
       {
         "name": "USB Flasher",
@@ -574,11 +574,11 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 169
+        "count": 168
       },
       {
         "os": "ubuntu/24.04",
-        "count": 60
+        "count": 62
       },
       {
         "os": "ubuntu/26.10",
@@ -590,7 +590,7 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 10
+        "count": 8
       },
       {
         "os": "ubuntu/20.04",
@@ -708,7 +708,7 @@
       },
       {
         "code": "BR",
-        "count": 17
+        "count": 18
       },
       {
         "code": "CA",
@@ -716,7 +716,7 @@
       },
       {
         "code": "FR",
-        "count": 17
+        "count": 16
       },
       {
         "code": "NL",
@@ -731,15 +731,15 @@
         "count": 9
       },
       {
-        "code": "ES",
-        "count": 8
-      },
-      {
         "code": "IT",
         "count": 8
       },
       {
         "code": "AU",
+        "count": 7
+      },
+      {
+        "code": "ES",
         "count": 7
       },
       {
@@ -783,6 +783,10 @@
         "count": 3
       },
       {
+        "code": "ZA",
+        "count": 3
+      },
+      {
         "code": "DK",
         "count": 3
       },
@@ -815,19 +819,11 @@
         "count": 2
       },
       {
-        "code": "ZA",
-        "count": 2
-      },
-      {
         "code": "NO",
         "count": 2
       },
       {
         "code": "ID",
-        "count": 2
-      },
-      {
-        "code": "LK",
         "count": 2
       },
       {
@@ -928,6 +924,10 @@
       },
       {
         "code": "KE",
+        "count": 1
+      },
+      {
+        "code": "LK",
         "count": 1
       },
       {
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 06:47:32 UTC"
+    "fetched": "2026-11-30 07:19:17 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4011,10 +4011,10 @@
         "2026-11-28|ID|Windows 11": 1
       },
       "acquisitions": {
-        "2026-11-30": 1,
         "2026-11-19": 1,
         "2026-11-20": 1,
-        "2026-11-28": 1
+        "2026-11-28": 1,
+        "2026-11-30": 1
       },
       "failures": {}
     },
