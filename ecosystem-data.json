@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29 23:48:27 UTC",
-  "date_range": "all time to 2026-11-29",
+  "last_updated": "2026-11-30 00:20:40 UTC",
+  "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 65,
     "total_installs": 78,
@@ -2502,7 +2502,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 15
+            "download_count": 16
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -2510,7 +2510,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.2.exe",
-            "download_count": 16
+            "download_count": 17
           },
           {
             "name": "PaperTrail-1.2.2-linux-x64.tar.gz",
@@ -2526,7 +2526,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.2.exe",
-            "download_count": 15
+            "download_count": 16
           },
           {
             "name": "sc-creator-forge_1.2.2_amd64.deb",
@@ -2866,7 +2866,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 61
+            "download_count": 62
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -2882,7 +2882,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.2.exe",
-            "download_count": 15
+            "download_count": 16
           },
           {
             "name": "MediaTrim_v1.2.2_Portable.zip",
@@ -2898,7 +2898,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.2.exe",
-            "download_count": 17
+            "download_count": 18
           },
           {
             "name": "PdfKnife_v1.2.2_Portable.zip",
@@ -2946,7 +2946,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.2.exe",
-            "download_count": 13
+            "download_count": 14
           },
           {
             "name": "ScreenLens_v1.2.2_Portable.zip",
@@ -2954,7 +2954,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.2.exe",
-            "download_count": 11
+            "download_count": 12
           },
           {
             "name": "SC_Utility_Suite_v1.2.2_Portable.zip",
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-29 23:49:46 UTC"
+    "fetched": "2026-11-30 00:21:45 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
