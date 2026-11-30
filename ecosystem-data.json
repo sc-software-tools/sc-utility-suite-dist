@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 10:31:19 UTC",
+  "last_updated": "2026-11-30 11:03:20 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 68,
@@ -1594,7 +1594,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 73
+            "download_count": 75
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -1610,11 +1610,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 48
+            "download_count": 49
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 49
+            "download_count": 50
           },
           {
             "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
@@ -3913,7 +3913,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 10:32:24 UTC"
+    "fetched": "2026-11-30 11:04:37 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
