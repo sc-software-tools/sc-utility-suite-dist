@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SC Pulse Cut: free video editor for TikTok, Shorts and Reels</title>
+  <meta name="description" content="Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.">
+  <meta name="keywords" content="offline music studio, beat maker, loops, drum machine, piano roll, step sequencer, midi">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="SC Software">
+  <link rel="canonical" href="https://sc-software-tools.github.io/sc-utility-suite-dist/pulse-cut.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sc-software-tools.github.io/sc-utility-suite-dist/pulse-cut.html">
+  <meta property="og:title" content="SC Pulse Cut: free video editor for TikTok, Shorts and Reels">
+  <meta property="og:description" content="Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.">
+  <meta property="og:image" content="https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/PulseCut.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SC Pulse Cut: free video editor for TikTok, Shorts and Reels">
+  <meta name="twitter:description" content="Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.">
+  <meta name="twitter:image" content="https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/PulseCut.png">
+  <link rel="icon" href="favicon.ico">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SC Pulse Cut","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11, Linux, Android","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://sc-software-tools.github.io/sc-utility-suite-dist/pulse-cut.html"}</script>
+  <link rel="stylesheet" href="style.css?v=20261122.1">
+  <link rel="stylesheet" href="assets/redesign.css?v=20261117.5">
+  <style>
+    /* Landing Page Specific Enhancements */
+    .landing-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: center;
+      gap: 48px;
+      padding-block: 70px 60px;
+    }
+    .landing-hero h1 {
+      font-size: clamp(34px, 3.2vw, 46px);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      font-weight: 680;
+      margin-block: 16px 20px;
+    }
+    .landing-hero h1 span {
+      color: var(--accent-light);
+    }
+    .landing-hero-desc {
+      color: var(--text-secondary);
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 26px;
+    }
+    .winget-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      background: #181b22;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-family: var(--font-mono);
+      color: #93c5fd;
+      margin-top: 14px;
+    }
+    .winget-badge code {
+      color: #e2e8f0;
+    }
+    .product-frame {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      background: #0b1018;
+    }
+    .product-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .tutorial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .tutorial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      position: relative;
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--accent-subtle);
+      color: var(--accent-light);
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(96, 165, 250, 0.3);
+    }
+    .tutorial-card h3 {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+    .tutorial-card p {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      line-height: 1.65;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .feature-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+    .feature-box h3 {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .feature-box p {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      line-height: 1.65;
+    }
+    /* Balanced & Symmetrically Aligned Pricing Grid */
+    .compare-container {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+      align-items: stretch;
+    }
+    .compare-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      height: 100%;
+    }
+    .compare-card.pro {
+      border-color: #507ba4;
+      background: linear-gradient(145deg, #1d2c3d, #1a222e);
+    }
+    .compare-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .compare-card.pro .compare-badge {
+      color: var(--accent-light);
+    }
+    .compare-card h3 {
+      font-size: 22px;
+      font-weight: 650;
+      margin-bottom: 12px;
+    }
+    .compare-price {
+      font-size: 36px;
+      font-weight: 700;
+      margin-block: 10px 18px;
+      line-height: 1.2;
+    }
+    .compare-price span {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-left: 6px;
+    }
+    .compare-desc {
+      color: var(--text-secondary);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      min-height: 72px;
+      box-sizing: border-box;
+    }
+    .compare-card .plan-features {
+      flex: 1 0 auto;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      min-height: 140px;
+    }
+    .compare-card .plan-features li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 12px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+    .compare-card .plan-features li:last-child {
+      margin-bottom: 0;
+    }
+    .compare-card .plan-features li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--accent-light);
+      font-weight: bold;
+    }
+    .compare-card-footer {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+    .compare-card-footer .btn {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 48px;
+    }
+    .pricing-cta-sub {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.5;
+      min-height: 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+    .pricing-cta-sub a {
+      color: var(--text-secondary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .pricing-cta-sub a:hover {
+      color: var(--accent-light);
+    }
+    .cross-suite-strip {
+      margin-top: 60px;
+      padding: 32px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      background: #181b22;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    .cross-suite-copy h3 {
+      font-size: 20px;
+      font-weight: 650;
+      margin-bottom: 6px;
+    }
+    .cross-suite-copy p {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+    }
+    .other-apps-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .other-app-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      color: var(--text-secondary);
+      transition: border-color .15s, color .15s;
+    }
+    .other-app-chip:hover {
+      border-color: var(--accent-light);
+      color: #fff;
+    }
+    @media (max-width: 900px) {
+      .landing-hero {
+        grid-template-columns: 1fr;
+        padding-block: 40px;
+      }
+      .tutorial-grid, .features-grid, .compare-container {
+        grid-template-columns: 1fr;
+      }
+      .cross-suite-strip {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body data-app-theme="MediaTrim">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navbar">
+    <div class="nav-container container">
+      <a class="brand" href="index.html" aria-label="SC Utility Suite Home">
+        <img src="favicon-32x32.png" width="30" height="30" alt="">
+        <span>SC Utility Suite</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#applications">All apps</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Price</a>
+      </nav>
+      <a class="nav-download" href="#download">Download <span aria-hidden="true">↓</span></a>
+      <details class="mobile-menu">
+        <summary>Menu <span aria-hidden="true">☰</span></summary>
+        <nav aria-label="Mobile navigation">
+          <a href="index.html#applications">All apps</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Price</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="container landing-hero" id="top" aria-labelledby="hero-title" style="--band-rgb: 16, 185, 129;">
+    <div class="app-hero-bg" aria-hidden="true"><img src="assets/screenshots/PulseCut.png" alt="" aria-hidden="true"></div><div class="app-hero-scrim" aria-hidden="true"></div><div class="aurora-orb" aria-hidden="true"></div><div class="aurora-orb orb-2" aria-hidden="true"></div>
+    <div class="landing-hero-copy">
+      <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Video editing · SC Pulse Cut</p>
+      <h1 id="hero-title">Edit short videos fast.<br><span>Free video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube</span></h1>
+      <p class="landing-hero-desc">Put your clips together, add transitions, text, captions and effects, and save a finished video ready to post. Free to download and use, with no watermark.</p>
+      <div class="hero-cta-group" id="download">
+      <a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.0.0/PulseCut_Setup_v1.0.0.exe" class="btn btn-fluent-primary">Download for Windows (.exe)</a>
+      <a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.0.0/PulseCut_v1.0.0_Portable.zip" class="btn btn-fluent-secondary">Windows portable (.zip)</a>
+      <a href="https://snapcraft.io/sc-pulse-cut" class="btn btn-fluent-secondary" target="_blank" rel="noopener">Linux (Snap Store)</a>
+      <a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.0.0/sc-pulse-cut_1.0.0_amd64.deb" class="btn btn-fluent-secondary">Linux (.deb)</a>
+      <a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.0.0/PulseCut-1.0.0-linux-x64.tar.gz" class="btn btn-fluent-secondary">Linux (.tar.gz)</a>
+      </div>
+      <p class="hero-platform" style="margin-top:16px;">Windows 10 &amp; 11 (x64, installer or portable) and Linux (Snap Store, .deb, .tar.gz). Also on Android.</p>
+      <p class="hero-platform" style="margin-top:8px;">Want 4K, 60 fps and every style? <a href="https://scsoftware.gumroad.com/l/sc-pulse-cut" target="_blank" rel="noopener">Get Premium</a>: pay once and it's yours to keep.</p>
+    </div>
+    <div class="product-frame">
+      <div class="platform-switcher" role="tablist" aria-label="Screenshots">
+      <button type="button" class="plat-btn active" data-src="assets/screenshots/PulseCut.png" data-alt="SC Pulse Cut screenshot 1">View 1</button>
+      <button type="button" class="plat-btn" data-src="assets/screenshots/PulseCut-2.png" data-alt="SC Pulse Cut screenshot 2">View 2</button>
+      <button type="button" class="plat-btn" data-src="assets/screenshots/PulseCut-3.png" data-alt="SC Pulse Cut screenshot 3">View 3</button>
+      <button type="button" class="plat-btn" data-src="assets/screenshots/PulseCut-4.png" data-alt="SC Pulse Cut screenshot 4">View 4</button>
+      </div>
+      <img id="hero-platform-img" src="assets/screenshots/PulseCut.png" alt="SC Pulse Cut on Windows" width="1440" height="810" style="width:100%;height:auto;" fetchpriority="high">
+    </div>
+  </section>
+  <section class="trust-band">
+    <div class="container trust-grid">
+      <div><span class="trust-icon" aria-hidden="true">&#128274;</span><div><strong>Private by design</strong><p><span>Your videos are edited on your own computer. Nothing is uploaded.</span></p></div></div>
+      <div><span class="trust-icon" aria-hidden="true">&#127916;</span><div><strong>No watermark</strong><p><span>The free version exports clean videos, ready to post.</span></p></div></div>
+      <div><span class="trust-icon" aria-hidden="true">&#128142;</span><div><strong>Pay once for Premium</strong><p><span>No subscription and no adverts. Premium is yours to keep.</span></p></div></div>
+    </div>
+  </section>
+  <section class="container section" id="features">
+    <div class="section-heading">
+      <div><p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> What it does</p><h2>SC Pulse Cut at a glance</h2></div>
+      <p>Works on Windows 10 and 11, Linux and Android.</p>
+    </div>
+    <div class="features-grid">
+    <div class="feature-box">
+      <h3>Edit on a real timeline</h3>
+      <p>Drag videos, photos and music onto the timeline. Split, trim, move and duplicate clips, snap to cuts and the playhead, and undo anything. Put videos, photos and text on layers, then move and resize them right on the picture.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Make it look good</h3>
+      <p>9:16, 16:9, 1:1 and 4:5 canvases with a blurred background for clips that don&#x27;t fill the frame. Dozens of animated transitions (click + on any cut), text styles, emoji and stickers, filters, effects, speed changes, fades and volume.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Auto captions</h3>
+      <p>Turn speech into word-by-word captions in one click. The words are worked out on your own computer, so nothing is uploaded.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Ready for every platform</h3>
+      <p>One-click presets for TikTok, YouTube Shorts, Instagram Reels and Stories, Facebook Reels and YouTube. Export up to 1080p at 30 fps for free, with no watermark.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Premium, when you want it</h3>
+      <p>A one-time Premium licence adds 4K and 60 fps export, unlimited video layers, every transition, effect, text and caption style, and smooth ease-in and ease-out keyframes.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Private</h3>
+      <p>No account, no ads and no tracking. Your videos are edited on your computer and never uploaded by the app.</p>
+    </div>
+    </div>
+  </section>
+  <section class="container section" id="pricing">
+    <div class="section-heading">
+      <div><p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Price</p><h2>Free to use. Premium is yours to keep.</h2></div>
+      <p>The editor is free, with no watermark. <a href="https://scsoftware.gumroad.com/l/sc-pulse-cut" target="_blank" rel="noopener">Premium</a> is a one-time purchase that unlocks 4K and 60 fps export, unlimited layers and every style. After buying, click Go Premium in the app and paste the licence key from your receipt. No subscription and no adverts.</p>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="favicon-32x32.png" width="24" height="24" alt="">
+          <span>SC Utility Suite</span>
+        </a>
+        <p>Practical desktop utilities for Windows 10 &amp; 11.</p>
+        <p class="copyright">© 2026 SC Software · Developed by Martin Wright</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#applications">All apps</a>
+        <a href="https://github.com/sc-software-tools/sc-utility-suite-dist" target="_blank" rel="noopener">GitHub</a>
+        <a href="guides.html">Guides</a><a href="LICENSE">Licence</a><a href="privacy/">Privacy Policy</a>
+        <a href="pad.xml">PAD XML</a>
+        <a href="mailto:sc-developer@outlook.com">Contact</a>
+      </nav>
+    </div>
+    <p class="container trademark-note">Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
+  </footer>
+
+  <!-- Privacy-friendly analytics & granular conversion tracking -->
+  <script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script>
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest('a');
+      if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      var href = a.getAttribute('href');
+      if (!href) return;
+      if (href.endsWith('.exe') || href.endsWith('.zip')) {
+        var filename = href.split('/').pop();
+        window.goatcounter.count({
+          path: 'download/' + filename,
+          title: 'Download: ' + filename,
+          event: true
+        });
+      } else if (href.indexOf('apps.microsoft.com') !== -1) {
+        window.goatcounter.count({
+          path: 'store/sc-pulse-studio',
+          title: 'Store: Pulse Studio',
+          event: true
+        });
+      } else if (href.indexOf('gumroad.com') !== -1) {
+        window.goatcounter.count({
+          path: 'gumroad/sc-pulse-studio',
+          title: 'Gumroad: Pulse Studio',
+          event: true
+        });
+      } else if (a.classList.contains('other-app-chip')) {
+        var dest = href.replace('.html', '');
+        window.goatcounter.count({
+          path: 'cross-suite/' + dest,
+          title: 'Cross-Suite: ' + dest,
+          event: true
+        });
+      }
+    });
+  </script>
+  <script>
+    (function() {
+      var heroImg = document.getElementById('hero-platform-img');
+      var heroVid = document.getElementById('hero-platform-vid');
+      document.querySelectorAll('.plat-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.plat-btn').forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          if (btn.getAttribute('data-mode') === 'video') {
+            if (heroImg) heroImg.hidden = true;
+            if (heroVid) { heroVid.hidden = false; var p = heroVid.play(); if (p && p.catch) p.catch(function(){}); }
+          } else {
+            if (heroVid) { heroVid.pause(); heroVid.hidden = true; }
+            if (heroImg) { heroImg.hidden = false; heroImg.src = btn.getAttribute('data-src'); heroImg.alt = btn.getAttribute('data-alt'); }
+          }
+        });
+      });
+      var mp4 = document.getElementById('app-theater-mp4');
+      var yt = document.getElementById('app-theater-iframe');
+      document.querySelectorAll('.theater-tab').forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          document.querySelectorAll('.theater-tab').forEach(function(t) { t.classList.remove('active'); });
+          tab.classList.add('active');
+          if (tab.getAttribute('data-kind') === 'yt') {
+            if (mp4) { mp4.pause(); mp4.hidden = true; }
+            if (yt) { yt.hidden = false; yt.src = 'https://www.youtube-nocookie.com/embed/' + tab.getAttribute('data-vid') + '?autoplay=1&rel=0'; }
+          } else {
+            if (yt) { yt.hidden = true; yt.src = ''; }
+            if (mp4) { mp4.hidden = false; mp4.src = tab.getAttribute('data-src'); var p = mp4.play(); if (p && p.catch) p.catch(function(){}); }
+          }
+        });
+      });
+    })();
+  </script>
+  <script src="assets/redesign.js?v=20261117.5"></script>
+</body>
+</html>
