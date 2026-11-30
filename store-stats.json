@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 22:22:27 UTC",
+  "last_updated": "2026-11-30 22:55:58 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 69,
@@ -7,7 +7,7 @@
     "total_crashes": 0,
     "total_inapp_purchases": 1,
     "total_inapp_revenue_usd": 4.42,
-    "apps_tracked": 8
+    "apps_tracked": 9
   },
   "apps": [
     {
@@ -76,6 +76,15 @@
     {
       "name": "SC Utility Suite",
       "product_id": "9NDSBW5TZ90G",
+      "acquisitions": 0,
+      "installs": 0,
+      "inapp_purchases": 0,
+      "inapp_revenue_usd": 0.0,
+      "crashes": 0
+    },
+    {
+      "name": "Pulse Cut",
+      "product_id": "9PHG5G1NL1XR",
       "acquisitions": 0,
       "installs": 0,
       "inapp_purchases": 0,
@@ -548,6 +557,26 @@
       "store_revenue_usd": 7.46,
       "store_installs": 3,
       "crashes": 0
+    },
+    {
+      "name": "Pulse Studio",
+      "store_id": "9NSH9BJPJPZM",
+      "snap": "sc-pulse-studio",
+      "gumroad_product": "SC Pulse Studio",
+      "store_sales": 0,
+      "store_revenue_usd": 0.0,
+      "store_installs": 0,
+      "crashes": 0
+    },
+    {
+      "name": "Pulse Cut Premium",
+      "store_id": "9NMXCR0M5HM4",
+      "snap": "sc-pulse-cut",
+      "gumroad_product": "SC Pulse Cut Premium - Lifetime License",
+      "store_sales": 0,
+      "store_revenue_usd": 0.0,
+      "store_installs": 0,
+      "crashes": 0
     }
   ],
   "snap": {
@@ -625,6 +654,18 @@
         "snap": "sc-rom-disc-smith",
         "installs": 1,
         "as_of": "2026-11-29"
+      },
+      {
+        "name": "Pulse Studio",
+        "snap": "sc-pulse-studio",
+        "installs": 0,
+        "as_of": ""
+      },
+      {
+        "name": "Pulse Cut",
+        "snap": "sc-pulse-cut",
+        "installs": 0,
+        "as_of": ""
       }
     ],
     "os_breakdown": [
@@ -1036,7 +1077,7 @@
           },
           {
             "name": "PulseCut_Setup_v1.0.0.exe",
-            "download_count": 4
+            "download_count": 6
           },
           {
             "name": "PulseCut_v1.0.0_Portable.zip",
@@ -4023,7 +4064,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 22:23:56 UTC"
+    "fetched": "2026-11-30 22:57:28 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4208,6 +4249,11 @@
       "acquisitions": {},
       "failures": {}
     },
+    "9PHG5G1NL1XR": {
+      "installs": {},
+      "acquisitions": {},
+      "failures": {}
+    },
     "9P18Z18SGV8F": {
       "installs": {},
       "failures": {}
@@ -4226,6 +4272,14 @@
         "2026-11-23|SA": 1,
         "2026-11-29|US": 1
       },
+      "failures": {}
+    },
+    "9NSH9BJPJPZM": {
+      "installs": {},
+      "failures": {}
+    },
+    "9NMXCR0M5HM4": {
+      "installs": {},
       "failures": {}
     }
   }
