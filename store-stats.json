@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 07:18:14 UTC",
+  "last_updated": "2026-11-30 07:50:05 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 68,
@@ -1488,7 +1488,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 71
+            "download_count": 72
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -1576,7 +1576,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 71
+            "download_count": 72
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2866,7 +2866,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 62
+            "download_count": 63
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3114,7 +3114,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
-            "download_count": 38
+            "download_count": 39
           },
           {
             "name": "HeicStudio_v1.2.0_Portable.zip",
@@ -3274,7 +3274,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 66
+            "download_count": 67
           },
           {
             "name": "HeicStudio_v1.1.2_Portable.zip",
@@ -3895,7 +3895,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 07:19:17 UTC"
+    "fetched": "2026-11-30 07:51:34 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4050,12 +4050,12 @@
         "2026-11-28|TR|Windows 11": 1
       },
       "acquisitions": {
-        "2026-11-29": 9,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
-        "2026-11-28": 4
+        "2026-11-28": 4,
+        "2026-11-29": 9
       },
       "failures": {
         "?": 0
