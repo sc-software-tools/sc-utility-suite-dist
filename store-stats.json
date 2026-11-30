@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 19:08:50 UTC",
+  "last_updated": "2026-11-30 19:41:17 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 69,
@@ -1610,7 +1610,7 @@
           },
           {
             "name": "sc-usb-flasher_1.2.7_amd64.deb",
-            "download_count": 11
+            "download_count": 12
           },
           {
             "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
@@ -3949,7 +3949,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 19:10:21 UTC"
+    "fetched": "2026-11-30 19:42:51 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
