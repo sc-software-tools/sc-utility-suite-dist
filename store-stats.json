@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 07:50:05 UTC",
+  "last_updated": "2026-11-30 08:22:27 UTC",
   "date_range": "all time to 2026-11-30",
   "summary": {
     "total_acquisitions": 68,
@@ -84,6 +84,21 @@
     }
   ],
   "sales_history": [
+    {
+      "source": "Gumroad",
+      "app": "Screen Lens PRO - Lifetime License",
+      "date": "2026-11-30",
+      "market": "US",
+      "country": "United States",
+      "quantity": 1,
+      "revenue_usd": 3.99,
+      "currency": "$",
+      "utm_source": "app",
+      "utm_medium": "linux",
+      "utm_campaign": "sc-screen-lens",
+      "referrer": "direct",
+      "discover": false
+    },
     {
       "source": "Microsoft Store",
       "app": "ROM & Disc Smith",
@@ -352,8 +367,8 @@
   ],
   "gumroad": {
     "configured": true,
-    "total_sales": 1,
-    "total_revenue_usd": 3.99,
+    "total_sales": 2,
+    "total_revenue_usd": 7.98,
     "products": [
       {
         "name": "SC Pulse Studio",
@@ -399,8 +414,8 @@
       },
       {
         "name": "Screen Lens PRO - Lifetime License",
-        "sales": 0,
-        "revenue_usd": 0.0,
+        "sales": 1,
+        "revenue_usd": 3.99,
         "price": "$3.99"
       },
       {
@@ -435,6 +450,21 @@
       }
     ],
     "recent_sales": [
+      {
+        "source": "Gumroad",
+        "app": "Screen Lens PRO - Lifetime License",
+        "date": "2026-11-30",
+        "market": "US",
+        "country": "United States",
+        "quantity": 1,
+        "revenue_usd": 3.99,
+        "currency": "$",
+        "utm_source": "app",
+        "utm_medium": "linux",
+        "utm_campaign": "sc-screen-lens",
+        "referrer": "direct",
+        "discover": false
+      },
       {
         "source": "Gumroad",
         "app": "HEIC Studio PRO - Lifetime License",
@@ -3895,7 +3925,7 @@
         ]
       }
     ],
-    "fetched": "2026-11-30 07:51:34 UTC"
+    "fetched": "2026-11-30 08:23:39 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
