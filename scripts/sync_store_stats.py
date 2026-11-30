@@ -18,7 +18,9 @@ APPS = {
     "PDF Knife": "9NQLSS021G6T",
     "Screen Lens": "9N7V2FVFL4BN",
     "USB Flasher": "9P9NBFS7PMJB",
-    "SC Utility Suite": "9NDSBW5TZ90G"
+    "SC Utility Suite": "9NDSBW5TZ90G",
+    # Free with a Premium add-on (9N6NJF414GW0), like the seven tools.
+    "Pulse Cut": "9PHG5G1NL1XR"
 }
 
 # The four paid apps (sold as the app itself, so their Store sales are paid acquisitions, not add-ons).
@@ -27,6 +29,9 @@ PAID_APPS = {
     "FileFlow": {"store": "9P55JCHSDK2V", "snap": "sc-file-flow", "gumroad": "SC FileFlow"},
     "PaperTrail": {"store": "9P2K4281M9S2", "snap": "sc-paper-trail", "gumroad": "SC PaperTrail"},
     "ROM & Disc Smith": {"store": "9NV49B669CKN", "snap": "sc-rom-disc-smith", "gumroad": "SC ROM & Disc Smith"},
+    "Pulse Studio": {"store": "9NSH9BJPJPZM", "snap": "sc-pulse-studio", "gumroad": "SC Pulse Studio"},
+    # The paid Store edition of Pulse Cut. Its snap/Gumroad are the free app + licence, counted under "Pulse Cut".
+    "Pulse Cut Premium": {"store": "9NMXCR0M5HM4", "snap": "sc-pulse-cut", "gumroad": "SC Pulse Cut Premium - Lifetime License"},
 }
 
 COUNTRY_MAP = {
@@ -119,6 +124,8 @@ SNAPS = {
     "FileFlow": "sc-file-flow",
     "PaperTrail": "sc-paper-trail",
     "ROM & Disc Smith": "sc-rom-disc-smith",
+    "Pulse Studio": "sc-pulse-studio",
+    "Pulse Cut": "sc-pulse-cut",
 }
 
 
