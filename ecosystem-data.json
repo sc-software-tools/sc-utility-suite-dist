@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 03:06:41 UTC",
+  "last_updated": "2026-12-01 03:39:45 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 70,
@@ -581,7 +581,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 358,
+    "total_installs": 363,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -592,8 +592,8 @@
       {
         "name": "Dup Scrub",
         "snap": "sc-dup-scrub",
-        "installs": 11,
-        "as_of": "2026-11-29"
+        "installs": 16,
+        "as_of": "2026-11-30"
       },
       {
         "name": "HEIC Studio",
@@ -671,15 +671,15 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 199
+        "count": 202
       },
       {
         "os": "ubuntu/24.04",
-        "count": 69
+        "count": 70
       },
       {
         "os": "zorin/18",
-        "count": 24
+        "count": 23
       },
       {
         "os": "ubuntu/26.10",
@@ -718,6 +718,10 @@
         "count": 3
       },
       {
+        "os": "fedora/44",
+        "count": 2
+      },
+      {
         "os": "neon/24.04",
         "count": 2
       },
@@ -726,7 +730,7 @@
         "count": 2
       },
       {
-        "os": "fedora/44",
+        "os": "fedora/45",
         "count": 1
       },
       {
@@ -760,10 +764,6 @@
       {
         "os": "ubuntu/16.04",
         "count": 1
-      },
-      {
-        "os": "fedora/45",
-        "count": 0
       },
       {
         "os": "ai-os/13",
@@ -805,7 +805,7 @@
     "countries": [
       {
         "code": "US",
-        "count": 74
+        "count": 77
       },
       {
         "code": "DE",
@@ -817,7 +817,7 @@
       },
       {
         "code": "CA",
-        "count": 20
+        "count": 22
       },
       {
         "code": "BR",
@@ -845,10 +845,6 @@
       },
       {
         "code": "AU",
-        "count": 8
-      },
-      {
-        "code": "IT",
         "count": 7
       },
       {
@@ -857,6 +853,10 @@
       },
       {
         "code": "IR",
+        "count": 6
+      },
+      {
+        "code": "IT",
         "count": 6
       },
       {
@@ -873,6 +873,10 @@
       },
       {
         "code": "PK",
+        "count": 4
+      },
+      {
+        "code": "CZ",
         "count": 4
       },
       {
@@ -900,10 +904,6 @@
         "count": 3
       },
       {
-        "code": "CZ",
-        "count": 3
-      },
-      {
         "code": "GR",
         "count": 3
       },
@@ -917,6 +917,10 @@
       },
       {
         "code": "HR",
+        "count": 2
+      },
+      {
+        "code": "PE",
         "count": 2
       },
       {
@@ -972,10 +976,6 @@
         "count": 1
       },
       {
-        "code": "PE",
-        "count": 1
-      },
-      {
         "code": "PR",
         "count": 1
       },
@@ -992,7 +992,7 @@
         "count": 1
       },
       {
-        "code": "CY",
+        "code": "NZ",
         "count": 1
       },
       {
@@ -4076,7 +4076,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 03:07:52 UTC"
+    "fetched": "2026-12-01 03:40:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
