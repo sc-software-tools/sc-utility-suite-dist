@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 21:00:47 UTC",
+  "last_updated": "2026-12-01 21:34:10 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 78,
@@ -1153,6 +1153,176 @@
           {
             "name": "update-manifest.json.sig",
             "download_count": 1
+          }
+        ]
+      },
+      {
+        "tag_name": "pulsecut-music-v1",
+        "published_at": "2026-12-01T21:32:09Z",
+        "assets": [
+          {
+            "name": "after-hours.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "arcade-night.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "barn-dance.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "break-out.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "brighter-days.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "catalogue.json",
+            "download_count": 0
+          },
+          {
+            "name": "clean-lines.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "copacabana-cafe.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "corner-store.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "daydream.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "deep-breath.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "drift-king.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "first-light.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "fresh-start.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "front-porch.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "game-day.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "hands-up.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "island-time.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "lagos-sunset.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "level-up.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "lightspeed.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "mirror-ball.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "neon-drive.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "new-horizons.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "night-bus.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "open-road.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "rainy-window.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "ritual.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "roller-rink.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "slow-motion.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "speakeasy.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "still-water.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "summit.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "sunny-side-up.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "tea-break.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "tiptoe-trouble.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "titan-rising.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "under-watch.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "velvet.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "voltage.m4a",
+            "download_count": 0
+          },
+          {
+            "name": "wave-rider.m4a",
+            "download_count": 0
           }
         ]
       },
@@ -4157,7 +4327,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 21:02:13 UTC"
+    "fetched": "2026-12-01 21:35:18 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
