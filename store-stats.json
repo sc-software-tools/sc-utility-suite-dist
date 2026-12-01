@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01 21:34:10 UTC",
+  "last_updated": "2026-12-01 22:07:23 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
-    "total_acquisitions": 78,
+    "total_acquisitions": 79,
     "total_installs": 101,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 38,
+      "acquisitions": 39,
       "installs": 50,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -1089,6 +1089,40 @@
   "github": {
     "releases": [
       {
+        "tag_name": "pulsecut-v1.1.0",
+        "published_at": "2026-12-01T21:51:45Z",
+        "assets": [
+          {
+            "name": "checksums_pulsecut_v1.1.0.sha256",
+            "download_count": 0
+          },
+          {
+            "name": "PulseCut-1.1.0-linux-x64.tar.gz",
+            "download_count": 0
+          },
+          {
+            "name": "PulseCut_Setup_v1.1.0.exe",
+            "download_count": 1
+          },
+          {
+            "name": "PulseCut_v1.1.0_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "sc-pulse-cut_1.1.0_amd64.deb",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json",
+            "download_count": 0
+          },
+          {
+            "name": "update-manifest.json.sig",
+            "download_count": 0
+          }
+        ]
+      },
+      {
         "tag_name": "pulsecut-v1.0.2",
         "published_at": "2026-12-01T09:57:27Z",
         "assets": [
@@ -1162,167 +1196,167 @@
         "assets": [
           {
             "name": "after-hours.m4a",
-            "download_count": 0
+            "download_count": 2
           },
           {
             "name": "arcade-night.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "barn-dance.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "break-out.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "brighter-days.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "catalogue.json",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "clean-lines.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "copacabana-cafe.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "corner-store.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "daydream.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "deep-breath.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "drift-king.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "first-light.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "fresh-start.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "front-porch.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "game-day.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "hands-up.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "island-time.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "lagos-sunset.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "level-up.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "lightspeed.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "mirror-ball.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "neon-drive.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "new-horizons.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "night-bus.m4a",
-            "download_count": 0
+            "download_count": 2
           },
           {
             "name": "open-road.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "rainy-window.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "ritual.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "roller-rink.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "slow-motion.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "speakeasy.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "still-water.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "summit.m4a",
-            "download_count": 0
+            "download_count": 2
           },
           {
             "name": "sunny-side-up.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "tea-break.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "tiptoe-trouble.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "titan-rising.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "under-watch.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "velvet.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "voltage.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "wave-rider.m4a",
-            "download_count": 0
+            "download_count": 1
           }
         ]
       },
@@ -1365,32 +1399,32 @@
         "published_at": "2026-11-30T22:03:00Z",
         "assets": [
           {
-            "name": "checksums_pulsecut_v1.0.2.sha256",
+            "name": "checksums_pulsecut_v1.1.0.sha256",
             "download_count": 0
           },
           {
-            "name": "PulseCut-1.0.2-linux-x64.tar.gz",
+            "name": "PulseCut-1.1.0-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "PulseCut_Setup_v1.0.2.exe",
-            "download_count": 1
-          },
-          {
-            "name": "PulseCut_v1.0.2_Portable.zip",
+            "name": "PulseCut_Setup_v1.1.0.exe",
             "download_count": 0
           },
           {
-            "name": "sc-pulse-cut_1.0.2_amd64.deb",
+            "name": "PulseCut_v1.1.0_Portable.zip",
+            "download_count": 0
+          },
+          {
+            "name": "sc-pulse-cut_1.1.0_amd64.deb",
             "download_count": 0
           },
           {
             "name": "update-manifest.json",
-            "download_count": 2
+            "download_count": 1
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 2
+            "download_count": 0
           }
         ]
       },
@@ -4327,7 +4361,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 21:35:18 UTC"
+    "fetched": "2026-12-01 22:08:39 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4515,7 +4549,7 @@
         "2026-11-27": 10,
         "2026-11-28": 4,
         "2026-11-29": 9,
-        "2026-12-01": 5
+        "2026-12-01": 6
       },
       "failures": {
         "?": 0
