@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 04:45:58 UTC",
+  "last_updated": "2026-12-01 05:19:05 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 70,
@@ -1669,7 +1669,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 82
+            "download_count": 83
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -1757,7 +1757,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 87
+            "download_count": 88
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -3047,7 +3047,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 65
+            "download_count": 66
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3295,7 +3295,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
-            "download_count": 40
+            "download_count": 41
           },
           {
             "name": "HeicStudio_v1.2.0_Portable.zip",
@@ -3455,7 +3455,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 67
+            "download_count": 68
           },
           {
             "name": "HeicStudio_v1.1.2_Portable.zip",
@@ -4076,7 +4076,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 04:47:08 UTC"
+    "fetched": "2026-12-01 05:20:27 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
