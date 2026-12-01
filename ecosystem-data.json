@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 19:53:39 UTC",
+  "last_updated": "2026-12-01 20:27:02 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 78,
@@ -1854,11 +1854,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 51
+            "download_count": 52
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 52
+            "download_count": 53
           },
           {
             "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
@@ -4157,7 +4157,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 19:55:06 UTC"
+    "fetched": "2026-12-01 20:28:46 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
