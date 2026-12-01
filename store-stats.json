@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 09:46:46 UTC",
+  "last_updated": "2026-12-01 10:20:11 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 73,
@@ -1081,6 +1081,40 @@
   "github": {
     "releases": [
       {
+        "tag_name": "pulsecut-v1.0.2",
+        "published_at": "2026-12-01T09:57:27Z",
+        "assets": [
+          {
+            "name": "checksums_pulsecut_v1.0.2.sha256",
+            "download_count": 1
+          },
+          {
+            "name": "PulseCut-1.0.2-linux-x64.tar.gz",
+            "download_count": 1
+          },
+          {
+            "name": "PulseCut_Setup_v1.0.2.exe",
+            "download_count": 2
+          },
+          {
+            "name": "PulseCut_v1.0.2_Portable.zip",
+            "download_count": 1
+          },
+          {
+            "name": "sc-pulse-cut_1.0.2_amd64.deb",
+            "download_count": 1
+          },
+          {
+            "name": "update-manifest.json",
+            "download_count": 1
+          },
+          {
+            "name": "update-manifest.json.sig",
+            "download_count": 1
+          }
+        ]
+      },
+      {
         "tag_name": "pulsecut-v1.0.1",
         "published_at": "2026-12-01T09:00:19Z",
         "assets": [
@@ -1128,7 +1162,7 @@
           },
           {
             "name": "PulseCut_Setup_v1.0.0.exe",
-            "download_count": 6
+            "download_count": 7
           },
           {
             "name": "PulseCut_v1.0.0_Portable.zip",
@@ -1153,32 +1187,32 @@
         "published_at": "2026-11-30T22:03:00Z",
         "assets": [
           {
-            "name": "checksums_pulsecut_v1.0.1.sha256",
+            "name": "checksums_pulsecut_v1.0.2.sha256",
             "download_count": 0
           },
           {
-            "name": "PulseCut-1.0.1-linux-x64.tar.gz",
+            "name": "PulseCut-1.0.2-linux-x64.tar.gz",
             "download_count": 0
           },
           {
-            "name": "PulseCut_Setup_v1.0.1.exe",
+            "name": "PulseCut_Setup_v1.0.2.exe",
+            "download_count": 1
+          },
+          {
+            "name": "PulseCut_v1.0.2_Portable.zip",
             "download_count": 0
           },
           {
-            "name": "PulseCut_v1.0.1_Portable.zip",
-            "download_count": 0
-          },
-          {
-            "name": "sc-pulse-cut_1.0.1_amd64.deb",
+            "name": "sc-pulse-cut_1.0.2_amd64.deb",
             "download_count": 0
           },
           {
             "name": "update-manifest.json",
-            "download_count": 0
+            "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 2
           }
         ]
       },
@@ -1776,7 +1810,7 @@
           },
           {
             "name": "sc-usb-flasher_1.2.7_amd64.deb",
-            "download_count": 12
+            "download_count": 13
           },
           {
             "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
@@ -4115,7 +4149,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 09:48:00 UTC"
+    "fetched": "2026-12-01 10:21:34 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
