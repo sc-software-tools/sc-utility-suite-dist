@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 22:43:11 UTC",
+  "last_updated": "2026-12-01 23:16:16 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 79,
@@ -1348,11 +1348,11 @@
           },
           {
             "name": "velvet-2.m4a",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "velvet.m4a",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "voltage.m4a",
@@ -4365,7 +4365,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 22:44:33 UTC"
+    "fetched": "2026-12-01 23:17:28 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4547,13 +4547,13 @@
         "2026-11-30|US|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-01": 6,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 9
+        "2026-11-29": 9,
+        "2026-12-01": 6
       },
       "failures": {
         "?": 0
