@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-01 09:13:16 UTC",
+  "last_updated": "2026-12-01 09:46:46 UTC",
   "date_range": "all time to 2026-12-01",
   "summary": {
     "total_acquisitions": 73,
-    "total_installs": 91,
+    "total_installs": 101,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
     "total_inapp_revenue_usd": 4.42,
@@ -14,7 +14,7 @@
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
       "acquisitions": 14,
-      "installs": 24,
+      "installs": 26,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -59,7 +59,7 @@
       "name": "Screen Lens",
       "product_id": "9N7V2FVFL4BN",
       "acquisitions": 4,
-      "installs": 4,
+      "installs": 5,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -68,7 +68,7 @@
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
       "acquisitions": 35,
-      "installs": 43,
+      "installs": 50,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -152,24 +152,24 @@
   ],
   "markets": [
     {
+      "code": "US",
+      "country": "United States",
+      "count": 7
+    },
+    {
       "code": "TR",
       "country": "TR",
+      "count": 7
+    },
+    {
+      "code": "IN",
+      "country": "India",
       "count": 6
     },
     {
       "code": "PL",
       "country": "PL",
       "count": 6
-    },
-    {
-      "code": "US",
-      "country": "United States",
-      "count": 5
-    },
-    {
-      "code": "IN",
-      "country": "India",
-      "count": 5
     },
     {
       "code": "ID",
@@ -197,6 +197,11 @@
       "count": 3
     },
     {
+      "code": "DZ",
+      "country": "DZ",
+      "count": 3
+    },
+    {
       "code": "GB",
       "country": "United Kingdom",
       "count": 3
@@ -217,11 +222,6 @@
       "count": 2
     },
     {
-      "code": "DZ",
-      "country": "DZ",
-      "count": 2
-    },
-    {
       "code": "ES",
       "country": "Spain",
       "count": 2
@@ -237,6 +237,11 @@
       "count": 2
     },
     {
+      "code": "IL",
+      "country": "IL",
+      "count": 2
+    },
+    {
       "code": "HK",
       "country": "HK",
       "count": 2
@@ -244,6 +249,21 @@
     {
       "code": "CO",
       "country": "CO",
+      "count": 2
+    },
+    {
+      "code": "AT",
+      "country": "AT",
+      "count": 2
+    },
+    {
+      "code": "IQ",
+      "country": "IQ",
+      "count": 2
+    },
+    {
+      "code": "MA",
+      "country": "MA",
       "count": 2
     },
     {
@@ -357,41 +377,26 @@
       "count": 1
     },
     {
-      "code": "IL",
-      "country": "IL",
-      "count": 1
-    },
-    {
-      "code": "AT",
-      "country": "AT",
-      "count": 1
-    },
-    {
       "code": "FR",
       "country": "France",
       "count": 1
     },
     {
-      "code": "IQ",
-      "country": "IQ",
-      "count": 1
-    },
-    {
-      "code": "MA",
-      "country": "MA",
+      "code": "SA",
+      "country": "SA",
       "count": 1
     }
   ],
   "os_breakdown": [
     {
       "os": "Windows 11",
-      "count": 68,
-      "percent": 74.7
+      "count": 76,
+      "percent": 75.2
     },
     {
       "os": "Windows 10",
-      "count": 23,
-      "percent": 25.3
+      "count": 25,
+      "percent": 24.8
     }
   ],
   "gumroad": {
@@ -581,7 +586,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 364,
+    "total_installs": 368,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -604,8 +609,8 @@
       {
         "name": "Media Trim",
         "snap": "sc-media-trim",
-        "installs": 7,
-        "as_of": "2026-11-29"
+        "installs": 11,
+        "as_of": "2026-11-30"
       },
       {
         "name": "PDF Knife",
@@ -671,15 +676,15 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 202
+        "count": 204
       },
       {
         "os": "ubuntu/24.04",
-        "count": 70
+        "count": 71
       },
       {
         "os": "zorin/18",
-        "count": 23
+        "count": 24
       },
       {
         "os": "ubuntu/26.10",
@@ -833,11 +838,11 @@
       },
       {
         "code": "ES",
-        "count": 13
+        "count": 14
       },
       {
         "code": "NL",
-        "count": 10
+        "count": 11
       },
       {
         "code": "RU",
@@ -845,6 +850,10 @@
       },
       {
         "code": "AU",
+        "count": 7
+      },
+      {
+        "code": "PL",
         "count": 7
       },
       {
@@ -857,10 +866,6 @@
       },
       {
         "code": "IT",
-        "count": 6
-      },
-      {
-        "code": "PL",
         "count": 6
       },
       {
@@ -937,6 +942,10 @@
       },
       {
         "code": "NO",
+        "count": 2
+      },
+      {
+        "code": "FI",
         "count": 2
       },
       {
@@ -1020,10 +1029,6 @@
         "count": 1
       },
       {
-        "code": "FI",
-        "count": 1
-      },
-      {
         "code": "LU",
         "count": 1
       },
@@ -1081,31 +1086,31 @@
         "assets": [
           {
             "name": "checksums_pulsecut_v1.0.1.sha256",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "PulseCut-1.0.1-linux-x64.tar.gz",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "PulseCut_Setup_v1.0.1.exe",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "PulseCut_v1.0.1_Portable.zip",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "sc-pulse-cut_1.0.1_amd64.deb",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "update-manifest.json",
-            "download_count": 0
+            "download_count": 1
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 1
           }
         ]
       },
@@ -4110,7 +4115,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-01 09:14:36 UTC"
+    "fetched": "2026-12-01 09:48:00 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4138,7 +4143,9 @@
         "2026-11-26|PL|Windows 10": 1,
         "2026-11-27|SE|Windows 11": 1,
         "2026-11-28|ES|Windows 11": 1,
-        "2026-11-28|US|Windows 11": 1
+        "2026-11-28|US|Windows 11": 1,
+        "2026-11-30|IN|Windows 10": 1,
+        "2026-11-30|US|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-13": 1,
@@ -4177,11 +4184,11 @@
         "2026-11-24|NP|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-01": 1,
         "2026-11-12": 1,
         "2026-11-14": 1,
         "2026-11-16": 1,
-        "2026-11-24": 1,
-        "2026-12-01": 1
+        "2026-11-24": 1
       },
       "failures": {}
     },
@@ -4227,7 +4234,8 @@
         "2026-11-18|MX|Windows 11": 1,
         "2026-11-20|IT|Windows 10": 1,
         "2026-11-23|PK|Windows 11": 1,
-        "2026-11-28|ID|Windows 11": 1
+        "2026-11-28|ID|Windows 11": 1,
+        "2026-11-30|IL|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-19": 1,
@@ -4278,7 +4286,14 @@
         "2026-11-29|PK|Windows 10": 1,
         "2026-11-29|PL|Windows 11": 1,
         "2026-11-29|TR|Windows 10": 1,
-        "2026-11-29|TR|Windows 11": 1
+        "2026-11-29|TR|Windows 11": 1,
+        "2026-11-30|AT|Windows 11": 1,
+        "2026-11-30|DZ|Windows 11": 1,
+        "2026-11-30|IQ|Windows 11": 1,
+        "2026-11-30|MA|Windows 10": 1,
+        "2026-11-30|SA|Windows 11": 1,
+        "2026-11-30|TR|Windows 11": 1,
+        "2026-11-30|US|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-24": 5,
