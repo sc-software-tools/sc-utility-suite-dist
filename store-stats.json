@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02 03:10:38 UTC",
+  "last_updated": "2026-12-02 03:43:50 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
-    "total_acquisitions": 79,
+    "total_acquisitions": 80,
     "total_installs": 101,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 39,
+      "acquisitions": 40,
       "installs": 50,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -586,13 +586,13 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 375,
+    "total_installs": 382,
     "snaps": [
       {
         "name": "Archive Unpacker",
         "snap": "sc-archive-unpacker",
-        "installs": 106,
-        "as_of": "2026-11-30"
+        "installs": 113,
+        "as_of": "2026-12-01"
       },
       {
         "name": "Dup Scrub",
@@ -658,7 +658,7 @@
         "name": "ROM & Disc Smith",
         "snap": "sc-rom-disc-smith",
         "installs": 1,
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-01"
       },
       {
         "name": "Pulse Studio",
@@ -676,11 +676,11 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 209
+        "count": 210
       },
       {
         "os": "ubuntu/24.04",
-        "count": 72
+        "count": 73
       },
       {
         "os": "zorin/18",
@@ -692,11 +692,11 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 12
+        "count": 14
       },
       {
         "os": "ubuntu/20.04",
-        "count": 5
+        "count": 6
       },
       {
         "os": "debian/13",
@@ -707,11 +707,11 @@
         "count": 4
       },
       {
-        "os": "ubuntu/18.04",
-        "count": 3
+        "os": "zorin/17",
+        "count": 4
       },
       {
-        "os": "zorin/17",
+        "os": "ubuntu/18.04",
         "count": 3
       },
       {
@@ -723,16 +723,16 @@
         "count": 2
       },
       {
+        "os": "fedora/45",
+        "count": 2
+      },
+      {
         "os": "neon/24.04",
         "count": 2
       },
       {
         "os": "ubuntu/11.26.11",
         "count": 2
-      },
-      {
-        "os": "fedora/45",
-        "count": 1
       },
       {
         "os": "ubuntu/24.10",
@@ -814,11 +814,11 @@
     "countries": [
       {
         "code": "US",
-        "count": 81
+        "count": 80
       },
       {
         "code": "DE",
-        "count": 37
+        "count": 38
       },
       {
         "code": "FR",
@@ -826,14 +826,14 @@
       },
       {
         "code": "CA",
-        "count": 21
-      },
-      {
-        "code": "BR",
-        "count": 17
+        "count": 20
       },
       {
         "code": "IN",
+        "count": 17
+      },
+      {
+        "code": "BR",
         "count": 16
       },
       {
@@ -841,35 +841,31 @@
         "count": 15
       },
       {
-        "code": "ES",
-        "count": 13
-      },
-      {
         "code": "RU",
-        "count": 13
+        "count": 15
       },
       {
-        "code": "IT",
-        "count": 8
-      },
-      {
-        "code": "NL",
-        "count": 8
+        "code": "ES",
+        "count": 12
       },
       {
         "code": "AU",
-        "count": 7
+        "count": 10
+      },
+      {
+        "code": "IT",
+        "count": 9
+      },
+      {
+        "code": "NL",
+        "count": 9
       },
       {
         "code": "PL",
-        "count": 7
+        "count": 9
       },
       {
-        "code": "BE",
-        "count": 5
-      },
-      {
-        "code": "ID",
+        "code": "CN",
         "count": 5
       },
       {
@@ -877,15 +873,7 @@
         "count": 5
       },
       {
-        "code": "CN",
-        "count": 4
-      },
-      {
-        "code": "TR",
-        "count": 4
-      },
-      {
-        "code": "CZ",
+        "code": "BE",
         "count": 4
       },
       {
@@ -893,7 +881,27 @@
         "count": 4
       },
       {
-        "code": "CL",
+        "code": "ID",
+        "count": 4
+      },
+      {
+        "code": "FI",
+        "count": 3
+      },
+      {
+        "code": "MX",
+        "count": 3
+      },
+      {
+        "code": "SE",
+        "count": 3
+      },
+      {
+        "code": "TR",
+        "count": 3
+      },
+      {
+        "code": "CZ",
         "count": 3
       },
       {
@@ -925,11 +933,11 @@
         "count": 2
       },
       {
-        "code": "NZ",
+        "code": "KE",
         "count": 2
       },
       {
-        "code": "PE",
+        "code": "NZ",
         "count": 2
       },
       {
@@ -937,7 +945,7 @@
         "count": 2
       },
       {
-        "code": "SE",
+        "code": "SK",
         "count": 2
       },
       {
@@ -945,15 +953,11 @@
         "count": 2
       },
       {
-        "code": "MX",
-        "count": 2
-      },
-      {
         "code": "NO",
         "count": 2
       },
       {
-        "code": "FI",
+        "code": "CL",
         "count": 2
       },
       {
@@ -961,11 +965,15 @@
         "count": 2
       },
       {
-        "code": "AE",
+        "code": "AM",
         "count": 1
       },
       {
         "code": "AR",
+        "count": 1
+      },
+      {
+        "code": "AZ",
         "count": 1
       },
       {
@@ -985,19 +993,15 @@
         "count": 1
       },
       {
-        "code": "LV",
-        "count": 1
-      },
-      {
         "code": "MD",
         "count": 1
       },
       {
-        "code": "PR",
+        "code": "PA",
         "count": 1
       },
       {
-        "code": "PS",
+        "code": "PR",
         "count": 1
       },
       {
@@ -1010,6 +1014,10 @@
       },
       {
         "code": "UA",
+        "count": 1
+      },
+      {
+        "code": "PE",
         "count": 1
       },
       {
@@ -1077,19 +1085,11 @@
         "count": 1
       },
       {
-        "code": "KE",
-        "count": 1
-      },
-      {
         "code": "MM",
         "count": 1
       },
       {
         "code": "MY",
-        "count": 1
-      },
-      {
-        "code": "SK",
         "count": 1
       },
       {
@@ -4381,7 +4381,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 03:11:55 UTC"
+    "fetched": "2026-12-02 03:45:09 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4414,6 +4414,7 @@
         "2026-11-30|US|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-01": 2,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-14": 2,
@@ -4425,8 +4426,7 @@
         "2026-11-23": 1,
         "2026-11-27": 1,
         "2026-11-28": 1,
-        "2026-11-30": 1,
-        "2026-12-01": 2
+        "2026-11-30": 1
       },
       "failures": {}
     },
@@ -4569,7 +4569,8 @@
         "2026-11-27": 10,
         "2026-11-28": 4,
         "2026-11-29": 9,
-        "2026-12-01": 6
+        "2026-12-01": 6,
+        "2026-12-02": 1
       },
       "failures": {
         "?": 0
