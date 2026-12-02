@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 00:56:56 UTC",
+  "last_updated": "2026-12-02 01:29:58 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 79,
@@ -1196,7 +1196,7 @@
         "assets": [
           {
             "name": "after-hours.m4a",
-            "download_count": 2
+            "download_count": 3
           },
           {
             "name": "arcade-night.m4a",
@@ -4365,7 +4365,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 00:57:59 UTC"
+    "fetched": "2026-12-02 01:31:18 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
