@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 02:37:53 UTC",
+  "last_updated": "2026-12-02 03:10:38 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 79,
@@ -586,7 +586,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 370,
+    "total_installs": 375,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -621,8 +621,8 @@
       {
         "name": "Screen Lens",
         "snap": "sc-screen-lens",
-        "installs": 35,
-        "as_of": "2026-11-30"
+        "installs": 40,
+        "as_of": "2026-12-01"
       },
       {
         "name": "USB Flasher",
@@ -676,15 +676,15 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 206
+        "count": 209
       },
       {
         "os": "ubuntu/24.04",
-        "count": 71
+        "count": 72
       },
       {
         "os": "zorin/18",
-        "count": 26
+        "count": 25
       },
       {
         "os": "ubuntu/26.10",
@@ -692,7 +692,7 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 10
+        "count": 12
       },
       {
         "os": "ubuntu/20.04",
@@ -703,12 +703,12 @@
         "count": 4
       },
       {
-        "os": "ubuntu/18.04",
+        "os": "ubuntu/25.10",
         "count": 4
       },
       {
-        "os": "ubuntu/25.10",
-        "count": 4
+        "os": "ubuntu/18.04",
+        "count": 3
       },
       {
         "os": "zorin/17",
@@ -748,6 +748,10 @@
       },
       {
         "os": "linuxmint/22.3",
+        "count": 1
+      },
+      {
+        "os": "zorin/16",
         "count": 1
       },
       {
@@ -810,46 +814,46 @@
     "countries": [
       {
         "code": "US",
-        "count": 80
+        "count": 81
       },
       {
         "code": "DE",
-        "count": 34
+        "count": 37
       },
       {
         "code": "FR",
-        "count": 26
+        "count": 25
       },
       {
         "code": "CA",
-        "count": 23
+        "count": 21
       },
       {
         "code": "BR",
-        "count": 18
+        "count": 17
+      },
+      {
+        "code": "IN",
+        "count": 16
       },
       {
         "code": "GB",
         "count": 15
       },
       {
-        "code": "IN",
-        "count": 15
-      },
-      {
         "code": "ES",
-        "count": 14
+        "count": 13
       },
       {
         "code": "RU",
-        "count": 12
-      },
-      {
-        "code": "NL",
-        "count": 9
+        "count": 13
       },
       {
         "code": "IT",
+        "count": 8
+      },
+      {
+        "code": "NL",
         "count": 8
       },
       {
@@ -861,16 +865,16 @@
         "count": 7
       },
       {
+        "code": "BE",
+        "count": 5
+      },
+      {
         "code": "ID",
-        "count": 6
+        "count": 5
       },
       {
         "code": "IR",
-        "count": 6
-      },
-      {
-        "code": "BE",
-        "count": 4
+        "count": 5
       },
       {
         "code": "CN",
@@ -897,12 +901,20 @@
         "count": 3
       },
       {
+        "code": "LK",
+        "count": 3
+      },
+      {
         "code": "PK",
         "count": 3
       },
       {
         "code": "GR",
         "count": 3
+      },
+      {
+        "code": "CH",
+        "count": 2
       },
       {
         "code": "CO",
@@ -929,6 +941,10 @@
         "count": 2
       },
       {
+        "code": "EG",
+        "count": 2
+      },
+      {
         "code": "MX",
         "count": 2
       },
@@ -941,10 +957,6 @@
         "count": 2
       },
       {
-        "code": "LK",
-        "count": 2
-      },
-      {
         "code": "ZA",
         "count": 2
       },
@@ -954,10 +966,6 @@
       },
       {
         "code": "AR",
-        "count": 1
-      },
-      {
-        "code": "CH",
         "count": 1
       },
       {
@@ -1017,10 +1025,6 @@
         "count": 1
       },
       {
-        "code": "EG",
-        "count": 1
-      },
-      {
         "code": "SA",
         "count": 1
       },
@@ -1033,7 +1037,19 @@
         "count": 1
       },
       {
+        "code": "BD",
+        "count": 1
+      },
+      {
         "code": "LU",
+        "count": 1
+      },
+      {
+        "code": "MG",
+        "count": 1
+      },
+      {
+        "code": "MW",
         "count": 1
       },
       {
@@ -1958,7 +1974,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 92
+            "download_count": 93
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2046,7 +2062,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 97
+            "download_count": 98
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4365,7 +4381,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 02:38:54 UTC"
+    "fetched": "2026-12-02 03:11:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
