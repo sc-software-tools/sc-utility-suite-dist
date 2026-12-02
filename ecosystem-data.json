@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 20:24:23 UTC",
+  "last_updated": "2026-12-02 20:59:30 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 88,
@@ -616,7 +616,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 388,
+    "total_installs": 399,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -693,8 +693,8 @@
       {
         "name": "Pulse Studio",
         "snap": "sc-pulse-studio",
-        "installs": 0,
-        "as_of": ""
+        "installs": 11,
+        "as_of": "2026-12-01"
       },
       {
         "name": "Pulse Cut",
@@ -706,11 +706,11 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 211
+        "count": 217
       },
       {
         "os": "ubuntu/24.04",
-        "count": 76
+        "count": 78
       },
       {
         "os": "zorin/18",
@@ -722,11 +722,15 @@
       },
       {
         "os": "ubuntu/26.10",
-        "count": 15
+        "count": 17
       },
       {
         "os": "ubuntu/20.04",
         "count": 7
+      },
+      {
+        "os": "zorin/17",
+        "count": 5
       },
       {
         "os": "debian/13",
@@ -734,10 +738,6 @@
       },
       {
         "os": "ubuntu/25.10",
-        "count": 4
-      },
-      {
-        "os": "zorin/17",
         "count": 4
       },
       {
@@ -852,19 +852,19 @@
     "countries": [
       {
         "code": "US",
-        "count": 90
+        "count": 94
       },
       {
         "code": "DE",
-        "count": 39
+        "count": 40
       },
       {
         "code": "FR",
-        "count": 23
+        "count": 24
       },
       {
         "code": "CA",
-        "count": 20
+        "count": 22
       },
       {
         "code": "IN",
@@ -875,16 +875,16 @@
         "count": 15
       },
       {
-        "code": "GB",
-        "count": 13
-      },
-      {
         "code": "IT",
-        "count": 13
+        "count": 14
       },
       {
         "code": "AU",
-        "count": 12
+        "count": 13
+      },
+      {
+        "code": "GB",
+        "count": 13
       },
       {
         "code": "RU",
@@ -896,7 +896,7 @@
       },
       {
         "code": "PL",
-        "count": 8
+        "count": 9
       },
       {
         "code": "ES",
@@ -2000,7 +2000,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 97
+            "download_count": 98
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2088,7 +2088,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 107
+            "download_count": 108
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 20:25:47 UTC"
+    "fetched": "2026-12-02 21:00:43 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4611,14 +4611,14 @@
         "2026-12-01|ZA|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-01": 8,
+        "2026-12-02": 5,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 9,
-        "2026-12-01": 8,
-        "2026-12-02": 5
+        "2026-11-29": 9
       },
       "failures": {
         "?": 0
