@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 11:31:21 UTC",
+  "last_updated": "2026-12-02 12:04:37 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 86,
@@ -616,7 +616,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 384,
+    "total_installs": 388,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -633,8 +633,8 @@
       {
         "name": "HEIC Studio",
         "snap": "sc-heic-studio",
-        "installs": 46,
-        "as_of": "2026-11-30"
+        "installs": 50,
+        "as_of": "2026-12-01"
       },
       {
         "name": "Media Trim",
@@ -706,7 +706,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 207
+        "count": 210
       },
       {
         "os": "ubuntu/24.04",
@@ -718,7 +718,7 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 16
+        "count": 17
       },
       {
         "os": "ubuntu/26.10",
@@ -726,7 +726,7 @@
       },
       {
         "os": "ubuntu/20.04",
-        "count": 6
+        "count": 7
       },
       {
         "os": "debian/13",
@@ -766,10 +766,6 @@
       },
       {
         "os": "ubuntu/24.10",
-        "count": 1
-      },
-      {
-        "os": "ubuntu/25.04",
         "count": 1
       },
       {
@@ -817,6 +813,10 @@
         "count": 1
       },
       {
+        "os": "ubuntu/25.04",
+        "count": 0
+      },
+      {
         "os": "ai-os/13",
         "count": 0
       },
@@ -852,27 +852,27 @@
     "countries": [
       {
         "code": "US",
-        "count": 89
+        "count": 90
       },
       {
         "code": "DE",
-        "count": 37
+        "count": 39
       },
       {
         "code": "FR",
         "count": 23
       },
       {
-        "code": "IN",
-        "count": 20
-      },
-      {
         "code": "CA",
         "count": 19
       },
       {
+        "code": "IN",
+        "count": 19
+      },
+      {
         "code": "BR",
-        "count": 16
+        "count": 15
       },
       {
         "code": "GB",
@@ -880,11 +880,11 @@
       },
       {
         "code": "IT",
-        "count": 12
+        "count": 13
       },
       {
         "code": "AU",
-        "count": 11
+        "count": 12
       },
       {
         "code": "RU",
@@ -915,7 +915,7 @@
         "count": 5
       },
       {
-        "code": "DK",
+        "code": "PK",
         "count": 5
       },
       {
@@ -927,7 +927,7 @@
         "count": 4
       },
       {
-        "code": "PK",
+        "code": "DK",
         "count": 4
       },
       {
@@ -963,6 +963,10 @@
         "count": 2
       },
       {
+        "code": "PR",
+        "count": 2
+      },
+      {
         "code": "PT",
         "count": 2
       },
@@ -992,6 +996,10 @@
       },
       {
         "code": "NO",
+        "count": 2
+      },
+      {
+        "code": "TH",
         "count": 2
       },
       {
@@ -1039,19 +1047,11 @@
         "count": 1
       },
       {
-        "code": "PR",
-        "count": 1
-      },
-      {
         "code": "QA",
         "count": 1
       },
       {
         "code": "UA",
-        "count": 1
-      },
-      {
-        "code": "BB",
         "count": 1
       },
       {
@@ -1063,11 +1063,7 @@
         "count": 1
       },
       {
-        "code": "SA",
-        "count": 1
-      },
-      {
-        "code": "TH",
+        "code": "TW",
         "count": 1
       },
       {
@@ -4411,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 11:32:40 UTC"
+    "fetched": "2026-12-02 12:05:56 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
