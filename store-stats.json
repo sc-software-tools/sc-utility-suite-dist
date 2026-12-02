@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 09:17:19 UTC",
+  "last_updated": "2026-12-02 09:51:22 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 83,
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 09:18:45 UTC"
+    "fetched": "2026-12-02 09:52:43 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4469,7 +4469,9 @@
         "2026-11-17": 1,
         "2026-11-20": 1
       },
-      "failures": {}
+      "failures": {
+        "?": 0
+      }
     },
     "9N4F9K6G90HK": {
       "installs": {
@@ -4506,7 +4508,9 @@
         "2026-11-23": 1,
         "2026-12-01": 1
       },
-      "failures": {}
+      "failures": {
+        "?": 0
+      }
     },
     "9NQLSS021G6T": {
       "installs": {
