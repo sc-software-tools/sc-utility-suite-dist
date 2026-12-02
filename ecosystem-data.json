@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02 07:37:31 UTC",
+  "last_updated": "2026-12-02 08:10:48 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
-    "total_acquisitions": 82,
+    "total_acquisitions": 83,
     "total_installs": 119,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 41,
+      "acquisitions": 42,
       "installs": 61,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -616,7 +616,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 383,
+    "total_installs": 384,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -628,7 +628,7 @@
         "name": "Dup Scrub",
         "snap": "sc-dup-scrub",
         "installs": 16,
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       {
         "name": "HEIC Studio",
@@ -675,8 +675,8 @@
       {
         "name": "FileFlow",
         "snap": "sc-file-flow",
-        "installs": 1,
-        "as_of": "2026-11-30"
+        "installs": 2,
+        "as_of": "2026-12-01"
       },
       {
         "name": "PaperTrail",
@@ -706,7 +706,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 210
+        "count": 211
       },
       {
         "os": "ubuntu/24.04",
@@ -714,14 +714,14 @@
       },
       {
         "os": "zorin/18",
-        "count": 26
-      },
-      {
-        "os": "ubuntu/26.10",
-        "count": 16
+        "count": 27
       },
       {
         "os": "ubuntu/22.04",
+        "count": 15
+      },
+      {
+        "os": "ubuntu/26.10",
         "count": 15
       },
       {
@@ -844,11 +844,11 @@
     "countries": [
       {
         "code": "US",
-        "count": 80
+        "count": 81
       },
       {
         "code": "DE",
-        "count": 39
+        "count": 38
       },
       {
         "code": "FR",
@@ -879,16 +879,16 @@
         "count": 11
       },
       {
+        "code": "IT",
+        "count": 11
+      },
+      {
         "code": "AU",
         "count": 10
       },
       {
-        "code": "IT",
-        "count": 10
-      },
-      {
         "code": "NL",
-        "count": 9
+        "count": 10
       },
       {
         "code": "PL",
@@ -1048,10 +1048,6 @@
       },
       {
         "code": "UA",
-        "count": 1
-      },
-      {
-        "code": "PE",
         "count": 1
       },
       {
@@ -2004,7 +2000,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 93
+            "download_count": 95
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -3382,7 +3378,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 67
+            "download_count": 69
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3630,7 +3626,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
-            "download_count": 42
+            "download_count": 44
           },
           {
             "name": "HeicStudio_v1.2.0_Portable.zip",
@@ -3790,7 +3786,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 69
+            "download_count": 71
           },
           {
             "name": "HeicStudio_v1.1.2_Portable.zip",
@@ -4411,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 07:38:50 UTC"
+    "fetched": "2026-12-02 08:11:54 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4448,7 +4444,6 @@
         "2026-12-01|RS|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-01": 2,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-14": 2,
@@ -4460,7 +4455,8 @@
         "2026-11-23": 1,
         "2026-11-27": 1,
         "2026-11-28": 1,
-        "2026-11-30": 1
+        "2026-11-30": 1,
+        "2026-12-01": 2
       },
       "failures": {}
     },
@@ -4618,7 +4614,7 @@
         "2026-11-28": 4,
         "2026-11-29": 9,
         "2026-12-01": 6,
-        "2026-12-02": 2
+        "2026-12-02": 3
       },
       "failures": {
         "?": 0
