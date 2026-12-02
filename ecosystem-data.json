@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 12:37:57 UTC",
+  "last_updated": "2026-12-02 13:11:07 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 86,
@@ -1560,7 +1560,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.8.exe",
-            "download_count": 7
+            "download_count": 8
           },
           {
             "name": "RomDiscSmith_v1.2.8_Portable.zip",
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 12:39:08 UTC"
+    "fetched": "2026-12-02 13:12:30 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4524,13 +4524,13 @@
         "2026-11-29|IN|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-02": 1,
         "2026-11-11": 1,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-17": 2,
         "2026-11-25": 2,
-        "2026-11-29": 1
+        "2026-11-29": 1,
+        "2026-12-02": 1
       },
       "failures": {}
     },
