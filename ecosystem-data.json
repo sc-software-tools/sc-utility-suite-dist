@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02 04:50:25 UTC",
+  "last_updated": "2026-12-02 05:23:50 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
-    "total_acquisitions": 80,
+    "total_acquisitions": 81,
     "total_installs": 101,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 40,
+      "acquisitions": 41,
       "installs": 50,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -4381,7 +4381,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 04:51:55 UTC"
+    "fetched": "2026-12-02 05:25:09 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4563,14 +4563,14 @@
         "2026-11-30|US|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-01": 6,
-        "2026-12-02": 1,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 9
+        "2026-11-29": 9,
+        "2026-12-01": 6,
+        "2026-12-02": 2
       },
       "failures": {
         "?": 0
