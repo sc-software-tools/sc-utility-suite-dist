@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02 09:51:22 UTC",
+  "last_updated": "2026-12-02 10:24:41 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
-    "total_acquisitions": 83,
+    "total_acquisitions": 86,
     "total_installs": 119,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -13,7 +13,7 @@
     {
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
-      "acquisitions": 16,
+      "acquisitions": 17,
       "installs": 30,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 42,
+      "acquisitions": 44,
       "installs": 61,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 09:52:43 UTC"
+    "fetched": "2026-12-02 10:25:59 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4456,7 +4456,7 @@
         "2026-11-27": 1,
         "2026-11-28": 1,
         "2026-11-30": 1,
-        "2026-12-01": 2
+        "2026-12-01": 3
       },
       "failures": {}
     },
@@ -4617,7 +4617,7 @@
         "2026-11-27": 10,
         "2026-11-28": 4,
         "2026-11-29": 9,
-        "2026-12-01": 6,
+        "2026-12-01": 8,
         "2026-12-02": 3
       },
       "failures": {
