@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 16:31:10 UTC",
+  "last_updated": "2026-12-02 17:04:41 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 87,
@@ -1956,7 +1956,7 @@
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 18
+            "download_count": 20
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
@@ -1984,7 +1984,7 @@
           },
           {
             "name": "DupScrub_Setup_v1.2.7.exe",
-            "download_count": 12
+            "download_count": 14
           },
           {
             "name": "DupScrub_v1.2.7_Portable.zip",
@@ -2000,7 +2000,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 95
+            "download_count": 96
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2016,7 +2016,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.7.exe",
-            "download_count": 11
+            "download_count": 12
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
@@ -2032,7 +2032,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.7.exe",
-            "download_count": 12
+            "download_count": 13
           },
           {
             "name": "PdfKnife_v1.2.7_Portable.zip",
@@ -2080,7 +2080,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.7.exe",
-            "download_count": 11
+            "download_count": 13
           },
           {
             "name": "ScreenLens_v1.2.7_Portable.zip",
@@ -2088,7 +2088,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 103
+            "download_count": 105
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2120,7 +2120,7 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 18
+            "download_count": 19
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 16:32:40 UTC"
+    "fetched": "2026-12-02 17:05:54 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
