@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 13:11:07 UTC",
+  "last_updated": "2026-12-02 13:44:29 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 86,
@@ -664,7 +664,7 @@
         "name": "SC Utility Suite",
         "snap": "sc-utility-suite",
         "installs": 1,
-        "as_of": "2026-11-24"
+        "as_of": "2026-12-01"
       },
       {
         "name": "Creator Forge",
@@ -706,7 +706,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 210
+        "count": 211
       },
       {
         "os": "ubuntu/24.04",
@@ -864,7 +864,7 @@
       },
       {
         "code": "CA",
-        "count": 19
+        "count": 20
       },
       {
         "code": "IN",
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 13:12:30 UTC"
+    "fetched": "2026-12-02 13:46:01 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
