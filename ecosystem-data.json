@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 10:24:41 UTC",
+  "last_updated": "2026-12-02 10:58:04 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 86,
@@ -658,7 +658,7 @@
         "name": "USB Flasher",
         "snap": "sc-usb-flasher",
         "installs": 148,
-        "as_of": "2026-11-30"
+        "as_of": "2026-12-01"
       },
       {
         "name": "SC Utility Suite",
@@ -706,19 +706,19 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 211
+        "count": 207
       },
       {
         "os": "ubuntu/24.04",
-        "count": 73
+        "count": 76
       },
       {
         "os": "zorin/18",
-        "count": 27
+        "count": 24
       },
       {
         "os": "ubuntu/22.04",
-        "count": 15
+        "count": 16
       },
       {
         "os": "ubuntu/26.10",
@@ -726,7 +726,7 @@
       },
       {
         "os": "ubuntu/20.04",
-        "count": 5
+        "count": 6
       },
       {
         "os": "debian/13",
@@ -741,11 +741,11 @@
         "count": 4
       },
       {
-        "os": "ubuntu/18.04",
+        "os": "ubuntu/11.26.11",
         "count": 3
       },
       {
-        "os": "manjaro/",
+        "os": "ubuntu/18.04",
         "count": 3
       },
       {
@@ -757,12 +757,12 @@
         "count": 2
       },
       {
-        "os": "neon/24.04",
+        "os": "manjaro/",
         "count": 2
       },
       {
-        "os": "ubuntu/11.26.11",
-        "count": 2
+        "os": "neon/24.04",
+        "count": 1
       },
       {
         "os": "ubuntu/24.10",
@@ -789,7 +789,7 @@
         "count": 1
       },
       {
-        "os": "garuda/",
+        "os": "elementary/8",
         "count": 1
       },
       {
@@ -801,7 +801,19 @@
         "count": 1
       },
       {
+        "os": "ubuntu/10",
+        "count": 1
+      },
+      {
         "os": "ubuntu/16.04",
+        "count": 1
+      },
+      {
+        "os": "ubuntu/21.10",
+        "count": 1
+      },
+      {
+        "os": "zorin/15",
         "count": 1
       },
       {
@@ -810,6 +822,10 @@
       },
       {
         "os": "arch/",
+        "count": 0
+      },
+      {
+        "os": "garuda/",
         "count": 0
       },
       {
@@ -825,15 +841,7 @@
         "count": 0
       },
       {
-        "os": "ubuntu/10",
-        "count": 0
-      },
-      {
         "os": "ubuntu/11.26.10",
-        "count": 0
-      },
-      {
-        "os": "ubuntu/21.10",
         "count": 0
       },
       {
@@ -844,23 +852,23 @@
     "countries": [
       {
         "code": "US",
-        "count": 81
+        "count": 89
       },
       {
         "code": "DE",
-        "count": 38
+        "count": 37
       },
       {
         "code": "FR",
-        "count": 25
-      },
-      {
-        "code": "CA",
-        "count": 20
+        "count": 23
       },
       {
         "code": "IN",
-        "count": 17
+        "count": 20
+      },
+      {
+        "code": "CA",
+        "count": 19
       },
       {
         "code": "BR",
@@ -868,23 +876,19 @@
       },
       {
         "code": "GB",
-        "count": 15
-      },
-      {
-        "code": "RU",
-        "count": 15
-      },
-      {
-        "code": "ES",
-        "count": 11
+        "count": 13
       },
       {
         "code": "IT",
-        "count": 11
+        "count": 12
       },
       {
         "code": "AU",
-        "count": 10
+        "count": 11
+      },
+      {
+        "code": "RU",
+        "count": 11
       },
       {
         "code": "NL",
@@ -892,58 +896,54 @@
       },
       {
         "code": "PL",
-        "count": 9
+        "count": 8
       },
       {
-        "code": "CN",
-        "count": 5
-      },
-      {
-        "code": "IR",
-        "count": 5
-      },
-      {
-        "code": "BE",
-        "count": 4
-      },
-      {
-        "code": "DK",
-        "count": 4
-      },
-      {
-        "code": "ID",
-        "count": 4
+        "code": "ES",
+        "count": 7
       },
       {
         "code": "FI",
-        "count": 3
+        "count": 6
+      },
+      {
+        "code": "BE",
+        "count": 5
       },
       {
         "code": "MX",
+        "count": 5
+      },
+      {
+        "code": "DK",
+        "count": 5
+      },
+      {
+        "code": "CN",
+        "count": 4
+      },
+      {
+        "code": "IR",
+        "count": 4
+      },
+      {
+        "code": "PK",
+        "count": 4
+      },
+      {
+        "code": "GR",
+        "count": 4
+      },
+      {
+        "code": "KE",
         "count": 3
       },
       {
-        "code": "SE",
-        "count": 3
-      },
-      {
-        "code": "TR",
-        "count": 3
-      },
-      {
-        "code": "CZ",
+        "code": "ID",
         "count": 3
       },
       {
         "code": "LK",
-        "count": 3
-      },
-      {
-        "code": "PK",
-        "count": 3
-      },
-      {
-        "code": "GR",
         "count": 3
       },
       {
@@ -959,10 +959,6 @@
         "count": 2
       },
       {
-        "code": "KE",
-        "count": 2
-      },
-      {
         "code": "NZ",
         "count": 2
       },
@@ -971,7 +967,23 @@
         "count": 2
       },
       {
+        "code": "RS",
+        "count": 2
+      },
+      {
+        "code": "SE",
+        "count": 2
+      },
+      {
         "code": "SK",
+        "count": 2
+      },
+      {
+        "code": "TR",
+        "count": 2
+      },
+      {
+        "code": "CZ",
         "count": 2
       },
       {
@@ -983,19 +995,11 @@
         "count": 2
       },
       {
-        "code": "VN",
+        "code": "MA",
         "count": 2
       },
       {
         "code": "CL",
-        "count": 2
-      },
-      {
-        "code": "RO",
-        "count": 2
-      },
-      {
-        "code": "ZA",
         "count": 2
       },
       {
@@ -1043,10 +1047,6 @@
         "count": 1
       },
       {
-        "code": "RS",
-        "count": 1
-      },
-      {
         "code": "UA",
         "count": 1
       },
@@ -1071,7 +1071,7 @@
         "count": 1
       },
       {
-        "code": "MA",
+        "code": "VN",
         "count": 1
       },
       {
@@ -1095,15 +1095,7 @@
         "count": 1
       },
       {
-        "code": "BO",
-        "count": 1
-      },
-      {
         "code": "CI",
-        "count": 1
-      },
-      {
-        "code": "CM",
         "count": 1
       },
       {
@@ -1111,7 +1103,11 @@
         "count": 1
       },
       {
-        "code": "IE",
+        "code": "KW",
+        "count": 1
+      },
+      {
+        "code": "LV",
         "count": 1
       },
       {
@@ -1119,11 +1115,19 @@
         "count": 1
       },
       {
-        "code": "MY",
+        "code": "NI",
         "count": 1
       },
       {
-        "code": "VE",
+        "code": "RO",
+        "count": 1
+      },
+      {
+        "code": "UY",
+        "count": 1
+      },
+      {
+        "code": "ZA",
         "count": 1
       }
     ]
@@ -2088,7 +2092,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 99
+            "download_count": 100
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4407,7 +4411,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 10:25:59 UTC"
+    "fetched": "2026-12-02 10:59:30 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
