@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 15:24:38 UTC",
+  "last_updated": "2026-12-02 15:57:56 UTC",
   "date_range": "all time to 2026-12-02",
   "summary": {
     "total_acquisitions": 87,
@@ -2088,7 +2088,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 102
+            "download_count": 103
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4407,7 +4407,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-02 15:25:51 UTC"
+    "fetched": "2026-12-02 15:59:09 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4611,14 +4611,14 @@
         "2026-12-01|ZA|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-01": 8,
+        "2026-12-02": 4,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 9,
-        "2026-12-01": 8,
-        "2026-12-02": 4
+        "2026-11-29": 9
       },
       "failures": {
         "?": 0
