@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 12:40:21 UTC",
+  "last_updated": "2026-12-03 13:13:20 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
-    "total_acquisitions": 88,
+    "total_acquisitions": 89,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 46,
+      "acquisitions": 47,
       "installs": 70,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2092,7 +2092,7 @@
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "PdfKnife-1.2.7-linux-x64.tar.gz",
@@ -2156,7 +2156,7 @@
           },
           {
             "name": "ScreenLens_v1.2.7_Portable.zip",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
@@ -2192,11 +2192,11 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 21
+            "download_count": 22
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
-            "download_count": 8
+            "download_count": 9
           }
         ]
       },
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 12:41:23 UTC"
+    "fetched": "2026-12-03 13:14:56 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4699,7 +4699,7 @@
         "2026-11-29": 9,
         "2026-12-01": 6,
         "2026-12-02": 6,
-        "2026-12-03": 1
+        "2026-12-03": 2
       },
       "failures": {
         "?": 0
