@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 01:01:11 UTC",
+  "last_updated": "2026-12-03 01:36:43 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 89,
@@ -616,7 +616,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 396,
+    "total_installs": 393,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -693,8 +693,8 @@
       {
         "name": "Pulse Studio",
         "snap": "sc-pulse-studio",
-        "installs": 11,
-        "as_of": "2026-12-01"
+        "installs": 8,
+        "as_of": "2026-12-02"
       },
       {
         "name": "Pulse Cut",
@@ -706,7 +706,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 215
+        "count": 213
       },
       {
         "os": "ubuntu/24.04",
@@ -722,7 +722,7 @@
       },
       {
         "os": "ubuntu/26.10",
-        "count": 17
+        "count": 16
       },
       {
         "os": "ubuntu/20.04",
@@ -848,11 +848,11 @@
     "countries": [
       {
         "code": "US",
-        "count": 93
+        "count": 92
       },
       {
         "code": "DE",
-        "count": 38
+        "count": 37
       },
       {
         "code": "FR",
@@ -860,7 +860,7 @@
       },
       {
         "code": "CA",
-        "count": 21
+        "count": 20
       },
       {
         "code": "IN",
@@ -1148,7 +1148,7 @@
           },
           {
             "name": "PulseCut_Setup_v1.1.1.exe",
-            "download_count": 6
+            "download_count": 7
           },
           {
             "name": "PulseCut_v1.1.1_Portable.zip",
@@ -1504,11 +1504,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 1
           }
         ]
       },
@@ -2038,7 +2038,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 99
+            "download_count": 100
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2126,7 +2126,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 110
+            "download_count": 111
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4445,7 +4445,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 01:02:17 UTC"
+    "fetched": "2026-12-03 01:37:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4482,7 +4482,6 @@
         "2026-12-01|RS|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-01": 3,
         "2026-11-12": 1,
         "2026-11-13": 1,
         "2026-11-14": 2,
@@ -4494,7 +4493,8 @@
         "2026-11-23": 1,
         "2026-11-27": 1,
         "2026-11-28": 1,
-        "2026-11-30": 1
+        "2026-11-30": 1,
+        "2026-12-01": 3
       },
       "failures": {}
     },
@@ -4649,14 +4649,14 @@
         "2026-12-01|ZA|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-01": 8,
+        "2026-12-02": 6,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
-        "2026-11-29": 9,
-        "2026-12-01": 8,
-        "2026-12-02": 6
+        "2026-11-29": 9
       },
       "failures": {
         "?": 0
