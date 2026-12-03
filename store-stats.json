@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 08:47:50 UTC",
+  "last_updated": "2026-12-03 09:20:54 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
-    "total_acquisitions": 87,
+    "total_acquisitions": 88,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 45,
+      "acquisitions": 46,
       "installs": 70,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2168,7 +2168,7 @@
           },
           {
             "name": "SuiteHub-1.2.7-linux-x64.tar.gz",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "SuiteHub-1.2.7-x86_64.AppImage",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 08:49:05 UTC"
+    "fetched": "2026-12-03 09:22:08 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4698,7 +4698,8 @@
         "2026-11-28": 4,
         "2026-11-29": 9,
         "2026-12-01": 6,
-        "2026-12-02": 6
+        "2026-12-02": 6,
+        "2026-12-03": 1
       },
       "failures": {
         "?": 0
