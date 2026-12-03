@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 07:41:17 UTC",
+  "last_updated": "2026-12-03 08:14:40 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 87,
@@ -616,13 +616,13 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 398,
+    "total_installs": 416,
     "snaps": [
       {
         "name": "Archive Unpacker",
         "snap": "sc-archive-unpacker",
-        "installs": 113,
-        "as_of": "2026-12-01"
+        "installs": 131,
+        "as_of": "2026-12-02"
       },
       {
         "name": "Dup Scrub",
@@ -706,11 +706,11 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 216
+        "count": 227
       },
       {
         "os": "ubuntu/24.04",
-        "count": 78
+        "count": 80
       },
       {
         "os": "zorin/18",
@@ -718,15 +718,15 @@
       },
       {
         "os": "ubuntu/22.04",
-        "count": 18
+        "count": 19
       },
       {
         "os": "ubuntu/26.10",
-        "count": 16
+        "count": 18
       },
       {
         "os": "ubuntu/20.04",
-        "count": 6
+        "count": 7
       },
       {
         "os": "zorin/17",
@@ -741,6 +741,10 @@
         "count": 4
       },
       {
+        "os": "fedora/44",
+        "count": 3
+      },
+      {
         "os": "ubuntu/11.26.11",
         "count": 3
       },
@@ -749,16 +753,16 @@
         "count": 3
       },
       {
-        "os": "fedora/44",
-        "count": 2
-      },
-      {
-        "os": "fedora/45",
+        "os": "zorin/16",
         "count": 2
       },
       {
         "os": "manjaro/",
         "count": 2
+      },
+      {
+        "os": "fedora/45",
+        "count": 1
       },
       {
         "os": "neon/24.04",
@@ -778,10 +782,6 @@
       },
       {
         "os": "linuxmint/22.3",
-        "count": 1
-      },
-      {
-        "os": "zorin/16",
         "count": 1
       },
       {
@@ -848,54 +848,58 @@
     "countries": [
       {
         "code": "US",
-        "count": 95
+        "count": 96
       },
       {
         "code": "DE",
-        "count": 38
-      },
-      {
-        "code": "FR",
-        "count": 24
+        "count": 40
       },
       {
         "code": "CA",
-        "count": 20
+        "count": 22
+      },
+      {
+        "code": "FR",
+        "count": 22
       },
       {
         "code": "IN",
-        "count": 20
+        "count": 21
       },
       {
         "code": "BR",
         "count": 16
       },
       {
-        "code": "IT",
-        "count": 14
-      },
-      {
-        "code": "AU",
-        "count": 13
-      },
-      {
         "code": "GB",
+        "count": 15
+      },
+      {
+        "code": "IT",
         "count": 13
       },
       {
         "code": "RU",
-        "count": 11
+        "count": 13
       },
       {
         "code": "NL",
-        "count": 9
+        "count": 12
       },
       {
-        "code": "PL",
-        "count": 8
+        "code": "AU",
+        "count": 10
       },
       {
         "code": "ES",
+        "count": 10
+      },
+      {
+        "code": "BE",
+        "count": 7
+      },
+      {
+        "code": "PL",
         "count": 7
       },
       {
@@ -907,7 +911,15 @@
         "count": 6
       },
       {
-        "code": "BE",
+        "code": "ID",
+        "count": 5
+      },
+      {
+        "code": "IR",
+        "count": 5
+      },
+      {
+        "code": "PK",
         "count": 5
       },
       {
@@ -915,15 +927,7 @@
         "count": 4
       },
       {
-        "code": "IR",
-        "count": 4
-      },
-      {
         "code": "DK",
-        "count": 4
-      },
-      {
-        "code": "PK",
         "count": 4
       },
       {
@@ -931,16 +935,24 @@
         "count": 4
       },
       {
-        "code": "KE",
+        "code": "EG",
         "count": 3
       },
       {
-        "code": "ID",
+        "code": "NO",
+        "count": 3
+      },
+      {
+        "code": "TR",
         "count": 3
       },
       {
         "code": "LK",
         "count": 3
+      },
+      {
+        "code": "BG",
+        "count": 2
       },
       {
         "code": "CH",
@@ -955,7 +967,7 @@
         "count": 2
       },
       {
-        "code": "NZ",
+        "code": "IE",
         "count": 2
       },
       {
@@ -971,31 +983,15 @@
         "count": 2
       },
       {
-        "code": "SE",
-        "count": 2
-      },
-      {
         "code": "SK",
         "count": 2
       },
       {
-        "code": "TR",
-        "count": 2
-      },
-      {
-        "code": "UA",
+        "code": "ZA",
         "count": 2
       },
       {
         "code": "CZ",
-        "count": 2
-      },
-      {
-        "code": "EG",
-        "count": 2
-      },
-      {
-        "code": "NO",
         "count": 2
       },
       {
@@ -1007,7 +1003,11 @@
         "count": 2
       },
       {
-        "code": "AM",
+        "code": "KE",
+        "count": 2
+      },
+      {
+        "code": "AE",
         "count": 1
       },
       {
@@ -1039,11 +1039,23 @@
         "count": 1
       },
       {
-        "code": "PA",
+        "code": "PE",
         "count": 1
       },
       {
-        "code": "QA",
+        "code": "PS",
+        "count": 1
+      },
+      {
+        "code": "SE",
+        "count": 1
+      },
+      {
+        "code": "SO",
+        "count": 1
+      },
+      {
+        "code": "NZ",
         "count": 1
       },
       {
@@ -1051,15 +1063,7 @@
         "count": 1
       },
       {
-        "code": "BG",
-        "count": 1
-      },
-      {
         "code": "CR",
-        "count": 1
-      },
-      {
-        "code": "IE",
         "count": 1
       },
       {
@@ -1068,6 +1072,10 @@
       },
       {
         "code": "TH",
+        "count": 1
+      },
+      {
+        "code": "UA",
         "count": 1
       },
       {
@@ -1124,10 +1132,6 @@
       },
       {
         "code": "UY",
-        "count": 1
-      },
-      {
-        "code": "ZA",
         "count": 1
       }
     ]
@@ -1618,7 +1622,7 @@
           },
           {
             "name": "sc-pulse-studio_1.2.8_amd64.deb",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "sc-rom-disc-smith_1.2.8_amd64.deb",
@@ -3350,11 +3354,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 0
+            "download_count": 1
           }
         ]
       },
@@ -4445,7 +4449,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 07:42:39 UTC"
+    "fetched": "2026-12-03 08:15:59 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
