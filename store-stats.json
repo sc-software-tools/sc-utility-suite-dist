@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 17:17:50 UTC",
+  "last_updated": "2026-12-03 17:51:18 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 92,
@@ -2056,7 +2056,7 @@
           },
           {
             "name": "DupScrub_Setup_v1.2.7.exe",
-            "download_count": 15
+            "download_count": 17
           },
           {
             "name": "DupScrub_v1.2.7_Portable.zip",
@@ -2192,7 +2192,7 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 22
+            "download_count": 24
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
@@ -3450,7 +3450,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 70
+            "download_count": 71
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 17:19:00 UTC"
+    "fetched": "2026-12-03 17:52:36 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
