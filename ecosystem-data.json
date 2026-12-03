@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 14:20:23 UTC",
+  "last_updated": "2026-12-03 14:53:43 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
-    "total_acquisitions": 89,
+    "total_acquisitions": 90,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -31,7 +31,7 @@
     {
       "name": "HEIC Studio",
       "product_id": "9N4F9K6G90HK",
-      "acquisitions": 5,
+      "acquisitions": 6,
       "installs": 8,
       "inapp_purchases": 1,
       "inapp_revenue_usd": 4.42,
@@ -2072,7 +2072,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 105
+            "download_count": 106
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2160,7 +2160,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 115
+            "download_count": 116
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 14:21:34 UTC"
+    "fetched": "2026-12-03 14:55:01 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4561,7 +4561,8 @@
         "2026-11-14": 1,
         "2026-11-16": 1,
         "2026-11-24": 1,
-        "2026-12-01": 1
+        "2026-12-01": 1,
+        "2026-12-03": 1
       },
       "failures": {}
     },
