@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 15:26:53 UTC",
+  "last_updated": "2026-12-03 16:18:24 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 90,
@@ -736,54 +736,38 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 201
+        "count": 154
       },
       {
         "os": "ubuntu/24.04",
-        "count": 77
+        "count": 53
       },
       {
         "os": "zorin/18",
-        "count": 22
-      },
-      {
-        "os": "ubuntu/26.10",
-        "count": 18
+        "count": 16
       },
       {
         "os": "ubuntu/22.04",
-        "count": 10
+        "count": 16
       },
       {
-        "os": "zorin/17",
-        "count": 5
-      },
-      {
-        "os": "debian/13",
-        "count": 4
+        "os": "ubuntu/26.10",
+        "count": 13
       },
       {
         "os": "ubuntu/20.04",
         "count": 4
       },
       {
-        "os": "ubuntu/25.10",
-        "count": 4
-      },
-      {
-        "os": "fedora/44",
-        "count": 3
-      },
-      {
         "os": "ubuntu/11.26.11",
         "count": 3
       },
       {
-        "os": "ubuntu/18.04",
+        "os": "debian/13",
         "count": 2
       },
       {
-        "os": "zorin/16",
+        "os": "fedora/44",
         "count": 2
       },
       {
@@ -791,19 +775,35 @@
         "count": 2
       },
       {
+        "os": "ubuntu/18.04",
+        "count": 2
+      },
+      {
+        "os": "ubuntu/25.10",
+        "count": 2
+      },
+      {
+        "os": "zorin/17",
+        "count": 2
+      },
+      {
         "os": "fedora/45",
         "count": 1
       },
       {
-        "os": "neon/24.04",
+        "os": "linuxmint/22",
         "count": 1
       },
       {
-        "os": "ubuntu/24.10",
+        "os": "ubuntu/25.04",
         "count": 1
       },
       {
         "os": "linuxmint/22.3",
+        "count": 1
+      },
+      {
+        "os": "zorin/16",
         "count": 1
       },
       {
@@ -839,10 +839,6 @@
         "count": 1
       },
       {
-        "os": "ubuntu/25.04",
-        "count": 0
-      },
-      {
         "os": "ai-os/13",
         "count": 0
       },
@@ -852,6 +848,10 @@
       },
       {
         "os": "kali/2026.3",
+        "count": 0
+      },
+      {
+        "os": "neon/24.04",
         "count": 0
       },
       {
@@ -874,103 +874,67 @@
     "countries": [
       {
         "code": "US",
-        "count": 58
-      },
-      {
-        "code": "DE",
-        "count": 17
-      },
-      {
-        "code": "IN",
         "count": 13
       },
       {
-        "code": "CA",
-        "count": 11
-      },
-      {
-        "code": "BR",
-        "count": 10
-      },
-      {
-        "code": "FR",
-        "count": 9
-      },
-      {
-        "code": "AU",
-        "count": 8
-      },
-      {
-        "code": "IT",
+        "code": "IN",
         "count": 7
       },
       {
-        "code": "PL",
-        "count": 6
+        "code": "CA",
+        "count": 5
       },
       {
-        "code": "FI",
-        "count": 5
+        "code": "DE",
+        "count": 4
+      },
+      {
+        "code": "BR",
+        "count": 4
+      },
+      {
+        "code": "FR",
+        "count": 3
       },
       {
         "code": "NL",
-        "count": 5
-      },
-      {
-        "code": "GB",
-        "count": 5
-      },
-      {
-        "code": "DK",
-        "count": 4
-      },
-      {
-        "code": "BE",
-        "count": 4
-      },
-      {
-        "code": "PK",
-        "count": 4
-      },
-      {
-        "code": "GR",
-        "count": 4
-      },
-      {
-        "code": "ID",
         "count": 3
+      },
+      {
+        "code": "PL",
+        "count": 3
+      },
+      {
+        "code": "FI",
+        "count": 2
       },
       {
         "code": "IR",
-        "count": 3
+        "count": 2
+      },
+      {
+        "code": "IT",
+        "count": 2
       },
       {
         "code": "LK",
-        "count": 3
+        "count": 2
       },
       {
-        "code": "RU",
-        "count": 3
+        "code": "PK",
+        "count": 2
       },
       {
-        "code": "MX",
-        "count": 3
+        "code": "DK",
+        "count": 1
+      },
+      {
+        "code": "ID",
+        "count": 1
       },
       {
         "code": "MA",
-        "count": 2
-      },
-      {
-        "code": "ES",
-        "count": 2
-      },
-      {
-        "code": "CL",
-        "count": 2
-      },
-      {
-        "code": "KE",
-        "count": 2
+        "count": 1
       },
       {
         "code": "VN",
@@ -981,11 +945,19 @@
         "count": 1
       },
       {
+        "code": "BE",
+        "count": 1
+      },
+      {
         "code": "CH",
         "count": 1
       },
       {
         "code": "EG",
+        "count": 1
+      },
+      {
+        "code": "ES",
         "count": 1
       },
       {
@@ -1005,71 +977,15 @@
         "count": 1
       },
       {
+        "code": "RU",
+        "count": 1
+      },
+      {
         "code": "TN",
         "count": 1
       },
       {
-        "code": "CI",
-        "count": 1
-      },
-      {
-        "code": "CN",
-        "count": 1
-      },
-      {
-        "code": "CZ",
-        "count": 1
-      },
-      {
-        "code": "GA",
-        "count": 1
-      },
-      {
-        "code": "HR",
-        "count": 1
-      },
-      {
-        "code": "KW",
-        "count": 1
-      },
-      {
-        "code": "LV",
-        "count": 1
-      },
-      {
-        "code": "MM",
-        "count": 1
-      },
-      {
-        "code": "NI",
-        "count": 1
-      },
-      {
-        "code": "NO",
-        "count": 1
-      },
-      {
-        "code": "RO",
-        "count": 1
-      },
-      {
-        "code": "RS",
-        "count": 1
-      },
-      {
-        "code": "SK",
-        "count": 1
-      },
-      {
-        "code": "TR",
-        "count": 1
-      },
-      {
-        "code": "UY",
-        "count": 1
-      },
-      {
-        "code": "ZA",
+        "code": "AU",
         "count": 1
       }
     ]
@@ -4387,7 +4303,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 15:46:02 UTC"
+    "fetched": "2026-12-03 16:45:30 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
