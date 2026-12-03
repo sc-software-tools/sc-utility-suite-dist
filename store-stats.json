@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 12:07:03 UTC",
+  "last_updated": "2026-12-03 12:40:21 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 88,
@@ -2072,7 +2072,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 104
+            "download_count": 105
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2088,7 +2088,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.7.exe",
-            "download_count": 13
+            "download_count": 14
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 12:08:22 UTC"
+    "fetched": "2026-12-03 12:41:23 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
