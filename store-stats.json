@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 16:18:24 UTC",
+  "last_updated": "2026-12-03 17:17:50 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
-    "total_acquisitions": 90,
+    "total_acquisitions": 92,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 47,
+      "acquisitions": 49,
       "installs": 70,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -736,38 +736,54 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 154
+        "count": 227
       },
       {
         "os": "ubuntu/24.04",
-        "count": 53
+        "count": 80
       },
       {
         "os": "zorin/18",
-        "count": 16
+        "count": 24
       },
       {
         "os": "ubuntu/22.04",
-        "count": 16
+        "count": 19
       },
       {
         "os": "ubuntu/26.10",
-        "count": 13
+        "count": 18
       },
       {
         "os": "ubuntu/20.04",
+        "count": 7
+      },
+      {
+        "os": "zorin/17",
+        "count": 5
+      },
+      {
+        "os": "debian/13",
         "count": 4
+      },
+      {
+        "os": "ubuntu/25.10",
+        "count": 4
+      },
+      {
+        "os": "fedora/44",
+        "count": 3
       },
       {
         "os": "ubuntu/11.26.11",
         "count": 3
       },
       {
-        "os": "debian/13",
-        "count": 2
+        "os": "ubuntu/18.04",
+        "count": 3
       },
       {
-        "os": "fedora/44",
+        "os": "zorin/16",
         "count": 2
       },
       {
@@ -775,23 +791,15 @@
         "count": 2
       },
       {
-        "os": "ubuntu/18.04",
-        "count": 2
-      },
-      {
-        "os": "ubuntu/25.10",
-        "count": 2
-      },
-      {
-        "os": "zorin/17",
-        "count": 2
-      },
-      {
         "os": "fedora/45",
         "count": 1
       },
       {
-        "os": "linuxmint/22",
+        "os": "neon/24.04",
+        "count": 1
+      },
+      {
+        "os": "ubuntu/24.10",
         "count": 1
       },
       {
@@ -799,11 +807,11 @@
         "count": 1
       },
       {
-        "os": "linuxmint/22.3",
+        "os": "linuxmint/22",
         "count": 1
       },
       {
-        "os": "zorin/16",
+        "os": "linuxmint/22.3",
         "count": 1
       },
       {
@@ -851,10 +859,6 @@
         "count": 0
       },
       {
-        "os": "neon/24.04",
-        "count": 0
-      },
-      {
         "os": "omarchy/4.5.0",
         "count": 0
       },
@@ -874,66 +878,234 @@
     "countries": [
       {
         "code": "US",
-        "count": 13
-      },
-      {
-        "code": "IN",
-        "count": 7
-      },
-      {
-        "code": "CA",
-        "count": 5
+        "count": 96
       },
       {
         "code": "DE",
-        "count": 4
+        "count": 40
       },
       {
-        "code": "BR",
-        "count": 4
+        "code": "CA",
+        "count": 22
       },
       {
         "code": "FR",
-        "count": 3
+        "count": 22
       },
       {
-        "code": "NL",
-        "count": 3
+        "code": "IN",
+        "count": 21
       },
       {
-        "code": "PL",
-        "count": 3
+        "code": "BR",
+        "count": 16
       },
       {
-        "code": "FI",
-        "count": 2
-      },
-      {
-        "code": "IR",
-        "count": 2
+        "code": "GB",
+        "count": 15
       },
       {
         "code": "IT",
-        "count": 2
+        "count": 13
       },
       {
-        "code": "LK",
-        "count": 2
+        "code": "RU",
+        "count": 13
       },
       {
-        "code": "PK",
-        "count": 2
+        "code": "NL",
+        "count": 12
       },
       {
-        "code": "DK",
-        "count": 1
+        "code": "AU",
+        "count": 10
+      },
+      {
+        "code": "ES",
+        "count": 10
+      },
+      {
+        "code": "BE",
+        "count": 7
+      },
+      {
+        "code": "PL",
+        "count": 7
+      },
+      {
+        "code": "FI",
+        "count": 6
+      },
+      {
+        "code": "MX",
+        "count": 6
       },
       {
         "code": "ID",
-        "count": 1
+        "count": 5
+      },
+      {
+        "code": "IR",
+        "count": 5
+      },
+      {
+        "code": "PK",
+        "count": 5
+      },
+      {
+        "code": "CN",
+        "count": 4
+      },
+      {
+        "code": "DK",
+        "count": 4
+      },
+      {
+        "code": "GR",
+        "count": 4
+      },
+      {
+        "code": "EG",
+        "count": 3
+      },
+      {
+        "code": "NO",
+        "count": 3
+      },
+      {
+        "code": "TR",
+        "count": 3
+      },
+      {
+        "code": "LK",
+        "count": 3
+      },
+      {
+        "code": "BG",
+        "count": 2
+      },
+      {
+        "code": "CH",
+        "count": 2
+      },
+      {
+        "code": "CO",
+        "count": 2
+      },
+      {
+        "code": "HR",
+        "count": 2
+      },
+      {
+        "code": "IE",
+        "count": 2
+      },
+      {
+        "code": "PR",
+        "count": 2
+      },
+      {
+        "code": "PT",
+        "count": 2
+      },
+      {
+        "code": "RS",
+        "count": 2
+      },
+      {
+        "code": "SK",
+        "count": 2
+      },
+      {
+        "code": "ZA",
+        "count": 2
+      },
+      {
+        "code": "CZ",
+        "count": 2
       },
       {
         "code": "MA",
+        "count": 2
+      },
+      {
+        "code": "CL",
+        "count": 2
+      },
+      {
+        "code": "KE",
+        "count": 2
+      },
+      {
+        "code": "AE",
+        "count": 1
+      },
+      {
+        "code": "AR",
+        "count": 1
+      },
+      {
+        "code": "AZ",
+        "count": 1
+      },
+      {
+        "code": "GH",
+        "count": 1
+      },
+      {
+        "code": "HU",
+        "count": 1
+      },
+      {
+        "code": "JP",
+        "count": 1
+      },
+      {
+        "code": "KZ",
+        "count": 1
+      },
+      {
+        "code": "MD",
+        "count": 1
+      },
+      {
+        "code": "PE",
+        "count": 1
+      },
+      {
+        "code": "PS",
+        "count": 1
+      },
+      {
+        "code": "SE",
+        "count": 1
+      },
+      {
+        "code": "SO",
+        "count": 1
+      },
+      {
+        "code": "NZ",
+        "count": 1
+      },
+      {
+        "code": "AT",
+        "count": 1
+      },
+      {
+        "code": "CR",
+        "count": 1
+      },
+      {
+        "code": "SA",
+        "count": 1
+      },
+      {
+        "code": "TH",
+        "count": 1
+      },
+      {
+        "code": "UA",
         "count": 1
       },
       {
@@ -942,22 +1114,6 @@
       },
       {
         "code": "BD",
-        "count": 1
-      },
-      {
-        "code": "BE",
-        "count": 1
-      },
-      {
-        "code": "CH",
-        "count": 1
-      },
-      {
-        "code": "EG",
-        "count": 1
-      },
-      {
-        "code": "ES",
         "count": 1
       },
       {
@@ -973,19 +1129,39 @@
         "count": 1
       },
       {
-        "code": "PT",
-        "count": 1
-      },
-      {
-        "code": "RU",
-        "count": 1
-      },
-      {
         "code": "TN",
         "count": 1
       },
       {
-        "code": "AU",
+        "code": "CI",
+        "count": 1
+      },
+      {
+        "code": "GA",
+        "count": 1
+      },
+      {
+        "code": "KW",
+        "count": 1
+      },
+      {
+        "code": "LV",
+        "count": 1
+      },
+      {
+        "code": "MM",
+        "count": 1
+      },
+      {
+        "code": "NI",
+        "count": 1
+      },
+      {
+        "code": "RO",
+        "count": 1
+      },
+      {
+        "code": "UY",
         "count": 1
       }
     ]
@@ -4303,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 16:45:30 UTC"
+    "fetched": "2026-12-03 17:19:00 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4524,7 +4700,7 @@
         "2026-11-29": 9,
         "2026-12-01": 6,
         "2026-12-02": 6,
-        "2026-12-03": 2
+        "2026-12-03": 4
       },
       "failures": {
         "?": 0
