@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 06:34:22 UTC",
+  "last_updated": "2026-12-03 07:07:53 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 87,
@@ -2038,7 +2038,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 103
+            "download_count": 104
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -3052,7 +3052,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 20
+            "download_count": 21
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -4445,7 +4445,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 06:35:30 UTC"
+    "fetched": "2026-12-03 07:09:10 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
