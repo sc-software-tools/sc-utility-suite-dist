@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-03 08:14:40 UTC",
+  "last_updated": "2026-12-03 08:47:50 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 87,
-    "total_installs": 119,
+    "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
     "total_inapp_revenue_usd": 4.42,
@@ -68,7 +68,7 @@
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
       "acquisitions": 45,
-      "installs": 61,
+      "installs": 70,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -93,6 +93,21 @@
     }
   ],
   "sales_history": [
+    {
+      "source": "Gumroad",
+      "app": "SC Pulse Studio",
+      "date": "2026-12-03",
+      "market": "DE",
+      "country": "Germany",
+      "quantity": 1,
+      "revenue_usd": 14.99,
+      "currency": "$",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "referrer": "https://scsoftware.gumroad.com/",
+      "discover": false
+    },
     {
       "source": "Gumroad",
       "app": "Screen Lens PRO - Lifetime License",
@@ -157,19 +172,29 @@
       "count": 8
     },
     {
+      "code": "TR",
+      "country": "TR",
+      "count": 8
+    },
+    {
       "code": "PL",
       "country": "PL",
       "count": 8
     },
     {
-      "code": "TR",
-      "country": "TR",
-      "count": 7
-    },
-    {
       "code": "IN",
       "country": "India",
       "count": 6
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
+      "count": 5
+    },
+    {
+      "code": "BR",
+      "country": "Brazil",
+      "count": 5
     },
     {
       "code": "CA",
@@ -197,8 +222,8 @@
       "count": 4
     },
     {
-      "code": "NL",
-      "country": "Netherlands",
+      "code": "IT",
+      "country": "Italy",
       "count": 4
     },
     {
@@ -212,13 +237,8 @@
       "count": 3
     },
     {
-      "code": "BR",
-      "country": "Brazil",
-      "count": 3
-    },
-    {
-      "code": "IT",
-      "country": "Italy",
+      "code": "TH",
+      "country": "TH",
       "count": 3
     },
     {
@@ -277,6 +297,11 @@
       "count": 2
     },
     {
+      "code": "FR",
+      "country": "France",
+      "count": 2
+    },
+    {
       "code": "IQ",
       "country": "IQ",
       "count": 2
@@ -284,6 +309,11 @@
     {
       "code": "MA",
       "country": "MA",
+      "count": 2
+    },
+    {
+      "code": "SA",
+      "country": "SA",
       "count": 2
     },
     {
@@ -392,21 +422,6 @@
       "count": 1
     },
     {
-      "code": "TH",
-      "country": "TH",
-      "count": 1
-    },
-    {
-      "code": "FR",
-      "country": "France",
-      "count": 1
-    },
-    {
-      "code": "SA",
-      "country": "SA",
-      "count": 1
-    },
-    {
       "code": "AE",
       "country": "AE",
       "count": 1
@@ -420,19 +435,19 @@
   "os_breakdown": [
     {
       "os": "Windows 11",
-      "count": 89,
-      "percent": 74.8
+      "count": 96,
+      "percent": 75.0
     },
     {
       "os": "Windows 10",
-      "count": 30,
-      "percent": 25.2
+      "count": 32,
+      "percent": 25.0
     }
   ],
   "gumroad": {
     "configured": true,
-    "total_sales": 2,
-    "total_revenue_usd": 7.98,
+    "total_sales": 3,
+    "total_revenue_usd": 22.97,
     "products": [
       {
         "name": "SC Pulse Cut Premium - Lifetime License",
@@ -442,8 +457,8 @@
       },
       {
         "name": "SC Pulse Studio",
-        "sales": 0,
-        "revenue_usd": 0.0,
+        "sales": 1,
+        "revenue_usd": 14.99,
         "price": "$14.99"
       },
       {
@@ -520,6 +535,21 @@
       }
     ],
     "recent_sales": [
+      {
+        "source": "Gumroad",
+        "app": "SC Pulse Studio",
+        "date": "2026-12-03",
+        "market": "DE",
+        "country": "Germany",
+        "quantity": 1,
+        "revenue_usd": 14.99,
+        "currency": "$",
+        "utm_source": "",
+        "utm_medium": "",
+        "utm_campaign": "",
+        "referrer": "https://scsoftware.gumroad.com/",
+        "discover": false
+      },
       {
         "source": "Gumroad",
         "app": "Screen Lens PRO - Lifetime License",
@@ -2050,7 +2080,7 @@
           },
           {
             "name": "MediaTrim-1.2.7-linux-x64.tar.gz",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "MediaTrim-1.2.7-x86_64.AppImage",
@@ -2114,7 +2144,7 @@
           },
           {
             "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "ScreenLens-1.2.7-x86_64.AppImage",
@@ -2130,7 +2160,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 114
+            "download_count": 115
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4449,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 08:15:59 UTC"
+    "fetched": "2026-12-03 08:49:05 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4650,7 +4680,15 @@
         "2026-12-01|DZ|Windows 10": 1,
         "2026-12-01|PL|Windows 11": 2,
         "2026-12-01|US|Windows 11": 1,
-        "2026-12-01|ZA|Windows 11": 1
+        "2026-12-01|ZA|Windows 11": 1,
+        "2026-12-02|BR|Windows 10": 1,
+        "2026-12-02|BR|Windows 11": 1,
+        "2026-12-02|FR|Windows 10": 1,
+        "2026-12-02|IT|Windows 11": 1,
+        "2026-12-02|NL|Windows 11": 1,
+        "2026-12-02|SA|Windows 11": 1,
+        "2026-12-02|TH|Windows 11": 2,
+        "2026-12-02|TR|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-24": 5,
