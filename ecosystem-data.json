@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 13:13:20 UTC",
+  "last_updated": "2026-12-03 13:47:07 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 89,
@@ -1442,7 +1442,7 @@
           },
           {
             "name": "sunny-side-up.m4a",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "tea-break.m4a",
@@ -2032,7 +2032,7 @@
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "checksums_appimage_v1.2.7.sha256",
@@ -2056,11 +2056,11 @@
           },
           {
             "name": "DupScrub_Setup_v1.2.7.exe",
-            "download_count": 14
+            "download_count": 15
           },
           {
             "name": "DupScrub_v1.2.7_Portable.zip",
-            "download_count": 2
+            "download_count": 3
           },
           {
             "name": "HeicStudio-1.2.7-linux-x64.tar.gz",
@@ -2076,7 +2076,7 @@
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
-            "download_count": 3
+            "download_count": 4
           },
           {
             "name": "MediaTrim-1.2.7-linux-x64.tar.gz",
@@ -2104,11 +2104,11 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.7.exe",
-            "download_count": 14
+            "download_count": 15
           },
           {
             "name": "PdfKnife_v1.2.7_Portable.zip",
-            "download_count": 2
+            "download_count": 3
           },
           {
             "name": "sc-archive-unpacker_1.2.7_amd64.deb",
@@ -2164,7 +2164,7 @@
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
-            "download_count": 2
+            "download_count": 3
           },
           {
             "name": "SuiteHub-1.2.7-linux-x64.tar.gz",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 13:14:56 UTC"
+    "fetched": "2026-12-03 13:48:21 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
