@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 17:51:18 UTC",
+  "last_updated": "2026-12-03 18:24:41 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 92,
@@ -2028,7 +2028,7 @@
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 22
+            "download_count": 24
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
@@ -2088,7 +2088,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.7.exe",
-            "download_count": 14
+            "download_count": 17
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
@@ -2104,7 +2104,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.7.exe",
-            "download_count": 15
+            "download_count": 17
           },
           {
             "name": "PdfKnife_v1.2.7_Portable.zip",
@@ -2152,7 +2152,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.7.exe",
-            "download_count": 15
+            "download_count": 17
           },
           {
             "name": "ScreenLens_v1.2.7_Portable.zip",
@@ -2160,7 +2160,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 117
+            "download_count": 119
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4479,7 +4479,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 17:52:36 UTC"
+    "fetched": "2026-12-03 18:25:57 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
