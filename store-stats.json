@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 14:53:43 UTC",
+  "last_updated": "2026-12-03 15:26:53 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 90,
@@ -736,27 +736,23 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 227
+        "count": 201
       },
       {
         "os": "ubuntu/24.04",
-        "count": 80
+        "count": 77
       },
       {
         "os": "zorin/18",
-        "count": 24
-      },
-      {
-        "os": "ubuntu/22.04",
-        "count": 19
+        "count": 22
       },
       {
         "os": "ubuntu/26.10",
         "count": 18
       },
       {
-        "os": "ubuntu/20.04",
-        "count": 7
+        "os": "ubuntu/22.04",
+        "count": 10
       },
       {
         "os": "zorin/17",
@@ -764,6 +760,10 @@
       },
       {
         "os": "debian/13",
+        "count": 4
+      },
+      {
+        "os": "ubuntu/20.04",
         "count": 4
       },
       {
@@ -780,7 +780,7 @@
       },
       {
         "os": "ubuntu/18.04",
-        "count": 3
+        "count": 2
       },
       {
         "os": "zorin/16",
@@ -800,14 +800,6 @@
       },
       {
         "os": "ubuntu/24.10",
-        "count": 1
-      },
-      {
-        "os": "ubuntu/25.04",
-        "count": 1
-      },
-      {
-        "os": "linuxmint/22",
         "count": 1
       },
       {
@@ -847,6 +839,10 @@
         "count": 1
       },
       {
+        "os": "ubuntu/25.04",
+        "count": 0
+      },
+      {
         "os": "ai-os/13",
         "count": 0
       },
@@ -878,86 +874,62 @@
     "countries": [
       {
         "code": "US",
-        "count": 96
+        "count": 58
       },
       {
         "code": "DE",
-        "count": 40
-      },
-      {
-        "code": "CA",
-        "count": 22
-      },
-      {
-        "code": "FR",
-        "count": 22
+        "count": 17
       },
       {
         "code": "IN",
-        "count": 21
+        "count": 13
+      },
+      {
+        "code": "CA",
+        "count": 11
       },
       {
         "code": "BR",
-        "count": 16
+        "count": 10
       },
       {
-        "code": "GB",
-        "count": 15
-      },
-      {
-        "code": "IT",
-        "count": 13
-      },
-      {
-        "code": "RU",
-        "count": 13
-      },
-      {
-        "code": "NL",
-        "count": 12
+        "code": "FR",
+        "count": 9
       },
       {
         "code": "AU",
-        "count": 10
+        "count": 8
       },
       {
-        "code": "ES",
-        "count": 10
-      },
-      {
-        "code": "BE",
+        "code": "IT",
         "count": 7
       },
       {
         "code": "PL",
-        "count": 7
+        "count": 6
       },
       {
         "code": "FI",
-        "count": 6
-      },
-      {
-        "code": "MX",
-        "count": 6
-      },
-      {
-        "code": "ID",
         "count": 5
       },
       {
-        "code": "IR",
+        "code": "NL",
         "count": 5
       },
       {
-        "code": "PK",
+        "code": "GB",
         "count": 5
-      },
-      {
-        "code": "CN",
-        "count": 4
       },
       {
         "code": "DK",
+        "count": 4
+      },
+      {
+        "code": "BE",
+        "count": 4
+      },
+      {
+        "code": "PK",
         "count": 4
       },
       {
@@ -965,15 +937,11 @@
         "count": 4
       },
       {
-        "code": "EG",
+        "code": "ID",
         "count": 3
       },
       {
-        "code": "NO",
-        "count": 3
-      },
-      {
-        "code": "TR",
+        "code": "IR",
         "count": 3
       },
       {
@@ -981,51 +949,19 @@
         "count": 3
       },
       {
-        "code": "BG",
-        "count": 2
+        "code": "RU",
+        "count": 3
       },
       {
-        "code": "CH",
-        "count": 2
-      },
-      {
-        "code": "CO",
-        "count": 2
-      },
-      {
-        "code": "HR",
-        "count": 2
-      },
-      {
-        "code": "IE",
-        "count": 2
-      },
-      {
-        "code": "PR",
-        "count": 2
-      },
-      {
-        "code": "PT",
-        "count": 2
-      },
-      {
-        "code": "RS",
-        "count": 2
-      },
-      {
-        "code": "SK",
-        "count": 2
-      },
-      {
-        "code": "ZA",
-        "count": 2
-      },
-      {
-        "code": "CZ",
-        "count": 2
+        "code": "MX",
+        "count": 3
       },
       {
         "code": "MA",
+        "count": 2
+      },
+      {
+        "code": "ES",
         "count": 2
       },
       {
@@ -1037,83 +973,19 @@
         "count": 2
       },
       {
-        "code": "AE",
-        "count": 1
-      },
-      {
-        "code": "AR",
-        "count": 1
-      },
-      {
-        "code": "AZ",
-        "count": 1
-      },
-      {
-        "code": "GH",
-        "count": 1
-      },
-      {
-        "code": "HU",
-        "count": 1
-      },
-      {
-        "code": "JP",
-        "count": 1
-      },
-      {
-        "code": "KZ",
-        "count": 1
-      },
-      {
-        "code": "MD",
-        "count": 1
-      },
-      {
-        "code": "PE",
-        "count": 1
-      },
-      {
-        "code": "PS",
-        "count": 1
-      },
-      {
-        "code": "SE",
-        "count": 1
-      },
-      {
-        "code": "SO",
-        "count": 1
-      },
-      {
-        "code": "NZ",
-        "count": 1
-      },
-      {
-        "code": "AT",
-        "count": 1
-      },
-      {
-        "code": "CR",
-        "count": 1
-      },
-      {
-        "code": "SA",
-        "count": 1
-      },
-      {
-        "code": "TH",
-        "count": 1
-      },
-      {
-        "code": "UA",
-        "count": 1
-      },
-      {
         "code": "VN",
         "count": 1
       },
       {
         "code": "BD",
+        "count": 1
+      },
+      {
+        "code": "CH",
+        "count": 1
+      },
+      {
+        "code": "EG",
         "count": 1
       },
       {
@@ -1129,6 +1001,10 @@
         "count": 1
       },
       {
+        "code": "PT",
+        "count": 1
+      },
+      {
         "code": "TN",
         "count": 1
       },
@@ -1137,7 +1013,19 @@
         "count": 1
       },
       {
+        "code": "CN",
+        "count": 1
+      },
+      {
+        "code": "CZ",
+        "count": 1
+      },
+      {
         "code": "GA",
+        "count": 1
+      },
+      {
+        "code": "HR",
         "count": 1
       },
       {
@@ -1157,11 +1045,31 @@
         "count": 1
       },
       {
+        "code": "NO",
+        "count": 1
+      },
+      {
         "code": "RO",
         "count": 1
       },
       {
+        "code": "RS",
+        "count": 1
+      },
+      {
+        "code": "SK",
+        "count": 1
+      },
+      {
+        "code": "TR",
+        "count": 1
+      },
+      {
         "code": "UY",
+        "count": 1
+      },
+      {
+        "code": "ZA",
         "count": 1
       }
     ]
@@ -2072,7 +1980,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 106
+            "download_count": 107
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2160,7 +2068,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 116
+            "download_count": 117
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4479,7 +4387,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 14:55:01 UTC"
+    "fetched": "2026-12-03 15:46:02 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4692,15 +4600,15 @@
         "2026-12-02|TR|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-03": 2,
-        "2026-12-02": 6,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
         "2026-11-27": 10,
         "2026-11-28": 4,
         "2026-11-29": 9,
-        "2026-12-01": 6
+        "2026-12-01": 6,
+        "2026-12-02": 6,
+        "2026-12-03": 2
       },
       "failures": {
         "?": 0
