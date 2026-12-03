@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 03:48:59 UTC",
+  "last_updated": "2026-12-03 04:21:59 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
     "total_acquisitions": 86,
@@ -2038,7 +2038,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 101
+            "download_count": 102
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2126,7 +2126,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 112
+            "download_count": 113
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4445,7 +4445,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 03:50:10 UTC"
+    "fetched": "2026-12-03 04:23:08 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
