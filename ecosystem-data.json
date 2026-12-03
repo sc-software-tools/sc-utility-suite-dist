@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 05:28:01 UTC",
+  "last_updated": "2026-12-03 06:01:13 UTC",
   "date_range": "all time to 2026-12-03",
   "summary": {
-    "total_acquisitions": 86,
+    "total_acquisitions": 87,
     "total_installs": 119,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -85,7 +85,7 @@
     {
       "name": "Pulse Cut",
       "product_id": "9PHG5G1NL1XR",
-      "acquisitions": 0,
+      "acquisitions": 1,
       "installs": 0,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -4445,7 +4445,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-03 05:29:04 UTC"
+    "fetched": "2026-12-03 06:02:26 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4669,7 +4669,9 @@
     },
     "9PHG5G1NL1XR": {
       "installs": {},
-      "acquisitions": {},
+      "acquisitions": {
+        "2026-12-03": 1
+      },
       "failures": {}
     },
     "9P18Z18SGV8F": {
