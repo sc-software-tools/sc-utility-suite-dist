@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 05:24:45 UTC",
+  "last_updated": "2026-12-04 05:58:24 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -2056,7 +2056,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 111
+            "download_count": 112
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2112,7 +2112,7 @@
           },
           {
             "name": "sc-pdf-knife_1.2.7_amd64.deb",
-            "download_count": 6
+            "download_count": 7
           },
           {
             "name": "sc-screen-lens_1.2.7_amd64.deb",
@@ -2144,7 +2144,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 124
+            "download_count": 125
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2160,11 +2160,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 54
+            "download_count": 55
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 55
+            "download_count": 56
           },
           {
             "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
@@ -3086,7 +3086,7 @@
           },
           {
             "name": "PaperTrail_Setup_v1.2.2.exe",
-            "download_count": 10
+            "download_count": 12
           },
           {
             "name": "RomDiscSmith-1.2.2-linux-x64.tar.gz",
@@ -4463,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 05:26:22 UTC"
+    "fetched": "2026-12-04 05:59:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
