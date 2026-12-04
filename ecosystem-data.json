@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-04 14:20:08 UTC",
+  "last_updated": "2026-12-04 14:53:15 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 102,
-    "total_installs": 128,
+    "total_acquisitions": 103,
+    "total_installs": 141,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
     "total_inapp_revenue_usd": 4.42,
@@ -14,7 +14,7 @@
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
       "acquisitions": 18,
-      "installs": 30,
+      "installs": 33,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -32,7 +32,7 @@
       "name": "HEIC Studio",
       "product_id": "9N4F9K6G90HK",
       "acquisitions": 6,
-      "installs": 8,
+      "installs": 9,
       "inapp_purchases": 1,
       "inapp_revenue_usd": 4.42,
       "crashes": 0
@@ -67,8 +67,8 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 55,
-      "installs": 70,
+      "acquisitions": 56,
+      "installs": 78,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -86,7 +86,7 @@
       "name": "Pulse Cut",
       "product_id": "9PHG5G1NL1XR",
       "acquisitions": 1,
-      "installs": 0,
+      "installs": 1,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
       "crashes": 0
@@ -169,16 +169,21 @@
     {
       "code": "US",
       "country": "United States",
-      "count": 8
+      "count": 9
     },
     {
       "code": "TR",
       "country": "TR",
-      "count": 8
+      "count": 9
     },
     {
       "code": "PL",
       "country": "PL",
+      "count": 8
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
       "count": 8
     },
     {
@@ -187,23 +192,18 @@
       "count": 6
     },
     {
+      "code": "BR",
+      "country": "Brazil",
+      "count": 6
+    },
+    {
       "code": "NL",
       "country": "Netherlands",
       "count": 5
     },
     {
-      "code": "BR",
-      "country": "Brazil",
-      "count": 5
-    },
-    {
       "code": "CA",
       "country": "Canada",
-      "count": 5
-    },
-    {
-      "code": "DE",
-      "country": "Germany",
       "count": 5
     },
     {
@@ -237,9 +237,19 @@
       "count": 3
     },
     {
+      "code": "ES",
+      "country": "Spain",
+      "count": 3
+    },
+    {
       "code": "TH",
       "country": "TH",
       "count": 3
+    },
+    {
+      "code": "RU",
+      "country": "Russia",
+      "count": 2
     },
     {
       "code": "NP",
@@ -254,11 +264,6 @@
     {
       "code": "ZA",
       "country": "ZA",
-      "count": 2
-    },
-    {
-      "code": "ES",
-      "country": "Spain",
       "count": 2
     },
     {
@@ -317,11 +322,6 @@
       "count": 2
     },
     {
-      "code": "RU",
-      "country": "Russia",
-      "count": 1
-    },
-    {
       "code": "TN",
       "country": "Tunisia",
       "count": 1
@@ -347,6 +347,16 @@
       "count": 1
     },
     {
+      "code": "BW",
+      "country": "BW",
+      "count": 1
+    },
+    {
+      "code": "VN",
+      "country": "VN",
+      "count": 1
+    },
+    {
       "code": "JP",
       "country": "Japan",
       "count": 1
@@ -364,6 +374,11 @@
     {
       "code": "NO",
       "country": "NO",
+      "count": 1
+    },
+    {
+      "code": "HR",
+      "country": "HR",
       "count": 1
     },
     {
@@ -430,18 +445,28 @@
       "code": "AM",
       "country": "AM",
       "count": 1
+    },
+    {
+      "code": "CZ",
+      "country": "CZ",
+      "count": 1
+    },
+    {
+      "code": "KE",
+      "country": "KE",
+      "count": 1
     }
   ],
   "os_breakdown": [
     {
       "os": "Windows 11",
-      "count": 96,
-      "percent": 75.0
+      "count": 107,
+      "percent": 75.9
     },
     {
       "os": "Windows 10",
-      "count": 32,
-      "percent": 25.0
+      "count": 34,
+      "percent": 24.1
     }
   ],
   "gumroad": {
@@ -640,7 +665,7 @@
       "gumroad_product": "SC Pulse Cut Premium - Lifetime License",
       "store_sales": 0,
       "store_revenue_usd": 0.0,
-      "store_installs": 0,
+      "store_installs": 1,
       "crashes": 0
     }
   ],
@@ -694,7 +719,7 @@
         "name": "SC Utility Suite",
         "snap": "sc-utility-suite",
         "installs": 2,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "name": "Creator Forge",
@@ -4471,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 14:21:24 UTC"
+    "fetched": "2026-12-04 14:54:34 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4505,7 +4530,10 @@
         "2026-12-01|BR|Windows 10": 1,
         "2026-12-01|CM|Windows 10": 1,
         "2026-12-01|DK|Windows 11": 1,
-        "2026-12-01|RS|Windows 11": 1
+        "2026-12-01|RS|Windows 11": 1,
+        "2026-12-03|BW|Windows 11": 1,
+        "2026-12-03|RU|Windows 11": 1,
+        "2026-12-03|VN|Windows 10": 1
       },
       "acquisitions": {
         "2026-11-12": 1,
@@ -4547,7 +4575,8 @@
         "2026-11-16|NO|Windows 11": 1,
         "2026-11-19|US|Windows 10": 1,
         "2026-11-24|NP|Windows 11": 1,
-        "2026-12-01|KR|Windows 11": 1
+        "2026-12-01|KR|Windows 11": 1,
+        "2026-12-03|HR|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-12": 1,
@@ -4683,7 +4712,13 @@
         "2026-12-02|NL|Windows 11": 1,
         "2026-12-02|SA|Windows 11": 1,
         "2026-12-02|TH|Windows 11": 2,
-        "2026-12-02|TR|Windows 11": 1
+        "2026-12-02|TR|Windows 11": 1,
+        "2026-12-03|BR|Windows 11": 1,
+        "2026-12-03|CZ|Windows 11": 1,
+        "2026-12-03|DE|Windows 11": 3,
+        "2026-12-03|ES|Windows 11": 1,
+        "2026-12-03|KE|Windows 10": 1,
+        "2026-12-03|TR|Windows 11": 1
       },
       "acquisitions": {
         "2026-11-24": 5,
@@ -4695,7 +4730,7 @@
         "2026-12-01": 6,
         "2026-12-02": 6,
         "2026-12-03": 6,
-        "2026-12-04": 4
+        "2026-12-04": 5
       },
       "failures": {
         "?": 0
@@ -4707,7 +4742,9 @@
       "failures": {}
     },
     "9PHG5G1NL1XR": {
-      "installs": {},
+      "installs": {
+        "2026-12-03|US|Windows 11": 1
+      },
       "acquisitions": {
         "2026-12-03": 1
       },
@@ -4740,7 +4777,9 @@
       "failures": {}
     },
     "9NMXCR0M5HM4": {
-      "installs": {},
+      "installs": {
+        "2026-12-03|CN": 1
+      },
       "failures": {}
     }
   }
