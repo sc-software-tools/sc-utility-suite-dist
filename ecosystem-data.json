@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 22:42:55 UTC",
+  "last_updated": "2026-12-04 23:16:31 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 103,
+    "total_acquisitions": 104,
     "total_installs": 141,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 56,
+      "acquisitions": 57,
       "installs": 78,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 22:44:23 UTC"
+    "fetched": "2026-12-04 23:17:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4731,7 +4731,7 @@
         "2026-12-01": 6,
         "2026-12-02": 6,
         "2026-12-03": 6,
-        "2026-12-04": 5
+        "2026-12-04": 6
       },
       "failures": {
         "?": 0
