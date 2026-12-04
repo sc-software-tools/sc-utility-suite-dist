@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 08:45:05 UTC",
+  "last_updated": "2026-12-04 09:18:47 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 98,
+    "total_acquisitions": 99,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 53,
+      "acquisitions": 54,
       "installs": 70,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2068,7 +2068,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 114
+            "download_count": 115
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2172,11 +2172,11 @@
           },
           {
             "name": "update-manifest.json",
-            "download_count": 55
+            "download_count": 56
           },
           {
             "name": "update-manifest.json.sig",
-            "download_count": 56
+            "download_count": 57
           },
           {
             "name": "UsbFlasher-1.2.7-linux-x64.tar.gz",
@@ -4475,7 +4475,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 08:46:24 UTC"
+    "fetched": "2026-12-04 09:20:17 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4698,7 +4698,7 @@
         "2026-12-01": 6,
         "2026-12-02": 6,
         "2026-12-03": 6,
-        "2026-12-04": 2
+        "2026-12-04": 3
       },
       "failures": {
         "?": 0
