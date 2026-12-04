@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 21:02:04 UTC",
+  "last_updated": "2026-12-04 21:35:58 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 102,
+    "total_acquisitions": 103,
     "total_installs": 141,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -13,7 +13,7 @@
     {
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
-      "acquisitions": 18,
+      "acquisitions": 19,
       "installs": 33,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 21:03:41 UTC"
+    "fetched": "2026-12-04 21:37:23 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4549,7 +4549,8 @@
         "2026-11-28": 1,
         "2026-11-30": 1,
         "2026-12-01": 2,
-        "2026-12-03": 2
+        "2026-12-03": 2,
+        "2026-12-04": 1
       },
       "failures": {}
     },
