@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 14:53:15 UTC",
+  "last_updated": "2026-12-04 15:26:42 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 103,
@@ -2045,7 +2045,7 @@
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 25
+            "download_count": 27
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
@@ -2073,7 +2073,7 @@
           },
           {
             "name": "DupScrub_Setup_v1.2.7.exe",
-            "download_count": 17
+            "download_count": 18
           },
           {
             "name": "DupScrub_v1.2.7_Portable.zip",
@@ -2081,7 +2081,7 @@
           },
           {
             "name": "HeicStudio-1.2.7-linux-x64.tar.gz",
-            "download_count": 5
+            "download_count": 6
           },
           {
             "name": "HeicStudio-1.2.7-x86_64.AppImage",
@@ -2089,7 +2089,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 117
+            "download_count": 119
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2129,35 +2129,35 @@
           },
           {
             "name": "sc-archive-unpacker_1.2.7_amd64.deb",
-            "download_count": 6
+            "download_count": 8
           },
           {
             "name": "sc-dup-scrub_1.2.7_amd64.deb",
-            "download_count": 8
+            "download_count": 10
           },
           {
             "name": "sc-heic-studio_1.2.7_amd64.deb",
-            "download_count": 6
-          },
-          {
-            "name": "sc-media-trim_1.2.7_amd64.deb",
-            "download_count": 6
-          },
-          {
-            "name": "sc-pdf-knife_1.2.7_amd64.deb",
             "download_count": 8
           },
           {
+            "name": "sc-media-trim_1.2.7_amd64.deb",
+            "download_count": 8
+          },
+          {
+            "name": "sc-pdf-knife_1.2.7_amd64.deb",
+            "download_count": 10
+          },
+          {
             "name": "sc-screen-lens_1.2.7_amd64.deb",
-            "download_count": 7
+            "download_count": 9
           },
           {
             "name": "sc-suite-hub_1.2.7_amd64.deb",
-            "download_count": 6
+            "download_count": 8
           },
           {
             "name": "sc-usb-flasher_1.2.7_amd64.deb",
-            "download_count": 13
+            "download_count": 15
           },
           {
             "name": "ScreenLens-1.2.7-linux-x64.tar.gz",
@@ -2177,7 +2177,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 129
+            "download_count": 130
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2189,7 +2189,7 @@
           },
           {
             "name": "SuiteHub-1.2.7-x86_64.AppImage",
-            "download_count": 5
+            "download_count": 7
           },
           {
             "name": "update-manifest.json",
@@ -3467,7 +3467,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.2.exe",
-            "download_count": 73
+            "download_count": 74
           },
           {
             "name": "HeicStudio_v1.2.2_Portable.zip",
@@ -3875,7 +3875,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.1.2.exe",
-            "download_count": 74
+            "download_count": 75
           },
           {
             "name": "HeicStudio_v1.1.2_Portable.zip",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 14:54:34 UTC"
+    "fetched": "2026-12-04 15:28:14 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
