@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 13:46:50 UTC",
+  "last_updated": "2026-12-04 14:20:08 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 102,
@@ -2152,7 +2152,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 127
+            "download_count": 129
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4471,7 +4471,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 13:48:05 UTC"
+    "fetched": "2026-12-04 14:21:24 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
