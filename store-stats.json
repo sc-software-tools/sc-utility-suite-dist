@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 07:37:54 UTC",
+  "last_updated": "2026-12-04 08:11:16 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -646,7 +646,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 430,
+    "total_installs": 434,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -687,8 +687,8 @@
       {
         "name": "USB Flasher",
         "snap": "sc-usb-flasher",
-        "installs": 148,
-        "as_of": "2026-12-01"
+        "installs": 152,
+        "as_of": "2026-12-03"
       },
       {
         "name": "SC Utility Suite",
@@ -736,43 +736,39 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 232
+        "count": 241
       },
       {
         "os": "ubuntu/24.04",
-        "count": 83
+        "count": 81
       },
       {
         "os": "zorin/18",
-        "count": 27
+        "count": 26
       },
       {
         "os": "ubuntu/26.10",
-        "count": 20
-      },
-      {
-        "os": "ubuntu/22.04",
         "count": 16
       },
       {
-        "os": "ubuntu/20.04",
-        "count": 8
+        "os": "ubuntu/22.04",
+        "count": 15
       },
       {
         "os": "debian/13",
-        "count": 5
+        "count": 8
+      },
+      {
+        "os": "ubuntu/20.04",
+        "count": 7
       },
       {
         "os": "ubuntu/18.04",
-        "count": 4
+        "count": 5
       },
       {
         "os": "ubuntu/25.10",
-        "count": 4
-      },
-      {
-        "os": "zorin/17",
-        "count": 4
+        "count": 5
       },
       {
         "os": "fedora/44",
@@ -783,11 +779,15 @@
         "count": 3
       },
       {
-        "os": "ubuntu/11.26.11",
+        "os": "zorin/17",
         "count": 3
       },
       {
         "os": "manjaro/",
+        "count": 3
+      },
+      {
+        "os": "ubuntu/11.26.11",
         "count": 2
       },
       {
@@ -811,11 +811,11 @@
         "count": 1
       },
       {
-        "os": "elementary/6.1",
+        "os": "arch/",
         "count": 1
       },
       {
-        "os": "elementary/8",
+        "os": "garuda/",
         "count": 1
       },
       {
@@ -823,11 +823,7 @@
         "count": 1
       },
       {
-        "os": "pop/26.04",
-        "count": 1
-      },
-      {
-        "os": "ubuntu/10",
+        "os": "parrot/7.4",
         "count": 1
       },
       {
@@ -836,6 +832,10 @@
       },
       {
         "os": "ubuntu/21.10",
+        "count": 1
+      },
+      {
+        "os": "ubuntu/27.04",
         "count": 1
       },
       {
@@ -855,7 +855,11 @@
         "count": 0
       },
       {
-        "os": "garuda/",
+        "os": "elementary/6.1",
+        "count": 0
+      },
+      {
+        "os": "elementary/8",
         "count": 0
       },
       {
@@ -865,36 +869,44 @@
       {
         "os": "omarchy/4.5.0",
         "count": 0
+      },
+      {
+        "os": "pop/26.04",
+        "count": 0
+      },
+      {
+        "os": "ubuntu/10",
+        "count": 0
       }
     ],
     "countries": [
       {
         "code": "US",
-        "count": 101
+        "count": 102
       },
       {
         "code": "DE",
-        "count": 40
+        "count": 43
       },
       {
         "code": "IN",
-        "count": 27
-      },
-      {
-        "code": "FR",
-        "count": 24
+        "count": 26
       },
       {
         "code": "CA",
-        "count": 23
+        "count": 24
       },
       {
-        "code": "BR",
-        "count": 20
+        "code": "FR",
+        "count": 22
       },
       {
         "code": "GB",
-        "count": 19
+        "count": 21
+      },
+      {
+        "code": "BR",
+        "count": 17
       },
       {
         "code": "IT",
@@ -902,6 +914,10 @@
       },
       {
         "code": "RU",
+        "count": 13
+      },
+      {
+        "code": "ES",
         "count": 11
       },
       {
@@ -909,8 +925,8 @@
         "count": 10
       },
       {
-        "code": "ES",
-        "count": 9
+        "code": "AU",
+        "count": 10
       },
       {
         "code": "MX",
@@ -921,10 +937,6 @@
         "count": 9
       },
       {
-        "code": "AU",
-        "count": 8
-      },
-      {
         "code": "BE",
         "count": 6
       },
@@ -933,23 +945,11 @@
         "count": 5
       },
       {
-        "code": "GR",
+        "code": "IR",
         "count": 5
       },
       {
-        "code": "IR",
-        "count": 4
-      },
-      {
-        "code": "PK",
-        "count": 4
-      },
-      {
-        "code": "DK",
-        "count": 4
-      },
-      {
-        "code": "FI",
+        "code": "GR",
         "count": 4
       },
       {
@@ -957,11 +957,15 @@
         "count": 3
       },
       {
-        "code": "MA",
+        "code": "CO",
         "count": 3
       },
       {
-        "code": "RS",
+        "code": "PK",
+        "count": 3
+      },
+      {
+        "code": "SE",
         "count": 3
       },
       {
@@ -973,6 +977,18 @@
         "count": 3
       },
       {
+        "code": "NZ",
+        "count": 3
+      },
+      {
+        "code": "AE",
+        "count": 2
+      },
+      {
+        "code": "AR",
+        "count": 2
+      },
+      {
         "code": "BD",
         "count": 2
       },
@@ -981,11 +997,15 @@
         "count": 2
       },
       {
-        "code": "CO",
+        "code": "DZ",
         "count": 2
       },
       {
         "code": "HR",
+        "count": 2
+      },
+      {
+        "code": "MA",
         "count": 2
       },
       {
@@ -1001,15 +1021,15 @@
         "count": 2
       },
       {
+        "code": "RS",
+        "count": 2
+      },
+      {
         "code": "SK",
         "count": 2
       },
       {
-        "code": "CZ",
-        "count": 2
-      },
-      {
-        "code": "NZ",
+        "code": "IE",
         "count": 2
       },
       {
@@ -1017,28 +1037,12 @@
         "count": 2
       },
       {
-        "code": "LK",
-        "count": 2
-      },
-      {
-        "code": "CL",
+        "code": "DK",
         "count": 2
       },
       {
         "code": "KE",
         "count": 2
-      },
-      {
-        "code": "AE",
-        "count": 1
-      },
-      {
-        "code": "AR",
-        "count": 1
-      },
-      {
-        "code": "DZ",
-        "count": 1
       },
       {
         "code": "GH",
@@ -1069,7 +1073,7 @@
         "count": 1
       },
       {
-        "code": "SE",
+        "code": "CZ",
         "count": 1
       },
       {
@@ -1081,11 +1085,11 @@
         "count": 1
       },
       {
-        "code": "IE",
+        "code": "TH",
         "count": 1
       },
       {
-        "code": "TH",
+        "code": "FI",
         "count": 1
       },
       {
@@ -1094,6 +1098,10 @@
       },
       {
         "code": "HK",
+        "count": 1
+      },
+      {
+        "code": "LK",
         "count": 1
       },
       {
@@ -1117,7 +1125,27 @@
         "count": 1
       },
       {
+        "code": "CH",
+        "count": 1
+      },
+      {
         "code": "CI",
+        "count": 1
+      },
+      {
+        "code": "CL",
+        "count": 1
+      },
+      {
+        "code": "CM",
+        "count": 1
+      },
+      {
+        "code": "CU",
+        "count": 1
+      },
+      {
+        "code": "DJ",
         "count": 1
       },
       {
@@ -1125,23 +1153,7 @@
         "count": 1
       },
       {
-        "code": "KW",
-        "count": 1
-      },
-      {
-        "code": "LV",
-        "count": 1
-      },
-      {
         "code": "MM",
-        "count": 1
-      },
-      {
-        "code": "NI",
-        "count": 1
-      },
-      {
-        "code": "UY",
         "count": 1
       },
       {
@@ -3070,7 +3082,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 22
+            "download_count": 24
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -4463,7 +4475,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 07:39:14 UTC"
+    "fetched": "2026-12-04 08:13:06 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
