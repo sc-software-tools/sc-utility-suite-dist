@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 05:58:24 UTC",
+  "last_updated": "2026-12-04 06:31:36 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -2112,7 +2112,7 @@
           },
           {
             "name": "sc-pdf-knife_1.2.7_amd64.deb",
-            "download_count": 7
+            "download_count": 8
           },
           {
             "name": "sc-screen-lens_1.2.7_amd64.deb",
@@ -4463,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 05:59:55 UTC"
+    "fetched": "2026-12-04 06:33:03 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
