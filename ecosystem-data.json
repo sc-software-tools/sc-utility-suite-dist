@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 11:32:22 UTC",
+  "last_updated": "2026-12-04 12:05:47 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 100,
+    "total_acquisitions": 101,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -49,7 +49,7 @@
     {
       "name": "PDF Knife",
       "product_id": "9NQLSS021G6T",
-      "acquisitions": 9,
+      "acquisitions": 10,
       "installs": 8,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2064,7 +2064,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 116
+            "download_count": 117
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -4471,7 +4471,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 11:33:43 UTC"
+    "fetched": "2026-12-04 12:07:17 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4596,7 +4596,8 @@
         "2026-11-17": 2,
         "2026-11-25": 2,
         "2026-11-29": 1,
-        "2026-12-02": 1
+        "2026-12-02": 1,
+        "2026-12-04": 1
       },
       "failures": {}
     },
