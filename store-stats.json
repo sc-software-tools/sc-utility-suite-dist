@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 02:37:37 UTC",
+  "last_updated": "2026-12-04 03:11:02 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -646,7 +646,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 421,
+    "total_installs": 432,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -681,8 +681,8 @@
       {
         "name": "Screen Lens",
         "snap": "sc-screen-lens",
-        "installs": 40,
-        "as_of": "2026-12-01"
+        "installs": 51,
+        "as_of": "2026-12-03"
       },
       {
         "name": "USB Flasher",
@@ -736,19 +736,19 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 228
+        "count": 234
       },
       {
         "os": "ubuntu/24.04",
-        "count": 82
+        "count": 83
       },
       {
         "os": "zorin/18",
-        "count": 26
+        "count": 27
       },
       {
         "os": "ubuntu/26.10",
-        "count": 19
+        "count": 20
       },
       {
         "os": "ubuntu/22.04",
@@ -756,11 +756,15 @@
       },
       {
         "os": "ubuntu/20.04",
-        "count": 7
+        "count": 8
       },
       {
         "os": "debian/13",
         "count": 5
+      },
+      {
+        "os": "ubuntu/18.04",
+        "count": 4
       },
       {
         "os": "ubuntu/25.10",
@@ -780,10 +784,6 @@
       },
       {
         "os": "ubuntu/11.26.11",
-        "count": 3
-      },
-      {
-        "os": "ubuntu/18.04",
         "count": 3
       },
       {
@@ -870,46 +870,50 @@
     "countries": [
       {
         "code": "US",
-        "count": 100
+        "count": 101
       },
       {
         "code": "DE",
-        "count": 41
+        "count": 40
+      },
+      {
+        "code": "IN",
+        "count": 27
+      },
+      {
+        "code": "FR",
+        "count": 24
       },
       {
         "code": "CA",
         "count": 23
       },
       {
-        "code": "FR",
-        "count": 22
-      },
-      {
-        "code": "IN",
-        "count": 22
-      },
-      {
         "code": "BR",
-        "count": 19
+        "count": 20
       },
       {
         "code": "GB",
-        "count": 18
+        "count": 19
       },
       {
         "code": "IT",
         "count": 14
       },
       {
+        "code": "RU",
+        "count": 11
+      },
+      {
         "code": "NL",
         "count": 10
       },
       {
-        "code": "RU",
-        "count": 10
+        "code": "ES",
+        "count": 9
       },
       {
-        "code": "ES",
+        "code": "MX",
         "count": 9
       },
       {
@@ -921,15 +925,11 @@
         "count": 9
       },
       {
-        "code": "MX",
-        "count": 8
-      },
-      {
         "code": "BE",
         "count": 6
       },
       {
-        "code": "PK",
+        "code": "ID",
         "count": 5
       },
       {
@@ -937,19 +937,19 @@
         "count": 5
       },
       {
-        "code": "ID",
-        "count": 4
+        "code": "GR",
+        "count": 5
       },
       {
         "code": "IR",
         "count": 4
       },
       {
-        "code": "DK",
+        "code": "PK",
         "count": 4
       },
       {
-        "code": "GR",
+        "code": "DK",
         "count": 4
       },
       {
@@ -970,10 +970,6 @@
       },
       {
         "code": "ZA",
-        "count": 3
-      },
-      {
-        "code": "LK",
         "count": 3
       },
       {
@@ -1018,6 +1014,10 @@
       },
       {
         "code": "NO",
+        "count": 2
+      },
+      {
+        "code": "LK",
         "count": 2
       },
       {
@@ -1093,11 +1093,7 @@
         "count": 1
       },
       {
-        "code": "CH",
-        "count": 1
-      },
-      {
-        "code": "EG",
+        "code": "HK",
         "count": 1
       },
       {
@@ -1110,6 +1106,10 @@
       },
       {
         "code": "MW",
+        "count": 1
+      },
+      {
+        "code": "NG",
         "count": 1
       },
       {
@@ -4463,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 02:39:00 UTC"
+    "fetched": "2026-12-04 03:12:28 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4677,6 +4677,7 @@
         "2026-12-02|TR|Windows 11": 1
       },
       "acquisitions": {
+        "2026-12-04": 1,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
@@ -4685,8 +4686,7 @@
         "2026-11-29": 9,
         "2026-12-01": 6,
         "2026-12-02": 6,
-        "2026-12-03": 6,
-        "2026-12-04": 1
+        "2026-12-03": 6
       },
       "failures": {
         "?": 0
