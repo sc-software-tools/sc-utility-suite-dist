@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 17:07:19 UTC",
+  "last_updated": "2026-12-04 17:40:48 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 103,
+    "total_acquisitions": 102,
     "total_installs": 141,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -85,7 +85,7 @@
     {
       "name": "Pulse Cut",
       "product_id": "9PHG5G1NL1XR",
-      "acquisitions": 1,
+      "acquisitions": 0,
       "installs": 1,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2089,7 +2089,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 119
+            "download_count": 120
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2177,7 +2177,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 130
+            "download_count": 131
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 17:08:45 UTC"
+    "fetched": "2026-12-04 17:42:20 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4745,9 +4745,7 @@
       "installs": {
         "2026-12-03|US|Windows 11": 1
       },
-      "acquisitions": {
-        "2026-12-03": 1
-      },
+      "acquisitions": {},
       "failures": {
         "?": 0
       }
