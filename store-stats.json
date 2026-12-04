@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 03:11:02 UTC",
+  "last_updated": "2026-12-04 03:44:25 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -646,7 +646,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 432,
+    "total_installs": 431,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -705,8 +705,8 @@
       {
         "name": "FileFlow",
         "snap": "sc-file-flow",
-        "installs": 2,
-        "as_of": "2026-12-02"
+        "installs": 1,
+        "as_of": "2026-12-03"
       },
       {
         "name": "PaperTrail",
@@ -736,7 +736,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 234
+        "count": 233
       },
       {
         "os": "ubuntu/24.04",
@@ -922,7 +922,7 @@
       },
       {
         "code": "AU",
-        "count": 9
+        "count": 8
       },
       {
         "code": "BE",
@@ -4463,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 03:12:28 UTC"
+    "fetched": "2026-12-04 03:45:39 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4677,7 +4677,6 @@
         "2026-12-02|TR|Windows 11": 1
       },
       "acquisitions": {
-        "2026-12-04": 1,
         "2026-11-24": 5,
         "2026-11-25": 1,
         "2026-11-26": 4,
@@ -4686,7 +4685,8 @@
         "2026-11-29": 9,
         "2026-12-01": 6,
         "2026-12-02": 6,
-        "2026-12-03": 6
+        "2026-12-03": 6,
+        "2026-12-04": 1
       },
       "failures": {
         "?": 0
