@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 03:44:25 UTC",
+  "last_updated": "2026-12-04 04:17:46 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 97,
@@ -646,7 +646,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 431,
+    "total_installs": 430,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -675,8 +675,8 @@
       {
         "name": "PDF Knife",
         "snap": "sc-pdf-knife",
-        "installs": 5,
-        "as_of": "2026-12-02"
+        "installs": 4,
+        "as_of": "2026-12-03"
       },
       {
         "name": "Screen Lens",
@@ -736,7 +736,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 233
+        "count": 232
       },
       {
         "os": "ubuntu/24.04",
@@ -933,10 +933,6 @@
         "count": 5
       },
       {
-        "code": "FI",
-        "count": 5
-      },
-      {
         "code": "GR",
         "count": 5
       },
@@ -950,6 +946,10 @@
       },
       {
         "code": "DK",
+        "count": 4
+      },
+      {
+        "code": "FI",
         "count": 4
       },
       {
@@ -4463,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 03:45:39 UTC"
+    "fetched": "2026-12-04 04:19:04 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
