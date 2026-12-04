@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 23:59:04 UTC",
-  "date_range": "all time to 2026-12-03",
+  "last_updated": "2026-12-04 00:49:32 UTC",
+  "date_range": "all time to 2026-12-04",
   "summary": {
-    "total_acquisitions": 95,
+    "total_acquisitions": 96,
     "total_installs": 128,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -13,7 +13,7 @@
     {
       "name": "Archive Unpacker",
       "product_id": "9NXS3LDTBRX8",
-      "acquisitions": 17,
+      "acquisitions": 18,
       "installs": 30,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -646,13 +646,13 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 416,
+    "total_installs": 419,
     "snaps": [
       {
         "name": "Archive Unpacker",
         "snap": "sc-archive-unpacker",
-        "installs": 131,
-        "as_of": "2026-12-02"
+        "installs": 133,
+        "as_of": "2026-12-03"
       },
       {
         "name": "Dup Scrub",
@@ -669,8 +669,8 @@
       {
         "name": "Media Trim",
         "snap": "sc-media-trim",
-        "installs": 12,
-        "as_of": "2026-12-01"
+        "installs": 13,
+        "as_of": "2026-12-03"
       },
       {
         "name": "PDF Knife",
@@ -744,27 +744,27 @@
       },
       {
         "os": "zorin/18",
-        "count": 24
-      },
-      {
-        "os": "ubuntu/22.04",
-        "count": 19
+        "count": 26
       },
       {
         "os": "ubuntu/26.10",
+        "count": 19
+      },
+      {
+        "os": "ubuntu/22.04",
         "count": 18
       },
       {
         "os": "ubuntu/20.04",
-        "count": 7
+        "count": 6
+      },
+      {
+        "os": "debian/13",
+        "count": 5
       },
       {
         "os": "zorin/17",
         "count": 5
-      },
-      {
-        "os": "debian/13",
-        "count": 4
       },
       {
         "os": "ubuntu/25.10",
@@ -772,6 +772,10 @@
       },
       {
         "os": "fedora/44",
+        "count": 3
+      },
+      {
+        "os": "fedora/45",
         "count": 3
       },
       {
@@ -783,16 +787,8 @@
         "count": 3
       },
       {
-        "os": "zorin/16",
-        "count": 2
-      },
-      {
         "os": "manjaro/",
         "count": 2
-      },
-      {
-        "os": "fedora/45",
-        "count": 1
       },
       {
         "os": "neon/24.04",
@@ -804,6 +800,10 @@
       },
       {
         "os": "ubuntu/25.04",
+        "count": 1
+      },
+      {
+        "os": "zorin/16",
         "count": 1
       },
       {
@@ -861,99 +861,83 @@
       {
         "os": "omarchy/4.5.0",
         "count": 0
-      },
-      {
-        "os": "rocky/10.3",
-        "count": 0
-      },
-      {
-        "os": "ubuntu/11.26.10",
-        "count": 0
-      },
-      {
-        "os": "ubuntu/23.10",
-        "count": 0
       }
     ],
     "countries": [
       {
         "code": "US",
-        "count": 96
+        "count": 101
       },
       {
         "code": "DE",
-        "count": 40
+        "count": 41
+      },
+      {
+        "code": "FR",
+        "count": 23
       },
       {
         "code": "CA",
         "count": 22
       },
       {
-        "code": "FR",
+        "code": "IN",
         "count": 22
       },
       {
-        "code": "IN",
-        "count": 21
-      },
-      {
         "code": "BR",
-        "count": 16
+        "count": 19
       },
       {
         "code": "GB",
-        "count": 15
+        "count": 17
       },
       {
         "code": "IT",
-        "count": 13
-      },
-      {
-        "code": "RU",
-        "count": 13
+        "count": 14
       },
       {
         "code": "NL",
-        "count": 12
+        "count": 10
       },
       {
-        "code": "AU",
+        "code": "RU",
         "count": 10
       },
       {
         "code": "ES",
-        "count": 10
+        "count": 9
       },
       {
-        "code": "BE",
-        "count": 7
+        "code": "AU",
+        "count": 9
       },
       {
         "code": "PL",
-        "count": 7
-      },
-      {
-        "code": "FI",
-        "count": 6
+        "count": 8
       },
       {
         "code": "MX",
+        "count": 7
+      },
+      {
+        "code": "BE",
         "count": 6
-      },
-      {
-        "code": "ID",
-        "count": 5
-      },
-      {
-        "code": "IR",
-        "count": 5
       },
       {
         "code": "PK",
         "count": 5
       },
       {
-        "code": "CN",
+        "code": "FI",
+        "count": 5
+      },
+      {
+        "code": "ID",
+        "count": 4
+      },
+      {
+        "code": "IR",
         "count": 4
       },
       {
@@ -965,11 +949,15 @@
         "count": 4
       },
       {
-        "code": "EG",
+        "code": "CN",
         "count": 3
       },
       {
-        "code": "NO",
+        "code": "MA",
+        "count": 3
+      },
+      {
+        "code": "RS",
         "count": 3
       },
       {
@@ -981,11 +969,11 @@
         "count": 3
       },
       {
-        "code": "BG",
+        "code": "BD",
         "count": 2
       },
       {
-        "code": "CH",
+        "code": "BG",
         "count": 2
       },
       {
@@ -997,10 +985,6 @@
         "count": 2
       },
       {
-        "code": "IE",
-        "count": 2
-      },
-      {
         "code": "PR",
         "count": 2
       },
@@ -1009,7 +993,7 @@
         "count": 2
       },
       {
-        "code": "RS",
+        "code": "RO",
         "count": 2
       },
       {
@@ -1025,7 +1009,11 @@
         "count": 2
       },
       {
-        "code": "MA",
+        "code": "EG",
+        "count": 2
+      },
+      {
+        "code": "NO",
         "count": 2
       },
       {
@@ -1045,7 +1033,7 @@
         "count": 1
       },
       {
-        "code": "AZ",
+        "code": "DZ",
         "count": 1
       },
       {
@@ -1081,10 +1069,6 @@
         "count": 1
       },
       {
-        "code": "SO",
-        "count": 1
-      },
-      {
         "code": "NZ",
         "count": 1
       },
@@ -1094,6 +1078,10 @@
       },
       {
         "code": "CR",
+        "count": 1
+      },
+      {
+        "code": "IE",
         "count": 1
       },
       {
@@ -1113,7 +1101,7 @@
         "count": 1
       },
       {
-        "code": "BD",
+        "code": "CH",
         "count": 1
       },
       {
@@ -1154,10 +1142,6 @@
       },
       {
         "code": "NI",
-        "count": 1
-      },
-      {
-        "code": "RO",
         "count": 1
       },
       {
@@ -1580,7 +1564,7 @@
           },
           {
             "name": "FileFlow-1.2.8-x86_64.AppImage",
-            "download_count": 1
+            "download_count": 2
           },
           {
             "name": "FileFlow_Setup_v1.2.8.exe",
@@ -2028,7 +2012,7 @@
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 24
+            "download_count": 25
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
@@ -2088,7 +2072,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.7.exe",
-            "download_count": 17
+            "download_count": 18
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
@@ -2104,7 +2088,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.7.exe",
-            "download_count": 17
+            "download_count": 18
           },
           {
             "name": "PdfKnife_v1.2.7_Portable.zip",
@@ -2152,7 +2136,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.7.exe",
-            "download_count": 17
+            "download_count": 18
           },
           {
             "name": "ScreenLens_v1.2.7_Portable.zip",
@@ -2160,7 +2144,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 123
+            "download_count": 124
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2192,7 +2176,7 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 24
+            "download_count": 25
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
@@ -3086,7 +3070,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 21
+            "download_count": 22
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -3094,7 +3078,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.2.exe",
-            "download_count": 21
+            "download_count": 22
           },
           {
             "name": "PaperTrail-1.2.2-linux-x64.tar.gz",
@@ -3110,7 +3094,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.2.exe",
-            "download_count": 20
+            "download_count": 21
           },
           {
             "name": "sc-creator-forge_1.2.2_amd64.deb",
@@ -4479,7 +4463,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 00:00:35 UTC"
+    "fetched": "2026-12-04 00:50:53 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4529,7 +4513,7 @@
         "2026-11-28": 1,
         "2026-11-30": 1,
         "2026-12-01": 2,
-        "2026-12-03": 1
+        "2026-12-03": 2
       },
       "failures": {}
     },
