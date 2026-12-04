@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 19:21:25 UTC",
+  "last_updated": "2026-12-04 19:55:00 UTC",
   "date_range": "all time to 2026-12-04",
   "summary": {
     "total_acquisitions": 102,
@@ -2089,7 +2089,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 123
+            "download_count": 125
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 19:23:02 UTC"
+    "fetched": "2026-12-04 19:56:22 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
