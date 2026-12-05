@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04 23:49:47 UTC",
-  "date_range": "all time to 2026-12-04",
+  "last_updated": "2026-12-05 00:23:03 UTC",
+  "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
     "total_installs": 141,
@@ -889,10 +889,6 @@
       },
       {
         "os": "kali/2026.3",
-        "count": 0
-      },
-      {
-        "os": "omarchy/4.5.0",
         "count": 0
       },
       {
@@ -2045,7 +2041,7 @@
           },
           {
             "name": "ArchiveUnpacker_Setup_v1.2.7.exe",
-            "download_count": 29
+            "download_count": 30
           },
           {
             "name": "ArchiveUnpacker_v1.2.7_Portable.zip",
@@ -2105,7 +2101,7 @@
           },
           {
             "name": "MediaTrim_Setup_v1.2.7.exe",
-            "download_count": 21
+            "download_count": 22
           },
           {
             "name": "MediaTrim_v1.2.7_Portable.zip",
@@ -2121,7 +2117,7 @@
           },
           {
             "name": "PdfKnife_Setup_v1.2.7.exe",
-            "download_count": 20
+            "download_count": 21
           },
           {
             "name": "PdfKnife_v1.2.7_Portable.zip",
@@ -2169,7 +2165,7 @@
           },
           {
             "name": "ScreenLens_Setup_v1.2.7.exe",
-            "download_count": 20
+            "download_count": 21
           },
           {
             "name": "ScreenLens_v1.2.7_Portable.zip",
@@ -2177,7 +2173,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 136
+            "download_count": 137
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -2209,7 +2205,7 @@
           },
           {
             "name": "UsbFlasher_Setup_v1.2.7.exe",
-            "download_count": 28
+            "download_count": 29
           },
           {
             "name": "UsbFlasher_v1.2.7_Portable.zip",
@@ -3103,7 +3099,7 @@
           },
           {
             "name": "CreatorForge_Setup_v1.2.2.exe",
-            "download_count": 24
+            "download_count": 25
           },
           {
             "name": "FileFlow-1.2.2-linux-x64.tar.gz",
@@ -3111,7 +3107,7 @@
           },
           {
             "name": "FileFlow_Setup_v1.2.2.exe",
-            "download_count": 22
+            "download_count": 23
           },
           {
             "name": "PaperTrail-1.2.2-linux-x64.tar.gz",
@@ -3127,7 +3123,7 @@
           },
           {
             "name": "RomDiscSmith_Setup_v1.2.2.exe",
-            "download_count": 21
+            "download_count": 22
           },
           {
             "name": "sc-creator-forge_1.2.2_amd64.deb",
@@ -4496,7 +4492,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-04 23:50:56 UTC"
+    "fetched": "2026-12-05 00:24:33 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
