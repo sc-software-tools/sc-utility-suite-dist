@@ -31,7 +31,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install Dependencies
-        run: pip install requests
+        run: pip install requests cryptography
 
       - name: Install snapcraft (Snap Store metrics)
         if: ${{ env.HAS_SNAP_LOGIN == 'true' }}
@@ -45,13 +45,15 @@ jobs:
           MSSTORE_CLIENT_ID: ${{ secrets.MSSTORE_CLIENT_ID }}
           MSSTORE_CLIENT_SECRET: ${{ secrets.MSSTORE_CLIENT_SECRET }}
           GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          STATS_PASSPHRASE: ${{ secrets.STATS_PASSPHRASE }}
         run: python scripts/sync_store_stats.py
 
       - name: Commit and Push if Changed
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add store-stats.json ecosystem-data.json stats.html
+          git add ecosystem-data.enc.json stats.html
+          git rm -q --cached --ignore-unmatch store-stats.json ecosystem-data.json
           git diff-index --quiet HEAD && exit 0
           git commit -q -m "Auto-sync Microsoft Store and Gumroad analytics"
           # These files are regenerated whole each run, so this run's copy always wins over anything pushed meanwhile
