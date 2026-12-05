@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 06:32:03 UTC",
+  "last_updated": "2026-12-05 07:05:19 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -2089,7 +2089,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 128
+            "download_count": 129
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2177,7 +2177,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 140
+            "download_count": 142
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -3119,7 +3119,7 @@
           },
           {
             "name": "PaperTrail_Setup_v1.2.2.exe",
-            "download_count": 12
+            "download_count": 15
           },
           {
             "name": "RomDiscSmith-1.2.2-linux-x64.tar.gz",
@@ -3715,7 +3715,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.0.exe",
-            "download_count": 47
+            "download_count": 48
           },
           {
             "name": "HeicStudio_v1.2.0_Portable.zip",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 06:33:31 UTC"
+    "fetched": "2026-12-05 07:06:43 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
