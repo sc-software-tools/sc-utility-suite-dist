@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 03:11:17 UTC",
+  "last_updated": "2026-12-05 03:44:42 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -671,7 +671,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 479,
+    "total_installs": 480,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -718,8 +718,8 @@
       {
         "name": "SC Utility Suite",
         "snap": "sc-utility-suite",
-        "installs": 2,
-        "as_of": "2026-12-03"
+        "installs": 3,
+        "as_of": "2026-12-04"
       },
       {
         "name": "Creator Forge",
@@ -789,7 +789,7 @@
       },
       {
         "os": "ubuntu/11.26.11",
-        "count": 5
+        "count": 6
       },
       {
         "os": "fedora/44",
@@ -903,7 +903,7 @@
     "countries": [
       {
         "code": "US",
-        "count": 116
+        "count": 117
       },
       {
         "code": "DE",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 03:12:40 UTC"
+    "fetched": "2026-12-05 03:46:08 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
