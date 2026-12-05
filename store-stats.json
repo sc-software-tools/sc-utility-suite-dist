@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05 13:12:47 UTC",
+  "last_updated": "2026-12-05 13:46:19 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
-    "total_acquisitions": 104,
+    "total_acquisitions": 105,
     "total_installs": 156,
     "total_crashes": 0,
     "total_inapp_purchases": 1,
@@ -67,7 +67,7 @@
     {
       "name": "USB Flasher",
       "product_id": "9P9NBFS7PMJB",
-      "acquisitions": 57,
+      "acquisitions": 58,
       "installs": 85,
       "inapp_purchases": 0,
       "inapp_revenue_usd": 0.0,
@@ -2108,7 +2108,7 @@
           },
           {
             "name": "HeicStudio_Setup_v1.2.7.exe",
-            "download_count": 132
+            "download_count": 133
           },
           {
             "name": "HeicStudio_v1.2.7_Portable.zip",
@@ -2196,7 +2196,7 @@
           },
           {
             "name": "SC_Utility_Suite_Setup_v1.2.7.exe",
-            "download_count": 143
+            "download_count": 144
           },
           {
             "name": "SC_Utility_Suite_v1.2.7_Portable.zip",
@@ -4515,7 +4515,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 13:14:15 UTC"
+    "fetched": "2026-12-05 13:47:32 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4766,7 +4766,8 @@
         "2026-12-01": 6,
         "2026-12-02": 6,
         "2026-12-03": 6,
-        "2026-12-04": 6
+        "2026-12-04": 6,
+        "2026-12-05": 1
       },
       "failures": {
         "?": 0
