@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 00:23:03 UTC",
+  "last_updated": "2026-12-05 00:56:41 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -671,13 +671,13 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 431,
+    "total_installs": 449,
     "snaps": [
       {
         "name": "Archive Unpacker",
         "snap": "sc-archive-unpacker",
-        "installs": 133,
-        "as_of": "2026-12-03"
+        "installs": 150,
+        "as_of": "2026-12-04"
       },
       {
         "name": "Dup Scrub",
@@ -730,8 +730,8 @@
       {
         "name": "FileFlow",
         "snap": "sc-file-flow",
-        "installs": 1,
-        "as_of": "2026-12-03"
+        "installs": 2,
+        "as_of": "2026-12-04"
       },
       {
         "name": "PaperTrail",
@@ -761,7 +761,7 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 241
+        "count": 255
       },
       {
         "os": "ubuntu/24.04",
@@ -769,11 +769,11 @@
       },
       {
         "os": "zorin/18",
-        "count": 26
+        "count": 28
       },
       {
         "os": "ubuntu/26.10",
-        "count": 16
+        "count": 17
       },
       {
         "os": "ubuntu/22.04",
@@ -785,7 +785,7 @@
       },
       {
         "os": "ubuntu/20.04",
-        "count": 7
+        "count": 8
       },
       {
         "os": "ubuntu/18.04",
@@ -796,7 +796,7 @@
         "count": 5
       },
       {
-        "os": "fedora/45",
+        "os": "linuxmint/22.3",
         "count": 3
       },
       {
@@ -812,11 +812,11 @@
         "count": 2
       },
       {
-        "os": "ubuntu/11.26.11",
+        "os": "fedora/45",
         "count": 2
       },
       {
-        "os": "linuxmint/22.3",
+        "os": "ubuntu/11.26.11",
         "count": 2
       },
       {
@@ -824,7 +824,7 @@
         "count": 1
       },
       {
-        "os": "ubuntu/24.10",
+        "os": "ubuntu/25.04",
         "count": 1
       },
       {
@@ -872,7 +872,7 @@
         "count": 1
       },
       {
-        "os": "ubuntu/25.04",
+        "os": "ubuntu/24.10",
         "count": 0
       },
       {
@@ -903,43 +903,43 @@
     "countries": [
       {
         "code": "US",
-        "count": 101
+        "count": 105
       },
       {
         "code": "DE",
-        "count": 43
+        "count": 44
       },
       {
         "code": "IN",
-        "count": 26
+        "count": 25
       },
       {
         "code": "CA",
-        "count": 24
+        "count": 22
       },
       {
         "code": "FR",
         "count": 21
       },
       {
-        "code": "GB",
-        "count": 21
-      },
-      {
         "code": "BR",
-        "count": 17
+        "count": 20
       },
       {
-        "code": "IT",
-        "count": 15
+        "code": "GB",
+        "count": 20
+      },
+      {
+        "code": "ES",
+        "count": 13
       },
       {
         "code": "RU",
         "count": 13
       },
       {
-        "code": "ES",
-        "count": 11
+        "code": "IT",
+        "count": 12
       },
       {
         "code": "NL",
@@ -959,7 +959,7 @@
       },
       {
         "code": "BE",
-        "count": 6
+        "count": 7
       },
       {
         "code": "ID",
@@ -970,8 +970,24 @@
         "count": 5
       },
       {
+        "code": "SE",
+        "count": 4
+      },
+      {
+        "code": "TR",
+        "count": 4
+      },
+      {
+        "code": "ZA",
+        "count": 4
+      },
+      {
         "code": "GR",
         "count": 4
+      },
+      {
+        "code": "AR",
+        "count": 3
       },
       {
         "code": "CN",
@@ -982,19 +998,19 @@
         "count": 3
       },
       {
-        "code": "PK",
+        "code": "IE",
         "count": 3
       },
       {
-        "code": "SE",
+        "code": "KE",
         "count": 3
       },
       {
-        "code": "TR",
+        "code": "NO",
         "count": 3
       },
       {
-        "code": "ZA",
+        "code": "TH",
         "count": 3
       },
       {
@@ -1006,10 +1022,6 @@
         "count": 2
       },
       {
-        "code": "AR",
-        "count": 2
-      },
-      {
         "code": "BD",
         "count": 2
       },
@@ -1018,15 +1030,19 @@
         "count": 2
       },
       {
+        "code": "CH",
+        "count": 2
+      },
+      {
+        "code": "CL",
+        "count": 2
+      },
+      {
         "code": "DZ",
         "count": 2
       },
       {
-        "code": "HR",
-        "count": 2
-      },
-      {
-        "code": "MA",
+        "code": "MD",
         "count": 2
       },
       {
@@ -1050,20 +1066,28 @@
         "count": 2
       },
       {
-        "code": "IE",
-        "count": 2
-      },
-      {
-        "code": "NO",
-        "count": 2
-      },
-      {
         "code": "DK",
         "count": 2
       },
       {
-        "code": "KE",
+        "code": "PK",
         "count": 2
+      },
+      {
+        "code": "AL",
+        "count": 1
+      },
+      {
+        "code": "AZ",
+        "count": 1
+      },
+      {
+        "code": "BO",
+        "count": 1
+      },
+      {
+        "code": "CZ",
+        "count": 1
       },
       {
         "code": "GH",
@@ -1082,15 +1106,15 @@
         "count": 1
       },
       {
-        "code": "MD",
-        "count": 1
-      },
-      {
         "code": "PE",
         "count": 1
       },
       {
         "code": "PS",
+        "count": 1
+      },
+      {
+        "code": "UA",
         "count": 1
       },
       {
@@ -1102,11 +1126,11 @@
         "count": 1
       },
       {
-        "code": "TH",
+        "code": "FI",
         "count": 1
       },
       {
-        "code": "FI",
+        "code": "MA",
         "count": 1
       },
       {
@@ -1142,15 +1166,7 @@
         "count": 1
       },
       {
-        "code": "CH",
-        "count": 1
-      },
-      {
         "code": "CI",
-        "count": 1
-      },
-      {
-        "code": "CL",
         "count": 1
       },
       {
@@ -1167,6 +1183,10 @@
       },
       {
         "code": "GA",
+        "count": 1
+      },
+      {
+        "code": "HR",
         "count": 1
       },
       {
@@ -1323,7 +1343,7 @@
         "assets": [
           {
             "name": "after-hours.m4a",
-            "download_count": 4
+            "download_count": 5
           },
           {
             "name": "arcade-night.m4a",
@@ -4492,7 +4512,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 00:24:33 UTC"
+    "fetched": "2026-12-05 00:58:16 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
