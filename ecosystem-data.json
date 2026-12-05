@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 03:44:42 UTC",
+  "last_updated": "2026-12-05 04:18:08 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -671,7 +671,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 480,
+    "total_installs": 481,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -694,8 +694,8 @@
       {
         "name": "Media Trim",
         "snap": "sc-media-trim",
-        "installs": 13,
-        "as_of": "2026-12-03"
+        "installs": 14,
+        "as_of": "2026-12-04"
       },
       {
         "name": "PDF Knife",
@@ -796,12 +796,12 @@
         "count": 4
       },
       {
-        "os": "ubuntu/18.04",
+        "os": "fedora/45",
         "count": 4
       },
       {
-        "os": "fedora/45",
-        "count": 3
+        "os": "ubuntu/18.04",
+        "count": 4
       },
       {
         "os": "linuxmint/22.3",
@@ -903,7 +903,7 @@
     "countries": [
       {
         "code": "US",
-        "count": 117
+        "count": 116
       },
       {
         "code": "DE",
@@ -927,7 +927,7 @@
       },
       {
         "code": "FR",
-        "count": 20
+        "count": 21
       },
       {
         "code": "RU",
@@ -970,6 +970,10 @@
         "count": 5
       },
       {
+        "code": "AR",
+        "count": 4
+      },
+      {
         "code": "HU",
         "count": 4
       },
@@ -1000,10 +1004,6 @@
       {
         "code": "PK",
         "count": 4
-      },
-      {
-        "code": "AR",
-        "count": 3
       },
       {
         "code": "CH",
@@ -4496,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 03:46:08 UTC"
+    "fetched": "2026-12-05 04:19:48 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
