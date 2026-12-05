@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 01:30:20 UTC",
+  "last_updated": "2026-12-05 02:04:28 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -671,7 +671,7 @@
   ],
   "snap": {
     "configured": true,
-    "total_installs": 448,
+    "total_installs": 479,
     "snaps": [
       {
         "name": "Archive Unpacker",
@@ -682,8 +682,8 @@
       {
         "name": "Dup Scrub",
         "snap": "sc-dup-scrub",
-        "installs": 17,
-        "as_of": "2026-12-03"
+        "installs": 19,
+        "as_of": "2026-12-04"
       },
       {
         "name": "HEIC Studio",
@@ -712,8 +712,8 @@
       {
         "name": "USB Flasher",
         "snap": "sc-usb-flasher",
-        "installs": 152,
-        "as_of": "2026-12-03"
+        "installs": 182,
+        "as_of": "2026-12-04"
       },
       {
         "name": "SC Utility Suite",
@@ -748,8 +748,8 @@
       {
         "name": "Pulse Studio",
         "snap": "sc-pulse-studio",
-        "installs": 10,
-        "as_of": "2026-12-03"
+        "installs": 9,
+        "as_of": "2026-12-04"
       },
       {
         "name": "Pulse Cut",
@@ -761,23 +761,23 @@
     "os_breakdown": [
       {
         "os": "ubuntu/26.04",
-        "count": 258
+        "count": 270
       },
       {
         "os": "ubuntu/24.04",
-        "count": 78
+        "count": 82
       },
       {
         "os": "zorin/18",
-        "count": 28
+        "count": 31
       },
       {
         "os": "ubuntu/26.10",
-        "count": 16
+        "count": 21
       },
       {
         "os": "ubuntu/22.04",
-        "count": 14
+        "count": 18
       },
       {
         "os": "debian/13",
@@ -788,15 +788,27 @@
         "count": 8
       },
       {
-        "os": "ubuntu/25.10",
+        "os": "ubuntu/11.26.11",
         "count": 5
+      },
+      {
+        "os": "fedora/44",
+        "count": 4
       },
       {
         "os": "ubuntu/18.04",
         "count": 4
       },
       {
+        "os": "fedora/45",
+        "count": 3
+      },
+      {
         "os": "linuxmint/22.3",
+        "count": 3
+      },
+      {
+        "os": "ubuntu/25.10",
         "count": 3
       },
       {
@@ -804,24 +816,8 @@
         "count": 3
       },
       {
-        "os": "manjaro/",
-        "count": 3
-      },
-      {
-        "os": "fedora/44",
-        "count": 2
-      },
-      {
-        "os": "fedora/45",
-        "count": 2
-      },
-      {
-        "os": "ubuntu/11.26.11",
-        "count": 2
-      },
-      {
         "os": "neon/24.04",
-        "count": 1
+        "count": 2
       },
       {
         "os": "ubuntu/25.04",
@@ -832,15 +828,19 @@
         "count": 1
       },
       {
+        "os": "manjaro/",
+        "count": 1
+      },
+      {
         "os": "linuxmint/22",
         "count": 1
       },
       {
-        "os": "arch/",
+        "os": "ai-os/13",
         "count": 1
       },
       {
-        "os": "garuda/",
+        "os": "arch/",
         "count": 1
       },
       {
@@ -876,15 +876,15 @@
         "count": 0
       },
       {
-        "os": "ai-os/13",
-        "count": 0
-      },
-      {
         "os": "elementary/6.1",
         "count": 0
       },
       {
         "os": "elementary/8",
+        "count": 0
+      },
+      {
+        "os": "garuda/",
         "count": 0
       },
       {
@@ -903,30 +903,30 @@
     "countries": [
       {
         "code": "US",
-        "count": 106
+        "count": 116
       },
       {
         "code": "DE",
         "count": 44
       },
       {
+        "code": "BR",
+        "count": 25
+      },
+      {
+        "code": "GB",
+        "count": 25
+      },
+      {
+        "code": "CA",
+        "count": 23
+      },
+      {
         "code": "IN",
         "count": 22
       },
       {
-        "code": "CA",
-        "count": 21
-      },
-      {
-        "code": "BR",
-        "count": 20
-      },
-      {
         "code": "FR",
-        "count": 20
-      },
-      {
-        "code": "GB",
         "count": 20
       },
       {
@@ -938,19 +938,15 @@
         "count": 12
       },
       {
-        "code": "IT",
+        "code": "MX",
         "count": 12
       },
       {
-        "code": "MX",
-        "count": 10
-      },
-      {
-        "code": "AU",
-        "count": 10
-      },
-      {
         "code": "NL",
+        "count": 12
+      },
+      {
+        "code": "IT",
         "count": 9
       },
       {
@@ -958,16 +954,32 @@
         "count": 8
       },
       {
-        "code": "BE",
-        "count": 7
-      },
-      {
         "code": "IR",
         "count": 7
       },
       {
+        "code": "AU",
+        "count": 7
+      },
+      {
+        "code": "BE",
+        "count": 5
+      },
+      {
         "code": "ID",
         "count": 5
+      },
+      {
+        "code": "HU",
+        "count": 4
+      },
+      {
+        "code": "NO",
+        "count": 4
+      },
+      {
+        "code": "PT",
+        "count": 4
       },
       {
         "code": "SE",
@@ -982,6 +994,14 @@
         "count": 4
       },
       {
+        "code": "FI",
+        "count": 4
+      },
+      {
+        "code": "PK",
+        "count": 4
+      },
+      {
         "code": "AR",
         "count": 3
       },
@@ -990,11 +1010,15 @@
         "count": 3
       },
       {
+        "code": "CL",
+        "count": 3
+      },
+      {
         "code": "CN",
         "count": 3
       },
       {
-        "code": "CO",
+        "code": "CZ",
         "count": 3
       },
       {
@@ -1006,11 +1030,11 @@
         "count": 3
       },
       {
-        "code": "NO",
+        "code": "RS",
         "count": 3
       },
       {
-        "code": "RO",
+        "code": "SK",
         "count": 3
       },
       {
@@ -1022,16 +1046,12 @@
         "count": 3
       },
       {
-        "code": "PK",
+        "code": "DK",
         "count": 3
       },
       {
         "code": "GR",
         "count": 3
-      },
-      {
-        "code": "AE",
-        "count": 2
       },
       {
         "code": "BD",
@@ -1042,11 +1062,11 @@
         "count": 2
       },
       {
-        "code": "CL",
+        "code": "CO",
         "count": 2
       },
       {
-        "code": "DZ",
+        "code": "JP",
         "count": 2
       },
       {
@@ -1058,28 +1078,24 @@
         "count": 2
       },
       {
-        "code": "PT",
+        "code": "RO",
         "count": 2
       },
       {
-        "code": "RS",
-        "count": 2
-      },
-      {
-        "code": "SK",
-        "count": 2
-      },
-      {
-        "code": "DK",
-        "count": 2
-      },
-      {
-        "code": "FI",
+        "code": "EG",
         "count": 2
       },
       {
         "code": "LK",
         "count": 2
+      },
+      {
+        "code": "CM",
+        "count": 2
+      },
+      {
+        "code": "AE",
+        "count": 1
       },
       {
         "code": "AL",
@@ -1094,19 +1110,11 @@
         "count": 1
       },
       {
-        "code": "CZ",
+        "code": "DZ",
         "count": 1
       },
       {
         "code": "GH",
-        "count": 1
-      },
-      {
-        "code": "HU",
-        "count": 1
-      },
-      {
-        "code": "JP",
         "count": 1
       },
       {
@@ -1142,10 +1150,6 @@
         "count": 1
       },
       {
-        "code": "EG",
-        "count": 1
-      },
-      {
         "code": "LU",
         "count": 1
       },
@@ -1162,10 +1166,6 @@
         "count": 1
       },
       {
-        "code": "CM",
-        "count": 1
-      },
-      {
         "code": "CU",
         "count": 1
       },
@@ -1179,14 +1179,6 @@
       },
       {
         "code": "HR",
-        "count": 1
-      },
-      {
-        "code": "MM",
-        "count": 1
-      },
-      {
-        "code": "AD",
         "count": 1
       }
     ]
@@ -4504,7 +4496,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 01:31:45 UTC"
+    "fetched": "2026-12-05 02:05:55 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
