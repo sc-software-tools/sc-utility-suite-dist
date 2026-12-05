@@ -1,6 +1,7 @@
 """
 Syncs Microsoft Store and Gumroad Analytics for SC Utility Suite
-Outputs store-stats.json for the GitHub Pages Command Center dashboard.
+Outputs ecosystem-data.enc.json (encrypted) for the GitHub Pages Command Center dashboard.
+The site is public, so the data is only published encrypted (see stats_crypto.py; key from STATS_PASSPHRASE).
 """
 
 import os
@@ -9,6 +10,7 @@ import json
 import time
 from datetime import datetime, timedelta
 import requests
+import stats_crypto
 
 APPS = {
     "Archive Unpacker": "9NXS3LDTBRX8",
@@ -129,14 +131,31 @@ SNAPS = {
 }
 
 
-def previous_payload_section(name):
-    """The section from the last published ecosystem-data.json (kept when a source cannot be read this run)."""
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ecosystem-data.json")
+_PREVIOUS = None
+
+
+def previous_payload():
+    """The last published data: the encrypted file, or the old plaintext file once while migrating."""
+    global _PREVIOUS
+    if _PREVIOUS is not None:
+        return _PREVIOUS
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    _PREVIOUS = {}
     try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f).get(name)
-    except (OSError, ValueError):
-        return None
+        with open(os.path.join(root, "ecosystem-data.enc.json"), encoding="utf-8") as f:
+            _PREVIOUS = stats_crypto.decrypt(json.load(f), os.environ["STATS_PASSPHRASE"])
+    except (OSError, ValueError, KeyError):
+        try:
+            with open(os.path.join(root, "ecosystem-data.json"), encoding="utf-8") as f:
+                _PREVIOUS = json.load(f)
+        except (OSError, ValueError):
+            pass
+    return _PREVIOUS
+
+
+def previous_payload_section(name):
+    """The section from the last published data (kept when a source cannot be read this run)."""
+    return previous_payload().get(name)
 
 
 def merge_ledger(old, fresh, start_date, ok):
@@ -542,17 +561,24 @@ def main():
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
     root_dir = os.path.abspath(os.path.join(script_dir, ".."))
-    for fname in ("store-stats.json", "ecosystem-data.json"):
-        out_file = os.path.join(root_dir, fname)
-        with open(out_file, "w", encoding="utf-8") as f:
-            json.dump(output_payload, f, indent=2)
+    passphrase = os.environ.get("STATS_PASSPHRASE", "")
+    if not passphrase:
+        sys.exit("STATS_PASSPHRASE is not set: refusing to publish dashboard data unencrypted")
+    blob = stats_crypto.encrypt(output_payload, passphrase)
+    with open(os.path.join(root_dir, "ecosystem-data.enc.json"), "w", encoding="utf-8") as f:
+        json.dump(blob, f)
+    for fname in ("store-stats.json", "ecosystem-data.json"):   # the old plaintext copies are never published again
+        try:
+            os.remove(os.path.join(root_dir, fname))
+        except OSError:
+            pass
 
     stats_html_path = os.path.join(root_dir, "stats.html")
     if os.path.exists(stats_html_path):
         import re
         with open(stats_html_path, "r", encoding="utf-8") as f:
             html_text = f.read()
-        embedded_js = "/* AUTO_SYNC_DATA_START */\n    var EMBEDDED_STORE_DATA = " + json.dumps(output_payload) + ";\n    /* AUTO_SYNC_DATA_END */"
+        embedded_js = "/* AUTO_SYNC_DATA_START */\n    var EMBEDDED_STORE_DATA_ENC = " + json.dumps(blob) + ";\n    /* AUTO_SYNC_DATA_END */"
         html_text_new = re.sub(
             r"/\* AUTO_SYNC_DATA_START \*/[\s\S]*?/\* AUTO_SYNC_DATA_END \*/",
             lambda _: embedded_js,
@@ -563,7 +589,7 @@ def main():
             with open(stats_html_path, "w", encoding="utf-8") as f:
                 f.write(html_text_new)
         
-    print(f"Store analytics successfully synced to store-stats.json, ecosystem-data.json, and stats.html")
+    print("Store analytics synced to ecosystem-data.enc.json and stats.html (encrypted)")
     print(f"Acquisitions: {total_acquisitions}, Installs: {total_installs}, InApp: {total_inapp} (excluded {promo_redemptions} promotional-code redemptions)")
 
 if __name__ == "__main__":
