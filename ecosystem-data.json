@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 10:26:09 UTC",
+  "last_updated": "2026-12-05 10:59:32 UTC",
   "date_range": "all time to 2026-12-05",
   "summary": {
     "total_acquisitions": 104,
@@ -4511,7 +4511,7 @@
         ]
       }
     ],
-    "fetched": "2026-12-05 10:27:32 UTC"
+    "fetched": "2026-12-05 11:00:57 UTC"
   },
   "store_ledger": {
     "9NXS3LDTBRX8": {
@@ -4571,7 +4571,9 @@
         "2026-12-03": 2,
         "2026-12-04": 1
       },
-      "failures": {}
+      "failures": {
+        "?": 0
+      }
     },
     "9NL51TH9QR3M": {
       "installs": {
