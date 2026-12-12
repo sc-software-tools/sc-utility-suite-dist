@@ -1,0 +1,402 @@
+{
+ "apps": [
+  {
+   "id": "sc-pulse-cut",
+   "name": "Pulse Cut",
+   "page": "pulse-cut.html",
+   "icon": "assets/icons/PulseCut.png",
+   "shot": "assets/screenshots/PulseCut.png",
+   "rgb": "16, 185, 129",
+   "group": "video",
+   "kicker": "Edit short videos fast.",
+   "pitch": "Cut clips, add transitions, text and auto captions, and export for TikTok, Shorts, Reels and YouTube with no watermark.",
+   "model": "free",
+   "badge": "Free + Premium",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": true,
+   "orbit": false,
+   "wide": "all"
+  },
+  {
+   "id": "heic-studio",
+   "name": "HEIC Studio",
+   "page": "heic-to-jpg.html",
+   "icon": "assets/icons/HeicStudio.png",
+   "shot": "assets/screenshots/HeicStudio-wide.png",
+   "rgb": "245, 158, 11",
+   "group": "video",
+   "kicker": "Your iPhone photos, in formats that work.",
+   "pitch": "Convert HEIC, HEIF, AVIF and WebP to JPG, PNG, WebP or PDF on your PC, upright and with location data removed.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": true,
+   "orbit": true,
+   "wide": ""
+  },
+  {
+   "id": "pdf-knife",
+   "name": "PDF Knife",
+   "page": "pdf-tools.html",
+   "icon": "assets/icons/PdfKnife.png",
+   "shot": "assets/screenshots/PdfKnife-wide.png",
+   "rgb": "56, 189, 248",
+   "group": "files",
+   "kicker": "Bring your PDFs into order.",
+   "pitch": "Merge PDFs in any order, pull out page ranges or split every page into its own file. No watermarks, no uploads.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": true,
+   "orbit": true,
+   "wide": ""
+  },
+  {
+   "id": "media-trim",
+   "name": "Media Trim",
+   "page": "video-trimmer.html",
+   "icon": "assets/icons/MediaTrim.png",
+   "shot": "assets/screenshots/MediaTrim-wide.png",
+   "rgb": "139, 92, 246",
+   "group": "video",
+   "kicker": "Keep the part you need. Leave the rest.",
+   "pitch": "Trim on a visual waveform, cut without re-encoding, pull out MP3 or WAV audio and shrink videos to share.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": true,
+   "orbit": false,
+   "wide": ""
+  },
+  {
+   "id": "sc-pulse-studio",
+   "name": "Pulse Studio",
+   "page": "pulse-studio.html",
+   "icon": "assets/icons/PulseStudio.png",
+   "shot": "assets/screenshots/PulseStudio.png",
+   "rgb": "52, 211, 153",
+   "group": "create",
+   "kicker": "Your next song, in minutes.",
+   "pitch": "Build a full song from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.",
+   "model": "pay",
+   "badge": "Pay once",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "hero": true,
+   "orbit": true,
+   "wide": "all"
+  },
+  {
+   "id": "sc-creator-forge",
+   "name": "Creator Forge",
+   "page": "creator-forge.html",
+   "icon": "assets/icons/CreatorForge.png",
+   "shot": "assets/screenshots/CreatorForge.png",
+   "rgb": "245, 177, 61",
+   "group": "create",
+   "kicker": "Every size you need, in one batch.",
+   "pitch": "Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch.",
+   "model": "pay",
+   "badge": "Pay once",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "hero": true,
+   "orbit": false,
+   "wide": "md"
+  },
+  {
+   "id": "screen-lens",
+   "name": "Screen Lens",
+   "page": "screen-recorder.html",
+   "icon": "assets/icons/ScreenLens.png",
+   "shot": "assets/screenshots/ScreenLens-wide.png",
+   "rgb": "6, 182, 212",
+   "group": "video",
+   "kicker": "Show your screen. Tell your story.",
+   "pitch": "Record your whole screen, one monitor or a dragged area as crisp MP4 or GIF, with microphone audio if you want it.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": false,
+   "orbit": true,
+   "wide": ""
+  },
+  {
+   "id": "sc-paper-trail",
+   "name": "PaperTrail",
+   "page": "receipt-organizer.html",
+   "icon": "assets/icons/PaperTrail.png",
+   "shot": "assets/screenshots/PaperTrail.png",
+   "rgb": "56, 189, 248",
+   "group": "files",
+   "kicker": "Find any receipt in seconds.",
+   "pitch": "Turn scanned receipts, invoices and letters into searchable PDFs and pick out the details that matter.",
+   "model": "pay",
+   "badge": "Pay once",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "hero": false,
+   "orbit": true,
+   "wide": ""
+  },
+  {
+   "id": "archive-unpacker",
+   "name": "Archive Unpacker",
+   "page": "archive-extractor.html",
+   "icon": "assets/icons/ArchiveUnpacker.png",
+   "shot": "assets/screenshots/ArchiveUnpacker-wide.png",
+   "rgb": "16, 185, 129",
+   "group": "files",
+   "kicker": "Open compressed files without the fuss.",
+   "pitch": "Extract ZIP, RAR, 7z, TAR, GZ and BZ2 in a couple of clicks, with protection against booby-trapped archives.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": false,
+   "orbit": false,
+   "wide": ""
+  },
+  {
+   "id": "sc-file-flow",
+   "name": "FileFlow",
+   "page": "file-organizer.html",
+   "icon": "assets/icons/FileFlow.png",
+   "shot": "assets/screenshots/FileFlow.png",
+   "rgb": "16, 185, 129",
+   "group": "files",
+   "kicker": "Tidy folders with your own rules.",
+   "pitch": "Preview every move before it happens, undo any batch and recover safely after a crash.",
+   "model": "pay",
+   "badge": "Pay once",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "hero": false,
+   "orbit": false,
+   "wide": ""
+  },
+  {
+   "id": "dup-scrub",
+   "name": "Dup Scrub",
+   "page": "duplicate-finder.html",
+   "icon": "assets/icons/DupScrub.png",
+   "shot": "assets/screenshots/DupScrub-wide.png",
+   "rgb": "244, 63, 94",
+   "group": "system",
+   "kicker": "Make room for the files you want.",
+   "pitch": "Finds exact duplicate photos, videos and files across folders and moves spare copies safely to the Recycle Bin.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": false,
+   "orbit": false,
+   "wide": ""
+  },
+  {
+   "id": "usb-flasher",
+   "name": "USB Flasher",
+   "page": "usb-imager.html",
+   "icon": "assets/icons/UsbFlasher.png",
+   "shot": "assets/screenshots/UsbFlasher-wide.png",
+   "rgb": "251, 146, 60",
+   "group": "system",
+   "kicker": "Your next bootable USB starts here.",
+   "pitch": "Write Windows and Linux ISOs or IMG files to USB drives, verified after writing, with your internal disks locked away.",
+   "model": "free",
+   "badge": "Free + Pro",
+   "platforms": [
+    "windows",
+    "linux",
+    "android"
+   ],
+   "hero": false,
+   "orbit": true,
+   "wide": ""
+  },
+  {
+   "id": "sc-rom-disc-smith",
+   "name": "ROM & Disc Smith",
+   "page": "chd-converter.html",
+   "icon": "assets/icons/RomDiscSmith.png",
+   "shot": "assets/screenshots/RomDiscSmith.png",
+   "rgb": "139, 92, 246",
+   "group": "system",
+   "kicker": "Shrink disc images. Prove they are intact.",
+   "pitch": "Shrink emulator disc images to compact CHD files, check every byte and convert them back when you need to.",
+   "model": "pay",
+   "badge": "Pay once",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "hero": false,
+   "orbit": false,
+   "wide": ""
+  }
+ ],
+ "groups": {
+  "video": "Photos and video",
+  "create": "Music and creators",
+  "files": "Files and paperwork",
+  "system": "Drives and system"
+ },
+ "suite": {
+  "title": "SC Utility Suite: seven tools, one free app",
+  "text": "HEIC Studio, PDF Knife, Archive Unpacker, Media Trim, Dup Scrub, Screen Lens and USB Flasher in a single free download for Windows and Linux. Everything works offline.",
+  "pro": "Suite PRO is one licence that unlocks PRO in all seven tools inside the Suite. Pay once, no subscription.",
+  "store": "https://apps.microsoft.com/detail/9NDSBW5TZ90G",
+  "pro_link": "https://scsoftware.gumroad.com/l/fhrpm",
+  "icons": [
+   [
+    "SCUtilitySuite",
+    "SC Utility Suite"
+   ],
+   [
+    "HeicStudio",
+    "HEIC Studio"
+   ],
+   [
+    "PdfKnife",
+    "PDF Knife"
+   ],
+   [
+    "ArchiveUnpacker",
+    "Archive Unpacker"
+   ],
+   [
+    "MediaTrim",
+    "Media Trim"
+   ],
+   [
+    "DupScrub",
+    "Dup Scrub"
+   ],
+   [
+    "ScreenLens",
+    "Screen Lens"
+   ],
+   [
+    "UsbFlasher",
+    "USB Flasher"
+   ]
+  ]
+ },
+ "values": [
+  [
+   "✈",
+   "Works offline",
+   "Your files are processed on your own computer. Nothing is uploaded, ever."
+  ],
+  [
+   "✔",
+   "Free that stays free",
+   "The free versions never expire and never add watermarks."
+  ],
+  [
+   "£",
+   "Pay once",
+   "Paid features are a one-off purchase. No subscriptions, no accounts."
+  ],
+  [
+   "★",
+   "Small and quick",
+   "Native apps that open fast and stay out of your way."
+  ]
+ ],
+ "videos": [
+  {
+   "id": "ROld8b81A5Q",
+   "title": "HEIC Studio",
+   "thumb": "assets/posters/HeicStudio.jpg"
+  },
+  {
+   "id": "y_Cted3elow",
+   "title": "Media Trim",
+   "thumb": "assets/posters/MediaTrim.jpg"
+  },
+  {
+   "id": "-GRiY58d5eo",
+   "title": "Screen Lens",
+   "thumb": "assets/posters/ScreenLens.jpg"
+  },
+  {
+   "id": "ymDUY4EcBzs",
+   "title": "PDF Knife",
+   "thumb": "assets/posters/PdfKnife.jpg"
+  },
+  {
+   "id": "ZyScf7TUhJM",
+   "title": "Archive Unpacker",
+   "thumb": "assets/posters/ArchiveUnpacker.jpg"
+  },
+  {
+   "id": "B2i0ye9X4G4",
+   "title": "Dup Scrub",
+   "thumb": "assets/posters/DupScrub.jpg"
+  },
+  {
+   "id": "SDGugV7kNp4",
+   "title": "USB Flasher",
+   "thumb": "assets/posters/UsbFlasher.jpg"
+  }
+ ],
+ "faq": [
+  [
+   "Are these free trials?",
+   "No. Each app has a permanent free edition. Some actions have limits, such as five photos per conversion batch or three minutes per recording. You can keep using the free features without paying."
+  ],
+  [
+   "Do I need to install the whole suite?",
+   "No. Get any app on its own, or get SC Utility Suite to have the seven everyday tools in one free download. You do not need an account."
+  ],
+  [
+   "Are my files uploaded anywhere?",
+   "No. File processing happens on your PC. Pro purchases and activation contact Microsoft Store or Gumroad; standalone activation initially needs an internet connection. The desktop apps do not run background analytics. This website uses GoatCounter for page views and download/Store-link click counts."
+  ],
+  [
+   "Which Windows versions are supported?",
+   "64-bit Windows 10, version 2004 (build 19041) or later, and Windows 11. Standalone downloads include the .NET runtime; Media Trim and Screen Lens also include FFmpeg."
+  ],
+  [
+   "Where can I get help?",
+   "For questions or a problem with an app, email <a href=\"mailto:support@scsoftwarehq.com\">support@scsoftwarehq.com</a>. Include the app name, what you were doing and any error message. Please avoid sending private files."
+  ]
+ ],
+ "family_bar": "<style id=\"sc-family-css\">.sc-family{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}.sc-family__in{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}.sc-family__in::-webkit-scrollbar{display:none}.sc-family a{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}.sc-family a:hover{color:#fff}.sc-family a[aria-current]{color:#fff}.sc-family a[aria-current]::after{content:\"\";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}.sc-family .sc-family__home{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}.sc-family__dot{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}.sc-family .sc-family__home[aria-current]::after{left:13px;right:0}@media (max-width:640px){.sc-family a{min-height:34px;padding:0 8px;font-size:12.5px}}@media print{.sc-family{display:none}}</style>\n<nav class=\"sc-family\" aria-label=\"SC Software sites\"><div class=\"sc-family__in\"><a href=\"https://scsoftwarehq.com/\" class=\"sc-family__home\"><span class=\"sc-family__dot\" aria-hidden=\"true\"></span>SC Software</a><a href=\"https://apps.scsoftwarehq.com/\" aria-current=\"page\">Apps</a><a href=\"https://games.scsoftwarehq.com/\">Games</a><a href=\"https://docs.scsoftwarehq.com/\">Jira apps</a></div></nav>",
+ "head_extra": "<script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"name\": \"SC Utility Suite\",\n    \"url\": \"https://apps.scsoftwarehq.com/\",\n    \"description\": \"Practical native Windows 10 & 11 desktop utilities for photos, files, video, PDFs, and disk images.\",\n    \"hasPart\": [\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"HEIC Studio\",\n        \"url\": \"https://apps.scsoftwarehq.com/heic-to-jpg.html\",\n        \"applicationCategory\": \"Photo & Image Utilities\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"Dup Scrub\",\n        \"url\": \"https://apps.scsoftwarehq.com/duplicate-finder.html\",\n        \"applicationCategory\": \"Storage & Disk Optimization\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"Media Trim\",\n        \"url\": \"https://apps.scsoftwarehq.com/video-trimmer.html\",\n        \"applicationCategory\": \"Video & Audio Utilities\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"Screen Lens\",\n        \"url\": \"https://apps.scsoftwarehq.com/screen-recorder.html\",\n        \"applicationCategory\": \"Screen Capture & GIF Recording\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"PDF Knife\",\n        \"url\": \"https://apps.scsoftwarehq.com/pdf-tools.html\",\n        \"applicationCategory\": \"PDF & Document Utilities\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"Archive Unpacker\",\n        \"url\": \"https://apps.scsoftwarehq.com/archive-extractor.html\",\n        \"applicationCategory\": \"Archive & Compression Utilities\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      },\n      {\n        \"@type\": \"SoftwareApplication\",\n        \"name\": \"USB Flasher\",\n        \"url\": \"https://apps.scsoftwarehq.com/usb-imager.html\",\n        \"applicationCategory\": \"Disk Imaging & OS Deployment\",\n        \"operatingSystem\": \"Windows 10, Windows 11\"\n      }\n    ]\n  }\n  </script>\n<script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Organization\",\n    \"name\": \"SC Software\",\n    \"url\": \"https://apps.scsoftwarehq.com/\",\n    \"logo\": \"https://apps.scsoftwarehq.com/favicon-32x32.png\"\n  }\n  </script>"
+}
