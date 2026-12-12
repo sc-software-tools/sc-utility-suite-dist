@@ -1,0 +1,2187 @@
+{
+ "sc-pulse-cut": {
+  "page": "pulse-cut.html",
+  "head": "<title>SC Pulse Cut: free video editor for TikTok, Shorts and Reels</title>\n  <meta name=\"description\" content=\"Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.\">\n  <meta name=\"keywords\" content=\"offline music studio, beat maker, loops, drum machine, piano roll, step sequencer, midi\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/pulse-cut.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/pulse-cut.html\">\n  <meta property=\"og:title\" content=\"SC Pulse Cut: free video editor for TikTok, Shorts and Reels\">\n  <meta property=\"og:description\" content=\"Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseCut.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC Pulse Cut: free video editor for TikTok, Shorts and Reels\">\n  <meta name=\"twitter:description\" content=\"Free video editor for Windows and Linux. Cut clips, add transitions, text and auto captions, and export for TikTok, YouTube Shorts, Instagram Reels and YouTube with no watermark.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseCut.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PulseCut.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PulseCut.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"SC Pulse Cut\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Windows 10, Windows 11, Linux, Android\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"},\"url\":\"https://apps.scsoftwarehq.com/pulse-cut.html\"}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Video editing · SC Pulse Cut",
+  "h1": "Edit short videos fast.",
+  "sub": "Free video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube",
+  "desc": "Put your clips together, add transitions, text, captions and effects, and save a finished video ready to post. Free to download and use, with no watermark.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9PHG5G1NL1XR"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.1/PulseCut_Setup_v1.1.1.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.1/PulseCut_v1.1.1_Portable.zip"
+   },
+   {
+    "label": "Linux (Snap Store)",
+    "href": "https://snapcraft.io/sc-pulse-cut"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.1/sc-pulse-cut_1.1.1_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.1/PulseCut-1.1.1-linux-x64.tar.gz"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, .tar.gz). Also on Android.",
+   "Want 4K, 60 fps and every style? Get Premium: pay once and it's yours to keep."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/PulseCut.png",
+    "alt": "SC Pulse Cut screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/PulseCut-2.png",
+    "alt": "SC Pulse Cut screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/PulseCut-3.png",
+    "alt": "SC Pulse Cut screenshot 3",
+    "label": "View 3"
+   },
+   {
+    "src": "assets/screenshots/PulseCut-4.png",
+    "alt": "SC Pulse Cut screenshot 4",
+    "label": "View 4"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your videos are edited on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "🎬",
+    "title": "No watermark",
+    "text": "The free version exports clean videos, ready to post."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once for Premium",
+    "text": "No subscription and no adverts. Premium is yours to keep."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "SC Pulse Cut at a glance",
+   "intro": "Works on Windows 10 and 11, Linux and Android.",
+   "items": [
+    {
+     "title": "Edit on a real timeline",
+     "text": "Drag videos, photos and music onto the timeline. Split, trim, move and duplicate clips, snap to cuts and the playhead, and undo anything. Put videos, photos and text on layers, then move and resize them right on the picture."
+    },
+    {
+     "title": "Make it look good",
+     "text": "9:16, 16:9, 1:1 and 4:5 canvases with a blurred background for clips that don't fill the frame. Dozens of animated transitions (click + on any cut), text styles, emoji and stickers, filters, effects, speed changes, fades and volume."
+    },
+    {
+     "title": "Auto captions",
+     "text": "Turn speech into word-by-word captions in one click. The words are worked out on your own computer, so nothing is uploaded."
+    },
+    {
+     "title": "Ready for every platform",
+     "text": "One-click presets for TikTok, YouTube Shorts, Instagram Reels and Stories, Facebook Reels and YouTube. Export up to 1080p at 30 fps for free, with no watermark."
+    },
+    {
+     "title": "Premium, when you want it",
+     "text": "A one-time Premium licence adds 4K and 60 fps export, unlimited video layers, every transition, effect, text and caption style, and smooth ease-in and ease-out keyframes."
+    },
+    {
+     "title": "Private",
+     "text": "No account, no ads and no tracking. Your videos are edited on your computer and never uploaded by the app."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Free to use. Premium is yours to keep.",
+   "intro": "The editor is free, with no watermark. Premium is a one-time purchase that unlocks 4K and 60 fps export, unlimited layers and every style. After buying, click Go Premium in the app and paste the licence key from your receipt. No subscription and no adverts.",
+   "intro_html": "The editor is free, with no watermark. <a href=\"https://scsoftware.gumroad.com/l/sc-pulse-cut\" rel=\"noopener\" target=\"_blank\">Premium</a> is a one-time purchase that unlocks 4K and 60 fps export, unlimited layers and every style. After buying, click Go Premium in the app and paste the licence key from your receipt. No subscription and no adverts.",
+   "cards": []
+  },
+  "faq": []
+ },
+ "heic-studio": {
+  "page": "heic-to-jpg.html",
+  "head": "<title>Free HEIC to JPG Converter for Windows - HEIC Studio | 100% Offline</title>\n  <meta name=\"description\" content=\"Convert Apple iPhone HEIC, WebP, and AVIF photos to standard JPG and PNG on Windows 10 & 11. 100% local, zero cloud uploads, fast batch conversion.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/heic-to-jpg.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/heic-to-jpg.html\">\n  <meta property=\"og:title\" content=\"Free HEIC to JPG Converter for Windows - HEIC Studio | 100% Offline\">\n  <meta property=\"og:description\" content=\"Convert Apple iPhone HEIC, WebP, and AVIF photos to standard JPG and PNG on Windows 10 & 11. 100% local, zero cloud uploads, fast batch conversion.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Free HEIC to JPG Converter for Windows - HEIC Studio | 100% Offline\">\n  <meta name=\"twitter:description\" content=\"Convert Apple iPhone HEIC, WebP, and AVIF photos to standard JPG and PNG on Windows 10 & 11. 100% local, zero cloud uploads, fast batch conversion.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"HEIC Studio\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Photo & Image Utilities\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Convert Apple iPhone HEIC, WebP, and AVIF photos to standard JPG and PNG on Windows 10 & 11. 100% local, zero cloud uploads, fast batch conversion.\",\n    \"softwareVersion\": \"1.2.0\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9N4F9K6G90HK?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"HEIC Studio\",\n        \"item\": \"https://apps.scsoftwarehq.com/heic-to-jpg.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Why can't Windows open my iPhone photos by default?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Apple devices save photos in High Efficiency Image Container (.HEIC) format to save storage. Windows requires specialized extensions or an offline converter like HEIC Studio to convert them into universal JPG or PNG files.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Are my personal photos uploaded anywhere?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Never. HEIC Studio is 100% offline. All conversions run locally on your PC, ensuring complete privacy for family photos, sensitive documents, and personal albums.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What formats can HEIC Studio convert to?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"You can convert HEIC, HEIF, WebP, and AVIF files into standard JPG or PNG images.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Apple Photos on Windows Made Easy\",\n    \"description\": \"Convert Apple iPhone HEIC, WebP, and AVIF photos to standard JPG and PNG on Windows 10 & 11. 100% local, zero cloud uploads, fast batch conversion.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Drop Your Photos\",\n        \"text\": \"Drag and drop your .heic, .webp, or .avif images into HEIC Studio.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Select Output Format\",\n        \"text\": \"Choose JPG for universal compatibility or PNG for lossless transparency. Adjust quality if desired.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Convert Instantly\",\n        \"text\": \"Click Convert. Your new photos are generated in seconds in your chosen destination folder.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/HeicStudio.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/HeicStudio.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Apple Photos on Windows Made Easy",
+  "h1": "Convert iPhone HEIC Photos to JPG on Windows.",
+  "sub": "100% Offline.",
+  "desc": "Transferring photos from an iPhone or iPad to a Windows PC often leaves you with unopenable .HEIC files. Online converters demand that you upload your private personal photos to remote servers. HEIC Studio converts high-efficiency Apple photos directly on your PC with zero cloud dependency.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9N4F9K6G90HK?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-heic-studio_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-heic-studio"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9N4F9K6G90HK --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/HeicStudio.png",
+    "alt": "HEIC Studio on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-heic-studio.png",
+    "alt": "HEIC Studio on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/HeicStudio.png",
+    "alt": "HEIC Studio on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/HeicStudio/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Multi-Format Conversion",
+     "text": "Convert Apple HEIC (.heic, .heif), WebP, and AVIF photos into universal JPG or lossless PNG."
+    },
+    {
+     "title": "100% Local Processing",
+     "text": "Your photos never leave your device. All decoding and color conversions run locally on your processor."
+    },
+    {
+     "title": "Quality & Metadata Control",
+     "text": "Preserve high visual fidelity with adjustable compression sliders and clean color space handling."
+    },
+    {
+     "title": "Drag-and-Drop Workflow",
+     "text": "Drop entire folders or selected image files directly into the window for instant queueing."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Drop Your Photos",
+    "text": "Drag and drop your .heic, .webp, or .avif images into HEIC Studio."
+   },
+   {
+    "title": "Select Output Format",
+    "text": "Choose JPG for universal compatibility or PNG for lossless transparency. Adjust quality if desired."
+   },
+   {
+    "title": "Convert Instantly",
+    "text": "Click Convert. Your new photos are generated in seconds in your chosen destination folder."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/HeicStudio/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/HeicStudio/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "ROld8b81A5Q",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/HeicStudio/short.mp4",
+   "short_link": "https://youtube.com/shorts/5U0EqbCI2GE",
+   "poster": "assets/gumroad-covers/HeicStudio.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Free conversion for everyday photo batches, complete format support (HEIC, WebP, AVIF), and customizable output folders.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9N4F9K6G90HK"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "Unlimited photos per batch, high-throughput bulk processing, and permanent removal of the upgrade banner.",
+     "items": [
+      "Convert 100+ photos in a single batch",
+      "One-click bulk conversion",
+      "Remove upgrade banner",
+      "No monthly subscription"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9N4F9K6G90HK"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-heic-studio"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Why can't Windows open my iPhone photos by default?",
+    "a": "Apple devices save photos in High Efficiency Image Container (.HEIC) format to save storage. Windows requires specialized extensions or an offline converter like HEIC Studio to convert them into universal JPG or PNG files."
+   },
+   {
+    "q": "Are my personal photos uploaded anywhere?",
+    "a": "Never. HEIC Studio is 100% offline. All conversions run locally on your PC, ensuring complete privacy for family photos, sensitive documents, and personal albums."
+   },
+   {
+    "q": "What formats can HEIC Studio convert to?",
+    "a": "You can convert HEIC, HEIF, WebP, and AVIF files into standard JPG or PNG images."
+   }
+  ]
+ },
+ "pdf-knife": {
+  "page": "pdf-tools.html",
+  "head": "<title>Offline PDF Splitter & Merge Tool - PDF Knife | Private & Local</title>\n  <meta name=\"description\" content=\"Merge, split, burst, and reorder PDF pages locally on Windows 10 & 11. Zero cloud upload, no file size limits, 100% confidential document handling.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/pdf-tools.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/pdf-tools.html\">\n  <meta property=\"og:title\" content=\"Offline PDF Splitter & Merge Tool - PDF Knife | Private & Local\">\n  <meta property=\"og:description\" content=\"Merge, split, burst, and reorder PDF pages locally on Windows 10 & 11. Zero cloud upload, no file size limits, 100% confidential document handling.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PdfKnife.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Offline PDF Splitter & Merge Tool - PDF Knife | Private & Local\">\n  <meta name=\"twitter:description\" content=\"Merge, split, burst, and reorder PDF pages locally on Windows 10 & 11. Zero cloud upload, no file size limits, 100% confidential document handling.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PdfKnife.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"PDF Knife\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Document Management\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Merge, split, burst, and reorder PDF pages locally on Windows 10 & 11. Zero cloud upload, no file size limits, 100% confidential document handling.\",\n    \"softwareVersion\": \"1.2.0\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PdfKnife.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9NQLSS021G6T?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"PDF Knife\",\n        \"item\": \"https://apps.scsoftwarehq.com/pdf-tools.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Is it safe to use PDF Knife for confidential legal or financial records?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. PDF Knife runs entirely on your local machine and makes zero network calls during file operations. Your sensitive files are never uploaded, stored, or inspected by any third party.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Is there a file size limit?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. Because PDF Knife processes files locally, there are no artificial file size caps, page limits, or hourly conversion throttles.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can I reorder pages before merging?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. Drag and drop PDF files in your list to arrange them into the exact sequence you want before generating the combined document.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Private Document Manipulation\",\n    \"description\": \"Merge, split, burst, and reorder PDF pages locally on Windows 10 & 11. Zero cloud upload, no file size limits, 100% confidential document handling.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Add Your PDFs\",\n        \"text\": \"Drop your PDF files into PDF Knife to view total page counts and document structures.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Choose Your Operation\",\n        \"text\": \"Select Merge to combine multiple files, Split to extract a page range, or Burst to separate every single page.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Save New Document\",\n        \"text\": \"Click Export to save the rearranged, merged, or extracted PDF files immediately to your drive.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PdfKnife.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PdfKnife.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Private Document Manipulation",
+  "h1": "Split, Merge & Burst PDFs Locally.",
+  "sub": "Confidential Files Stay Confidential.",
+  "desc": "Uploading tax returns, legal contracts, medical forms, or proprietary financial records to web-based PDF splitters exposes confidential data to unknown third parties. PDF Knife executes all PDF manipulations 100% locally on your computer with zero file size limits and zero cloud exposure.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9NQLSS021G6T?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-pdf-knife_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-pdf-knife"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9NQLSS021G6T --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/PdfKnife.png",
+    "alt": "PDF Knife on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-pdf-knife.png",
+    "alt": "PDF Knife on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/PdfKnife.png",
+    "alt": "PDF Knife on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/PdfKnife/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Confidential & Offline",
+     "text": "Documents never touch an internet server. Ideal for legal, medical, and financial professionals who require total compliance."
+    },
+    {
+     "title": "Merge & Combine",
+     "text": "Join separate PDF documents into a single, cohesive file in any custom order with drag-and-drop ease."
+    },
+    {
+     "title": "Precision Page Extraction",
+     "text": "Extract specific page ranges (e.g. pages 1-3, 5, 8-12) or split large files into targeted deliverables."
+    },
+    {
+     "title": "Burst Whole Documents",
+     "text": "Split large document packets into individual one-page PDF files with a single action."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Add Your PDFs",
+    "text": "Drop your PDF files into PDF Knife to view total page counts and document structures."
+   },
+   {
+    "title": "Choose Your Operation",
+    "text": "Select Merge to combine multiple files, Split to extract a page range, or Burst to separate every single page."
+   },
+   {
+    "title": "Save New Document",
+    "text": "Click Export to save the rearranged, merged, or extracted PDF files immediately to your drive."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/PdfKnife/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/PdfKnife/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "ymDUY4EcBzs",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/PdfKnife/short.mp4",
+   "short_link": "https://youtube.com/shorts/sqULGx948nY",
+   "poster": "assets/gumroad-covers/PdfKnife.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Merge up to two PDFs, single page range extraction, visual document inspection, and 100% offline security.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9NQLSS021G6T"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "Merge unlimited PDFs, multi-range extraction, bursting entire documents into individual pages, and banner removal.",
+     "items": [
+      "Merge unlimited PDF documents",
+      "Extract complex multi-ranges",
+      "One-click burst document mode",
+      "Lifetime license"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9NQLSS021G6T"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-pdf-knife"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Is it safe to use PDF Knife for confidential legal or financial records?",
+    "a": "Yes. PDF Knife runs entirely on your local machine and makes zero network calls during file operations. Your sensitive files are never uploaded, stored, or inspected by any third party."
+   },
+   {
+    "q": "Is there a file size limit?",
+    "a": "No. Because PDF Knife processes files locally, there are no artificial file size caps, page limits, or hourly conversion throttles."
+   },
+   {
+    "q": "Can I reorder pages before merging?",
+    "a": "Yes. Drag and drop PDF files in your list to arrange them into the exact sequence you want before generating the combined document."
+   }
+  ]
+ },
+ "media-trim": {
+  "page": "video-trimmer.html",
+  "head": "<title>Offline Video Trimmer & Batch Media Converter - Media Trim</title>\n  <meta name=\"description\" content=\"Trim, cut, and batch convert video and audio files locally on Windows. Bundled FFmpeg, zero cloud uploads, fast MP4, MP3, and WebM encoding.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/video-trimmer.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/video-trimmer.html\">\n  <meta property=\"og:title\" content=\"Offline Video Trimmer & Batch Media Converter - Media Trim\">\n  <meta property=\"og:description\" content=\"Trim, cut, and batch convert video and audio files locally on Windows. Bundled FFmpeg, zero cloud uploads, fast MP4, MP3, and WebM encoding.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/MediaTrim.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Offline Video Trimmer & Batch Media Converter - Media Trim\">\n  <meta name=\"twitter:description\" content=\"Trim, cut, and batch convert video and audio files locally on Windows. Bundled FFmpeg, zero cloud uploads, fast MP4, MP3, and WebM encoding.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/MediaTrim.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"Media Trim\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Video & Audio Utilities\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Trim, cut, and batch convert video and audio files locally on Windows. Bundled FFmpeg, zero cloud uploads, fast MP4, MP3, and WebM encoding.\",\n    \"softwareVersion\": \"1.2.1\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/MediaTrim.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9PC1HVN60QBP?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Media Trim\",\n        \"item\": \"https://apps.scsoftwarehq.com/video-trimmer.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Do I need to install FFmpeg separately?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. Media Trim comes with a bundled, verified FFmpeg runtime pre-packaged inside the installer. It works immediately upon installation.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can I extract audio from video files?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. Media Trim can extract the audio track from video files directly into an MP3 (320 kbps) or WAV file with a single click.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Does Media Trim compress videos for Discord or email?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. You can trim away dead air and choose optimized export presets to reduce file size while maintaining clean visual quality.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Trim & Convert Without Bloat\",\n    \"description\": \"Trim, cut, and batch convert video and audio files locally on Windows. Bundled FFmpeg, zero cloud uploads, fast MP4, MP3, and WebM encoding.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Import Your Media File\",\n        \"text\": \"Drag and drop any video (MP4, MKV, MOV, AVI) or audio file into the workspace.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Set Trim Range & Preset\",\n        \"text\": \"Choose your start and end cut points, or select a conversion preset like MP3 audio or compressed MP4.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Export Locally\",\n        \"text\": \"Click Export. Your trimmed clip or converted media is produced on your PC in moments.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/MediaTrim.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/MediaTrim.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Trim & Convert Without Bloat",
+  "h1": "Fast Video Trimmer & Batch Media Converter.",
+  "sub": "Keep the Clip. Skip the Upload.",
+  "desc": "Need to trim a 10-second highlight from a large video or convert an audio file to MP3? Web-based video editors force you to upload huge files over slow internet connections. Media Trim bundles a verified, high-performance FFmpeg engine to cut, transcode, and compress video locally in seconds.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9PC1HVN60QBP?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-media-trim_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-media-trim"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9PC1HVN60QBP --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/MediaTrim.png",
+    "alt": "Media Trim on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-media-trim.png",
+    "alt": "Media Trim on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/MediaTrim.png",
+    "alt": "Media Trim on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/MediaTrim/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Bundled FFmpeg Engine",
+     "text": "Ready to use out of the box with an embedded, security-reviewed FFmpeg engine. No command-line installation or system PATH tinkering required."
+    },
+    {
+     "title": "Precision Trimming",
+     "text": "Set start and end points visually to extract exact video clips and highlights without quality degradation."
+    },
+    {
+     "title": "Popular Presets",
+     "text": "Includes curated export presets for lossless cuts, audio extraction to MP3 or WAV, and (on Windows and Android) MP4 (H.264) and smaller 720p copies."
+    },
+    {
+     "title": "Fast Hardware Transcoding",
+     "text": "Utilizes your PC's CPU and GPU acceleration for ultra-fast local encoding."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Import Your Media File",
+    "text": "Drag and drop any video (MP4, MKV, MOV, AVI) or audio file into the workspace."
+   },
+   {
+    "title": "Set Trim Range & Preset",
+    "text": "Choose your start and end cut points, or select a conversion preset like MP3 audio or compressed MP4."
+   },
+   {
+    "title": "Export Locally",
+    "text": "Click Export. Your trimmed clip or converted media is produced on your PC in moments."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/MediaTrim/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/MediaTrim/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "y_Cted3elow",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/MediaTrim/short.mp4",
+   "short_link": "https://youtube.com/shorts/QE6QzP195PE",
+   "poster": "assets/gumroad-covers/MediaTrim.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Full single-file trimming, audio extraction, all 5 conversion presets, and high-quality local exporting.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9PC1HVN60QBP"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "Queue-based Batch Conversion mode to process dozens of whole media files in sequence, plus upgrade banner removal.",
+     "items": [
+      "Multi-file Batch Conversion Queue",
+      "Bulk video transcoding",
+      "Remove upgrade banner",
+      "No recurring fees"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9PC1HVN60QBP"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-media-trim"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Do I need to install FFmpeg separately?",
+    "a": "No. Media Trim comes with a bundled, verified FFmpeg runtime pre-packaged inside the installer. It works immediately upon installation."
+   },
+   {
+    "q": "Can I extract audio from video files?",
+    "a": "Yes. Media Trim can extract the audio track from video files directly into an MP3 (320 kbps) or WAV file with a single click."
+   },
+   {
+    "q": "Does Media Trim compress videos for Discord or email?",
+    "a": "Yes. You can trim away dead air and choose optimized export presets to reduce file size while maintaining clean visual quality."
+   }
+  ]
+ },
+ "sc-pulse-studio": {
+  "page": "pulse-studio.html",
+  "head": "<title>Pulse Studio: Your next song, in minutes | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"keywords\" content=\"offline music studio, beat maker, loops, drum machine, piano roll, step sequencer, midi\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"Pulse Studio\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\", \"softwareVersion\": \"1.2.8\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Music production · Pulse Studio",
+  "h1": "Your next song, in minutes.",
+  "sub": "Make music from ready-made loops, live pads and your own ideas",
+  "desc": "Make music the fun way. Pick a style, drop ready-made loops onto tracks and hear a full song come together in minutes. Then go as deep as you like with a step sequencer, piano roll, live pads, a mixer and effects.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9NSH9BJPJPZM"
+   },
+   {
+    "label": "Buy direct (licence key)",
+    "href": "https://scsoftware.gumroad.com/l/sc-pulse-studio"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PulseStudio_Setup_v1.2.8.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PulseStudio_v1.2.8_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/sc-pulse-studio_1.2.8_amd64.deb"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PulseStudio-1.2.8-x86_64.AppImage"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PulseStudio-1.2.8-linux-x64.tar.gz"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, AppImage, .tar.gz). Pay once and it's yours to keep. No subscription and no adverts.",
+   "After you buy, the download for Windows and Linux appears straight away and is emailed to you."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/PulseStudio.png",
+    "alt": "Pulse Studio screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/PulseStudio-2.png",
+    "alt": "Pulse Studio screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/PulseStudio-3.png",
+    "alt": "Pulse Studio screenshot 3",
+    "label": "View 3"
+   },
+   {
+    "src": "assets/screenshots/PulseStudio-4.png",
+    "alt": "Pulse Studio screenshot 4",
+    "label": "View 4"
+   },
+   {
+    "src": "assets/screenshots/PulseStudio-5.png",
+    "alt": "Pulse Studio screenshot 5",
+    "label": "View 5"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your files are processed on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "🎧",
+    "title": "Hear it as you build",
+    "text": "Every change plays straight away, in time and in key."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once",
+    "text": "Pay once and it's yours to keep. No subscription and no adverts."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "Pulse Studio at a glance",
+   "intro": "Works on Windows 10 and 11 and on Linux.",
+   "items": [
+    {
+     "title": "Start fast",
+     "text": "New block: start your own part from any instrument. Pick drums, bass, chords, a pad or a lead, choose from over 150 instruments and drum kits, hear it, then write your notes. 390 ready-made loops in 17 styles, from house, techno and trance to drum &amp; bass, trap, lo-fi, synthwave and Eurodance. Every loop plays in your song's key. New song from a style writes a complete track for you (intro, build, drop, break and outro) to make your own. Generators write fresh drum beats, basslines, chords, arpeggios, melodies, risers and impacts at the click of a button."
+    },
+    {
+     "title": "Play it live",
+     "text": "Pads launch loops in time with the beat. Record your performance straight into the song. Play notes from your computer keyboard and record them as you play. Record vocals or an instrument from your microphone."
+    },
+    {
+     "title": "Make it yours",
+     "text": "Step sequencer and piano roll with chord stamps, keep-to-key, quantize, humanize, swing and note chance. Hundreds of instruments and drum kits, a built-in synth with wobble bass, acid slides and 808 presets, or your own SoundFonts and samples. Mixer with reverb and delay sends, sidechain pumping, 13 effects and drawn automation for volume, pan and filter sweeps."
+    },
+    {
+     "title": "Finish and share",
+     "text": "Save a 24-bit WAV, 320 kbps MP3, FLAC, OGG, MIDI or every track as a separate stem, at streaming loudness. Bring in MIDI files and audio samples."
+    },
+    {
+     "title": "Private",
+     "text": "Everything runs on your computer. No account and no internet needed to make music."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Pay once. Keep it for life.",
+   "intro": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "cards": []
+  },
+  "faq": []
+ },
+ "sc-creator-forge": {
+  "page": "creator-forge.html",
+  "head": "<title>SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"keywords\" content=\"youtube thumbnail maker, social media image sizes, shorts video\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC Creator Forge\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\", \"softwareVersion\": \"1.2.8\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Creators · SC Creator Forge",
+  "h1": "Every size you need, in one batch.",
+  "sub": "Thumbnails, social artwork, MP4s and clean audio in one batch",
+  "desc": "Make every size you need for YouTube, Shorts, Instagram and your store page from the same source files, in one batch, without uploading anything.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9P18Z18SGV8F"
+   },
+   {
+    "label": "Buy direct (licence key)",
+    "href": "https://scsoftware.gumroad.com/l/sc-creator-forge"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/CreatorForge_Setup_v1.2.8.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/CreatorForge_v1.2.8_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/sc-creator-forge_1.2.8_amd64.deb"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/CreatorForge-1.2.8-x86_64.AppImage"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/CreatorForge-1.2.8-linux-x64.tar.gz"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-creator-forge"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, AppImage, .tar.gz). Pay once and it's yours to keep. No subscription and no adverts.",
+   "After you buy, the download for Windows and Linux appears straight away and is emailed to you."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/CreatorForge.png",
+    "alt": "SC Creator Forge screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/CreatorForge-2.png",
+    "alt": "SC Creator Forge screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/CreatorForge-3.png",
+    "alt": "SC Creator Forge screenshot 3",
+    "label": "View 3"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your files are processed on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "👀",
+    "title": "See it before it happens",
+    "text": "Previews and checks before anything is changed. Your originals stay safe."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once",
+    "text": "Pay once and it's yours to keep. No subscription and no adverts."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "SC Creator Forge at a glance",
+   "intro": "Works on Windows 10 and 11 and on Linux. On Linux, MP4 (H.264) video uses your system's H.264 encoder; without one, videos are exported as WebM.",
+   "items": [
+    {
+     "title": "Pick a preset, drop your files, export",
+     "text": "YouTube Shorts / 9:16 vertical: vertical video, Shorts cover and a 16:9 thumbnail. YouTube 1080p + artwork pack, or a 4K (2160p) kit. Social &amp; store artwork pack: 1280×720 thumbnail, 1920×1080 hero, 1080×1080 square and 1080×1920 story. Creator full social suite: adds Instagram 4:5 (1080×1350) and a 21:9 banner (2560×1080). Podcast / audio master: normalised WAV plus 320 kbps MP3 and square cover art. Audio + thumbnail only."
+    },
+    {
+     "title": "Get the crop right",
+     "text": "Live preview of the cropped result for every size. Choose where the crop sits: centre, top or bottom."
+    },
+    {
+     "title": "Clean audio",
+     "text": "Extract the soundtrack and peak-normalise it to a consistent level."
+    },
+    {
+     "title": "Safe batches",
+     "text": "Cancel at any time: finished items stay, half-finished ones are cleaned up. Every export gets a manifest listing each file it made. Your originals are never changed."
+    },
+    {
+     "title": "Private",
+     "text": "Everything is processed on your computer. Nothing is uploaded."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Pay once. Keep it for life.",
+   "intro": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "cards": []
+  },
+  "faq": []
+ },
+ "screen-lens": {
+  "page": "screen-recorder.html",
+  "head": "<title>Lightweight Screen Recorder & GIF Capture - Screen Lens | Windows 10 & 11</title>\n  <meta name=\"description\" content=\"Minimalist, high-performance desktop screen recorder and GIF capture tool for Windows. Region selection, 60 FPS recording, zero bloat, instant local saving.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/screen-recorder.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/screen-recorder.html\">\n  <meta property=\"og:title\" content=\"Lightweight Screen Recorder & GIF Capture - Screen Lens | Windows 10 & 11\">\n  <meta property=\"og:description\" content=\"Minimalist, high-performance desktop screen recorder and GIF capture tool for Windows. Region selection, 60 FPS recording, zero bloat, instant local saving.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/ScreenLens.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Lightweight Screen Recorder & GIF Capture - Screen Lens | Windows 10 & 11\">\n  <meta name=\"twitter:description\" content=\"Minimalist, high-performance desktop screen recorder and GIF capture tool for Windows. Region selection, 60 FPS recording, zero bloat, instant local saving.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/ScreenLens.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"Screen Lens\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Screen Capture & Recording\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Minimalist, high-performance desktop screen recorder and GIF capture tool for Windows. Region selection, 60 FPS recording, zero bloat, instant local saving.\",\n    \"softwareVersion\": \"1.2.0\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/ScreenLens.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9N7V2FVFL4BN?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Screen Lens\",\n        \"item\": \"https://apps.scsoftwarehq.com/screen-recorder.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Does Screen Lens add a watermark to my recordings?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. Screen Lens never stamps watermarks on your recordings, even in the free version.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can it create animated GIFs directly?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. You can capture any screen area and save it directly as an animated GIF, perfect for GitHub pull requests, Slack, Teams, or bug tickets.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Does it record system audio and microphone?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. You can select your audio input device to record clear voiceovers or system sound alongside your screen.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Minimalist Desktop Recording\",\n    \"description\": \"Minimalist, high-performance desktop screen recorder and GIF capture tool for Windows. Region selection, 60 FPS recording, zero bloat, instant local saving.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Choose Capture Region\",\n        \"text\": \"Select full screen or drag a custom region around the app or website you want to demonstrate.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Record Your Action\",\n        \"text\": \"Click Record. Use the floating mini-bar to pause or stop whenever you are ready.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Save MP4 or GIF\",\n        \"text\": \"Preview your capture and save it directly as an MP4 video or animated GIF ready for documentation or sharing.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/ScreenLens.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/ScreenLens.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Minimalist Desktop Recording",
+  "h1": "Lightweight Screen Recorder & GIF Maker.",
+  "sub": "Without the OBS Complexity.",
+  "desc": "OBS Studio is powerful but intimidating, while commercial screen recorders cost hundreds of dollars or slap ugly watermarks on your videos. Screen Lens provides a clean, native Windows recording experience that launches in under a second and records MP4 videos and animated GIFs effortlessly.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9N7V2FVFL4BN?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-screen-lens_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-screen-lens"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9N7V2FVFL4BN --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/ScreenLens.png",
+    "alt": "Screen Lens on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-screen-lens.png",
+    "alt": "Screen Lens on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/ScreenLens.png",
+    "alt": "Screen Lens on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/ScreenLens/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Instant Area Selection",
+     "text": "Select your full desktop, a specific application window, or a custom bounding box with pixel-perfect snapping."
+    },
+    {
+     "title": "Animated GIF & MP4 Export",
+     "text": "Record bug reports, software demos, or quick tutorials as lightweight GIFs or high-definition MP4 clips."
+    },
+    {
+     "title": "Floating Mini-Bar",
+     "text": "Unobtrusive recording controls stay out of your recording's way, giving you instant pause and stop buttons."
+    },
+    {
+     "title": "Zero Watermarks",
+     "text": "Your recordings belong to you. Even the free edition never adds watermarks or promotional logos to your captures."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Choose Capture Region",
+    "text": "Select full screen or drag a custom region around the app or website you want to demonstrate."
+   },
+   {
+    "title": "Record Your Action",
+    "text": "Click Record. Use the floating mini-bar to pause or stop whenever you are ready."
+   },
+   {
+    "title": "Save MP4 or GIF",
+    "text": "Preview your capture and save it directly as an MP4 video or animated GIF ready for documentation or sharing."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/ScreenLens/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/ScreenLens/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "-GRiY58d5eo",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/ScreenLens/short.mp4",
+   "short_link": "https://youtube.com/shorts/sKfmMZEzvUw",
+   "poster": "assets/gumroad-covers/ScreenLens.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Full region selection, up to 30 FPS recording, animated GIF generation, and watermark-free video exports.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9N7V2FVFL4BN"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "High-framerate 60 FPS smooth capture, unlimited recording duration, and upgrade banner removal.",
+     "items": [
+      "Smooth 60 FPS recording",
+      "Unlimited duration",
+      "Ideal for high-motion gameplay & tutorials",
+      "Lifetime PRO license"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9N7V2FVFL4BN"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-screen-lens"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Does Screen Lens add a watermark to my recordings?",
+    "a": "No. Screen Lens never stamps watermarks on your recordings, even in the free version."
+   },
+   {
+    "q": "Can it create animated GIFs directly?",
+    "a": "Yes. You can capture any screen area and save it directly as an animated GIF, perfect for GitHub pull requests, Slack, Teams, or bug tickets."
+   },
+   {
+    "q": "Does it record system audio and microphone?",
+    "a": "Yes. You can select your audio input device to record clear voiceovers or system sound alongside your screen."
+   }
+  ]
+ },
+ "sc-paper-trail": {
+  "page": "receipt-organizer.html",
+  "head": "<title>SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"keywords\" content=\"receipt organiser, searchable pdf, scan invoices offline\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC PaperTrail\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"BusinessApplication\", \"description\": \"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\", \"softwareVersion\": \"1.2.8\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Paperwork · SC PaperTrail",
+  "h1": "Find any receipt in seconds.",
+  "sub": "Searchable PDFs of your receipts, invoices and letters",
+  "desc": "Scan it, drop it in, find it again in seconds. SC PaperTrail reads your paperwork on your own computer and keeps a searchable library of it.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9P2K4281M9S2"
+   },
+   {
+    "label": "Buy direct (licence key)",
+    "href": "https://scsoftware.gumroad.com/l/sc-paper-trail"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PaperTrail_Setup_v1.2.8.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PaperTrail_v1.2.8_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/sc-paper-trail_1.2.8_amd64.deb"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PaperTrail-1.2.8-x86_64.AppImage"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/PaperTrail-1.2.8-linux-x64.tar.gz"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, AppImage, .tar.gz). Pay once and it's yours to keep. No subscription and no adverts.",
+   "After you buy, the download for Windows and Linux appears straight away and is emailed to you."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/PaperTrail.png",
+    "alt": "SC PaperTrail screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/PaperTrail-2.png",
+    "alt": "SC PaperTrail screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/PaperTrail-3.png",
+    "alt": "SC PaperTrail screenshot 3",
+    "label": "View 3"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your files are processed on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "👀",
+    "title": "See it before it happens",
+    "text": "Previews and checks before anything is changed. Your originals stay safe."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once",
+    "text": "Pay once and it's yours to keep. No subscription and no adverts."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "SC PaperTrail at a glance",
+   "intro": "Windows 10 and 11 use Windows' built-in text recognition for the languages installed on your PC. On Linux, text recognition is built in.",
+   "items": [
+    {
+     "title": "Searchable PDFs",
+     "text": "Import PDFs and scans (PNG, JPG, BMP, TIFF), including multi-page PDFs. Text recognition adds an invisible text layer, so you can search and copy from scanned pages. Your original files are never altered."
+    },
+    {
+     "title": "The details that matter",
+     "text": "Picks out who it's from, the date, the total and the reference number. You review and correct them before anything is renamed. Smart file names from the details you confirmed, or apply confident ones automatically. Low-confidence documents are flagged for review."
+    },
+    {
+     "title": "A library you can search",
+     "text": "Full-text search across everything you've imported, plus vendor and needs-review filters. Keep a backup of your library, and check it for missing or moved files."
+    },
+    {
+     "title": "Private",
+     "text": "Text recognition runs on your computer. Nothing is uploaded."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Pay once. Keep it for life.",
+   "intro": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "cards": []
+  },
+  "faq": []
+ },
+ "archive-unpacker": {
+  "page": "archive-extractor.html",
+  "head": "<title>Fast RAR, 7z & ZIP Archive Extractor - Archive Unpacker</title>\n  <meta name=\"description\" content=\"Extract RAR, 7z, ZIP, and TAR archives on Windows 10 & 11. Clean modern Fluent interface, context menu integration, fast multi-format extraction.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/archive-extractor.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/archive-extractor.html\">\n  <meta property=\"og:title\" content=\"Fast RAR, 7z & ZIP Archive Extractor - Archive Unpacker\">\n  <meta property=\"og:description\" content=\"Extract RAR, 7z, ZIP, and TAR archives on Windows 10 & 11. Clean modern Fluent interface, context menu integration, fast multi-format extraction.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/ArchiveUnpacker.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Fast RAR, 7z & ZIP Archive Extractor - Archive Unpacker\">\n  <meta name=\"twitter:description\" content=\"Extract RAR, 7z, ZIP, and TAR archives on Windows 10 & 11. Clean modern Fluent interface, context menu integration, fast multi-format extraction.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/ArchiveUnpacker.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"Archive Unpacker\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Compression & File Archives\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Extract RAR, 7z, ZIP, and TAR archives on Windows 10 & 11. Clean modern Fluent interface, context menu integration, fast multi-format extraction.\",\n    \"softwareVersion\": \"1.2.0\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/ArchiveUnpacker.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9NXS3LDTBRX8?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Archive Unpacker\",\n        \"item\": \"https://apps.scsoftwarehq.com/archive-extractor.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can Archive Unpacker extract password-protected RAR or 7z files?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. If an archive requires a decryption password, Archive Unpacker prompts you for the passphrase and cleanly extracts the encrypted contents.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Does it integrate with Windows File Explorer?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. The installer registers native shell verbs so you can right-click archives in Explorer and select Extract Here or Extract to folder.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Will it ever show trial expiration popups?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Never. The free version remains permanently free for standard single-archive decompression without nag dialogs.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Modern Archive Manager\",\n    \"description\": \"Extract RAR, 7z, ZIP, and TAR archives on Windows 10 & 11. Clean modern Fluent interface, context menu integration, fast multi-format extraction.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Open or Right-Click Archive\",\n        \"text\": \"Double-click an archive file, drag it into the app, or right-click in File Explorer to extract immediately.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Inspect Contents (Optional)\",\n        \"text\": \"Review file lists, individual file sizes, and internal folders before unpacking.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Extract to Destination\",\n        \"text\": \"Extract the complete archive or selected files into a clean target folder with a single click.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/ArchiveUnpacker.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/ArchiveUnpacker.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Modern Archive Manager",
+  "h1": "Extract RAR, 7z & ZIP Archives Cleanly.",
+  "sub": "Without the 90s Nag Screens.",
+  "desc": "WinRAR is famous for persistent 40-day trial nag dialogs, while older extraction tools look like they were built for Windows 95. Archive Unpacker brings compressed file management into the Windows 11 era with a sleek Fluent interface, responsive archive inspection, and right-click context menu integration.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9NXS3LDTBRX8?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-archive-unpacker_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-archive-unpacker"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9NXS3LDTBRX8 --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/ArchiveUnpacker.png",
+    "alt": "Archive Unpacker on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-archive-unpacker.png",
+    "alt": "Archive Unpacker on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/ArchiveUnpacker.png",
+    "alt": "Archive Unpacker on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/ArchiveUnpacker/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Wide Archive Support",
+     "text": "Decompress .zip, .rar, .7z, .tar, .gz, .tgz, and .bz2 files quickly with a unified engine."
+    },
+    {
+     "title": "Inspect Before Unpacking",
+     "text": "Browse archive contents, inspect nested folder trees, and verify file sizes before committing to extraction."
+    },
+    {
+     "title": "Windows Shell Integration",
+     "text": "Right-click any archive in File Explorer to Extract Here or Extract to folder directly from the context menu."
+    },
+    {
+     "title": "No Nag Screens",
+     "text": "A clean, modern experience without popup expiration reminders, bloatware installers, or bundled toolbars."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Open or Right-Click Archive",
+    "text": "Double-click an archive file, drag it into the app, or right-click in File Explorer to extract immediately."
+   },
+   {
+    "title": "Inspect Contents (Optional)",
+    "text": "Review file lists, individual file sizes, and internal folders before unpacking."
+   },
+   {
+    "title": "Extract to Destination",
+    "text": "Extract the complete archive or selected files into a clean target folder with a single click."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/ArchiveUnpacker/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/ArchiveUnpacker/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "ZyScf7TUhJM",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/ArchiveUnpacker/short.mp4",
+   "short_link": "https://youtube.com/shorts/gPr1moco9fs",
+   "poster": "assets/gumroad-covers/ArchiveUnpacker.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Full decompression for RAR, 7z, ZIP, and TAR files, archive content inspection, and standard ZIP creation.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9NXS3LDTBRX8"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "Batch multi-archive extraction, TAR.GZ creation, maximum compression algorithms, and upgrade banner removal.",
+     "items": [
+      "Extract multiple archives at once",
+      "Create TAR.GZ Linux-ready archives",
+      "Maximum compression mode",
+      "Lifetime license"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9NXS3LDTBRX8"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-archive-unpacker"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Can Archive Unpacker extract password-protected RAR or 7z files?",
+    "a": "Yes. If an archive requires a decryption password, Archive Unpacker prompts you for the passphrase and cleanly extracts the encrypted contents."
+   },
+   {
+    "q": "Does it integrate with Windows File Explorer?",
+    "a": "Yes. The installer registers native shell verbs so you can right-click archives in Explorer and select Extract Here or Extract to folder."
+   },
+   {
+    "q": "Will it ever show trial expiration popups?",
+    "a": "Never. The free version remains permanently free for standard single-archive decompression without nag dialogs."
+   }
+  ]
+ },
+ "sc-file-flow": {
+  "page": "file-organizer.html",
+  "head": "<title>SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"keywords\" content=\"file organiser, tidy downloads folder, sort files automatically\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/FileFlow.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/FileFlow.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC FileFlow\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\", \"softwareVersion\": \"1.2.8\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Files · SC FileFlow",
+  "h1": "Tidy folders with your own rules.",
+  "sub": "Sort folders with your own rules, with preview, undo and recovery",
+  "desc": "Set up rules once and let SC FileFlow sort Downloads, photos, invoices and anything else into the right folders with the right names.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9P55JCHSDK2V"
+   },
+   {
+    "label": "Buy direct (licence key)",
+    "href": "https://scsoftware.gumroad.com/l/sc-file-flow"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/FileFlow_Setup_v1.2.8.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/FileFlow_v1.2.8_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/sc-file-flow_1.2.8_amd64.deb"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/FileFlow-1.2.8-x86_64.AppImage"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/FileFlow-1.2.8-linux-x64.tar.gz"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-file-flow"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, AppImage, .tar.gz). Pay once and it's yours to keep. No subscription and no adverts.",
+   "After you buy, the download for Windows and Linux appears straight away and is emailed to you."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/FileFlow.png",
+    "alt": "SC FileFlow screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/FileFlow-2.png",
+    "alt": "SC FileFlow screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/FileFlow-3.png",
+    "alt": "SC FileFlow screenshot 3",
+    "label": "View 3"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your files are processed on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "👀",
+    "title": "See it before it happens",
+    "text": "Previews and checks before anything is changed. Your originals stay safe."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once",
+    "text": "Pay once and it's yours to keep. No subscription and no adverts."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "SC FileFlow at a glance",
+   "intro": "Works on Windows 10 and 11 and on Linux.",
+   "items": [
+    {
+     "title": "Rules that fit your files",
+     "text": "Match by file type, name pattern, regular expression, size or age. Rename as you go with {date}, {year}, {month}, {name}, {ext} and {counter}. Order your rules, switch them on and off, and save or load rule sets. Ready-made presets: Downloads organiser, photo year/month sorter, invoice &amp; receipt collector."
+    },
+    {
+     "title": "See it before it happens",
+     "text": "A dry-run preview shows every move and rename before anything is touched. Optional duplicate detection skips files you already have."
+    },
+    {
+     "title": "Undo and recovery",
+     "text": "Every batch is written to a journal as it runs. Undo the last batch in one click. If your PC crashes or loses power mid-batch, FileFlow finds the interrupted batch and lets you finish or roll it back."
+    },
+    {
+     "title": "Hands-free",
+     "text": "Watch a folder and organise new files as they arrive, after preview or automatically."
+    },
+    {
+     "title": "Private",
+     "text": "Everything happens on your computer. Nothing is uploaded."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Pay once. Keep it for life.",
+   "intro": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "cards": []
+  },
+  "faq": []
+ },
+ "dup-scrub": {
+  "page": "duplicate-finder.html",
+  "head": "<title>Fast Duplicate File Finder for Windows - Dup Scrub | Safe & Offline</title>\n  <meta name=\"description\" content=\"Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/duplicate-finder.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/duplicate-finder.html\">\n  <meta property=\"og:title\" content=\"Fast Duplicate File Finder for Windows - Dup Scrub | Safe & Offline\">\n  <meta property=\"og:description\" content=\"Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Fast Duplicate File Finder for Windows - Dup Scrub | Safe & Offline\">\n  <meta name=\"twitter:description\" content=\"Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"Dup Scrub\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Storage & Disk Optimization\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.\",\n    \"softwareVersion\": \"1.2.0\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png\",\n    \"downloadUrl\": \"https://get.microsoft.com/installer/download/9NL51TH9QR3M?referrer=appbadge\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"Dup Scrub\",\n        \"item\": \"https://apps.scsoftwarehq.com/duplicate-finder.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How does Dup Scrub know two files are exact duplicates?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Dup Scrub uses a multi-stage verification process: first matching exact file sizes in bytes, then sampling headers, and finally comparing full SHA-256 cryptographic hashes. Two files must be 100% byte-for-byte identical to be flagged as duplicates.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Is it safe? What if I delete the wrong file?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Dup Scrub moves files directly to the standard Windows Recycle Bin rather than deleting them permanently. If you ever change your mind, you can open your Recycle Bin and restore them instantly.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can it find duplicate photos with different filenames?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"Yes. Because Dup Scrub inspects actual file content rather than just filenames, identical photos downloaded under different names will be accurately matched.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Reclaim Storage Safely\",\n    \"description\": \"Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Select Folder or Drive\",\n        \"text\": \"Pick the target folder, user directory, or external drive you want to scan for redundant files.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Review Matching Groups\",\n        \"text\": \"Inspect duplicate file groups side by side. Dup Scrub clearly organizes duplicates so you always keep the original.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Recycle Duplicates\",\n        \"text\": \"Clean unwanted copies with a single click, immediately freeing up disk space.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/DupScrub.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/DupScrub.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Reclaim Storage Safely",
+  "h1": "Find & Clean Duplicate Files on Windows.",
+  "sub": "Without the Risk.",
+  "desc": "Duplicate downloads, repeated photo backups, and multiple copies of large videos silently consume gigabytes of valuable SSD storage. Dup Scrub uses a rigorous 3-stage hashing pipeline to locate identical files without false positives, sending deleted items safely to the Windows Recycle Bin.",
+  "ctas": [
+   {
+    "label": "Download for Windows",
+    "href": "https://get.microsoft.com/installer/download/9NL51TH9QR3M?referrer=appbadge"
+   },
+   {
+    "label": "Direct installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-dup-scrub_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-dup-scrub"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9NL51TH9QR3M --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/DupScrub.png",
+    "alt": "Dup Scrub on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-dup-scrub.png",
+    "alt": "Dup Scrub on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/DupScrub.png",
+    "alt": "Dup Scrub on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/DupScrub/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "3-Stage Exact Match",
+     "text": "Filters files by size first, then checks sample headers, and performs full cryptographic SHA-256 hashing to guarantee 100% identical duplicates."
+    },
+    {
+     "title": "Recycle Bin Protection",
+     "text": "Files are never permanently vaporized without your consent; deleted items are safely moved to the Windows Recycle Bin for easy recovery."
+    },
+    {
+     "title": "Side-by-Side Review",
+     "text": "Examine duplicate groups with clear file paths, creation dates, and sizes before making any deletion decisions."
+    },
+    {
+     "title": "Fast Drive Scanning",
+     "text": "Optimized directory traversal quickly scans entire drives, USB disks, or specific project folders."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Select Folder or Drive",
+    "text": "Pick the target folder, user directory, or external drive you want to scan for redundant files."
+   },
+   {
+    "title": "Review Matching Groups",
+    "text": "Inspect duplicate file groups side by side. Dup Scrub clearly organizes duplicates so you always keep the original."
+   },
+   {
+    "title": "Recycle Duplicates",
+    "text": "Clean unwanted copies with a single click, immediately freeing up disk space."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/DupScrub/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/DupScrub/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "B2i0ye9X4G4",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/DupScrub/short.mp4",
+   "short_link": "https://youtube.com/shorts/kp342Z-HX4w",
+   "poster": "assets/gumroad-covers/DupScrub.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Full drive scanning, 3-stage SHA-256 duplicate detection, manual group selection, and safe recycling.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9NL51TH9QR3M"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "One-click automated selection across all duplicate groups, bulk cleaning, and upgrade banner removal.",
+     "items": [
+      "One-click auto-select oldest/newest",
+      "Batch delete across hundreds of groups",
+      "Remove upgrade banner",
+      "Lifetime license"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9NL51TH9QR3M"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-dup-scrub"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "How does Dup Scrub know two files are exact duplicates?",
+    "a": "Dup Scrub uses a multi-stage verification process: first matching exact file sizes in bytes, then sampling headers, and finally comparing full SHA-256 cryptographic hashes. Two files must be 100% byte-for-byte identical to be flagged as duplicates."
+   },
+   {
+    "q": "Is it safe? What if I delete the wrong file?",
+    "a": "Dup Scrub moves files directly to the standard Windows Recycle Bin rather than deleting them permanently. If you ever change your mind, you can open your Recycle Bin and restore them instantly."
+   },
+   {
+    "q": "Can it find duplicate photos with different filenames?",
+    "a": "Yes. Because Dup Scrub inspects actual file content rather than just filenames, identical photos downloaded under different names will be accurately matched."
+   }
+  ]
+ },
+ "usb-flasher": {
+  "page": "usb-imager.html",
+  "head": "<title>Safe Bootable USB Creator & Raw Disk Imager - USB Flasher</title>\n  <meta name=\"description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n  <meta property=\"og:title\" content=\"Safe Bootable USB Creator & Raw Disk Imager - USB Flasher\">\n  <meta property=\"og:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Safe Bootable USB Creator & Raw Disk Imager - USB Flasher\">\n  <meta name=\"twitter:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"USB Flasher\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Disk Imaging & OS Deployment\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"softwareVersion\": \"1.1.2\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\",\n    \"downloadUrl\": \"https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"USB Flasher\",\n        \"item\": \"https://apps.scsoftwarehq.com/usb-imager.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can USB Flasher accidentally overwrite my C: drive?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. USB Flasher queries Windows storage management APIs and strictly filters out non-removable physical drives (such as your internal boot SSD). Only confirmed removable USB storage devices are presented in the drive selector.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What operating system images are supported?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"You can flash standard bootable Linux distributions (Ubuntu, Debian, Fedora, Arch), Windows installation ISOs, and raw disk images for single-board computers like Raspberry Pi.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How does Drive Backup mode work?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"In PRO mode, you can select any connected USB drive or microSD card and clone its raw partition structure and data into a single .IMG file on your computer for safekeeping.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Safe USB Image Writer\",\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Select Disk Image\",\n        \"text\": \"Choose your ISO or raw IMG file (Ubuntu, Fedora, Windows, Raspberry Pi OS, etc.).\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Select Removable USB Drive\",\n        \"text\": \"Pick your target removable USB drive. Internal drives are automatically protected and filtered out.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Flash Safely\",\n        \"text\": \"Confirm the drive selection and start the write. A real-time progress bar shows write speeds and byte verification.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"shortcut icon\" href=\"favicon.ico?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n  <link rel=\"alternate\" type=\"application/atom+xml\" title=\"SC Utility Suite Updates\" href=\"feed.xml\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Safe USB Image Writer",
+  "h1": "Write Bootable ISO & Raw Disk Images to USB.",
+  "sub": "With Strict Drive Protection.",
+  "desc": "Flashing an operating system installer (Linux, Windows, Raspberry Pi) to a USB thumb drive is risky if a tool accidentally selects your primary boot SSD. USB Flasher incorporates strict drive-type filtering, volume locking, and safety prompts so you only ever write to removable USB media.",
+  "ctas": [
+   {
+    "label": "Get on Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9P9NBFS7PMJB"
+   },
+   {
+    "label": "Download Installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe"
+   },
+   {
+    "label": "Portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_v1.2.7_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-usb-flasher_1.2.7_amd64.deb"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher-1.2.7-linux-x64.tar.gz"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher-1.2.7-x86_64.AppImage"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-usb-flasher"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Runs on Windows 10 & 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry."
+  ],
+  "winget": "winget install --id 9P9NBFS7PMJB --source msstore",
+  "views": [
+   {
+    "src": "assets/screenshots/UsbFlasher.png",
+    "alt": "USB Flasher on Windows",
+    "label": "Windows 11"
+   },
+   {
+    "src": "assets/linux/sc-usb-flasher.png",
+    "alt": "USB Flasher on Linux",
+    "label": "Linux"
+   },
+   {
+    "src": "assets/android/UsbFlasher.png",
+    "alt": "USB Flasher on Android",
+    "label": "Android"
+   }
+  ],
+  "demo": "assets/videos/UsbFlasher/trailer.mp4",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "100% Local & Private",
+    "text": "Your files never leave your PC. No cloud uploads, no third-party tracking."
+   },
+   {
+    "icon": "⚡",
+    "title": "Zero Background Bloat",
+    "text": "No startup daemons, no background services, no persistent system tray bloat."
+   },
+   {
+    "icon": "💎",
+    "title": "Free Forever + Optional Lifetime PRO",
+    "text": "Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions."
+   }
+  ],
+  "features": {
+   "eyebrow": "Designed for Performance",
+   "title": "Key Features & Capabilities",
+   "intro": "Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.",
+   "items": [
+    {
+     "title": "Strict Drive Isolation",
+     "text": "Automatically detects and hides internal NVMe, SATA, and system boot drives, preventing catastrophic accidental formatting."
+    },
+    {
+     "title": "ISO & Raw IMG Support",
+     "text": "Flash standard bootable Linux ISOs, Windows installation media, and raw DD disk images (.img, .bin, .raw)."
+    },
+    {
+     "title": "Drive Backup Mode (PRO)",
+     "text": "Clone physical USB drives, Raspberry Pi microSD cards, or flash media into raw backup .IMG files."
+    },
+    {
+     "title": "Direct Hardware Verification",
+     "text": "Calculates post-write sector checksums to verify your flashed drive will boot reliably without data corruption."
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Select Disk Image",
+    "text": "Choose your ISO or raw IMG file (Ubuntu, Fedora, Windows, Raspberry Pi OS, etc.)."
+   },
+   {
+    "title": "Select Removable USB Drive",
+    "text": "Pick your target removable USB drive. Internal drives are automatically protected and filtered out."
+   },
+   {
+    "title": "Flash Safely",
+    "text": "Confirm the drive selection and start the write. A real-time progress bar shows write speeds and byte verification."
+   }
+  ],
+  "videos": {
+   "tabs": [
+    {
+     "kind": "mp4",
+     "src": "assets/videos/UsbFlasher/trailer.mp4",
+     "vid": "",
+     "label": "▶ Official Trailer"
+    },
+    {
+     "kind": "mp4",
+     "src": "assets/videos/UsbFlasher/howto.mp4",
+     "vid": "",
+     "label": "📖 How-To Walkthrough"
+    },
+    {
+     "kind": "yt",
+     "src": "",
+     "vid": "SDGugV7kNp4",
+     "label": "Watch on YouTube"
+    }
+   ],
+   "short": "assets/videos/UsbFlasher/short.mp4",
+   "short_link": "https://youtube.com/shorts/cPwYQwpFAec",
+   "poster": "assets/gumroad-covers/UsbFlasher.png"
+  },
+  "pricing": {
+   "eyebrow": "Transparent & Fair Pricing",
+   "title": "Free vs. Lifetime PRO",
+   "intro": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "intro_html": "Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.",
+   "cards": [
+    {
+     "pro": false,
+     "badge": "FREE FOREVER",
+     "title": "Standard Edition",
+     "price": "Free no expiration",
+     "desc": "Full ISO and raw IMG disk writing to USB drives, drive safety filters, and post-write verification.",
+     "items": [
+      "100% offline file processing",
+      "No recurring subscription",
+      "Clean Windows 11 Fluent interface",
+      "No watermarks or cloud lock-in"
+     ],
+     "links": [
+      {
+       "label": "Get Free on Microsoft Store",
+       "href": "https://apps.microsoft.com/detail/9P9NBFS7PMJB"
+      },
+      {
+       "label": "Download direct installer (.exe)",
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe"
+      }
+     ],
+     "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
+    },
+    {
+     "pro": true,
+     "badge": "OPTIONAL LIFETIME UPGRADE",
+     "title": "PRO Edition",
+     "price": "One-time pay once, keep it for life",
+     "desc": "Full physical drive backup mode to clone USB disks into raw .IMG files, plus upgrade banner removal.",
+     "items": [
+      "Clone USB drives to .IMG files",
+      "Backup Raspberry Pi SD cards",
+      "Remove upgrade banner",
+      "Lifetime license"
+     ],
+     "links": [
+      {
+       "label": "Install from Store & Upgrade in App",
+       "href": "https://apps.microsoft.com/detail/9P9NBFS7PMJB"
+      },
+      {
+       "label": "Prefer standalone? Buy key on Gumroad",
+       "href": "https://scsoftware.gumroad.com/l/sc-usb-flasher"
+      }
+     ],
+     "sub": "1-click purchase via your Microsoft Account. Prefer standalone? Buy key on Gumroad ↗"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "Can USB Flasher accidentally overwrite my C: drive?",
+    "a": "No. USB Flasher queries Windows storage management APIs and strictly filters out non-removable physical drives (such as your internal boot SSD). Only confirmed removable USB storage devices are presented in the drive selector."
+   },
+   {
+    "q": "What operating system images are supported?",
+    "a": "You can flash standard bootable Linux distributions (Ubuntu, Debian, Fedora, Arch), Windows installation ISOs, and raw disk images for single-board computers like Raspberry Pi."
+   },
+   {
+    "q": "How does Drive Backup mode work?",
+    "a": "In PRO mode, you can select any connected USB drive or microSD card and clone its raw partition structure and data into a single .IMG file on your computer for safekeeping."
+   }
+  ]
+ },
+ "sc-rom-disc-smith": {
+  "page": "chd-converter.html",
+  "head": "<title>SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"keywords\" content=\"chd converter, iso to chd, bin cue to chd, verify chd\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC ROM & Disc Smith\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\", \"softwareVersion\": \"1.2.8\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "eyebrow": "Retro gaming · SC ROM & Disc Smith",
+  "h1": "Shrink disc images. Prove they're intact.",
+  "sub": "Shrink game disc images to CHD, check them and convert them back",
+  "desc": "Play classic console games on an emulator? Each game is a big disc image copied from a disc you own. SC ROM & Disc Smith shrinks your collection and proves every file is intact.",
+  "ctas": [
+   {
+    "label": "Microsoft Store",
+    "href": "https://apps.microsoft.com/detail/9NV49B669CKN"
+   },
+   {
+    "label": "Buy direct (licence key)",
+    "href": "https://scsoftware.gumroad.com/l/sc-rom-disc-smith"
+   },
+   {
+    "label": "Windows installer (.exe)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/RomDiscSmith_Setup_v1.2.8.exe"
+   },
+   {
+    "label": "Windows portable (.zip)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/RomDiscSmith_v1.2.8_Portable.zip"
+   },
+   {
+    "label": "Linux (.deb)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/sc-rom-disc-smith_1.2.8_amd64.deb"
+   },
+   {
+    "label": "Linux (AppImage)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/RomDiscSmith-1.2.8-x86_64.AppImage"
+   },
+   {
+    "label": "Linux (.tar.gz)",
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.8/RomDiscSmith-1.2.8-linux-x64.tar.gz"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-rom-disc-smith"
+   }
+  ],
+  "notes": [
+   "Direct downloads aren't code-signed yet, so Windows may show \"Windows protected your PC\". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.",
+   "Windows 10 & 11 (x64, installer or portable) and Linux (Snap Store, .deb, AppImage, .tar.gz). Pay once and it's yours to keep. No subscription and no adverts.",
+   "After you buy, the download for Windows and Linux appears straight away and is emailed to you."
+  ],
+  "winget": "",
+  "views": [
+   {
+    "src": "assets/screenshots/RomDiscSmith.png",
+    "alt": "SC ROM & Disc Smith screenshot 1",
+    "label": "View 1"
+   },
+   {
+    "src": "assets/screenshots/RomDiscSmith-2.png",
+    "alt": "SC ROM & Disc Smith screenshot 2",
+    "label": "View 2"
+   },
+   {
+    "src": "assets/screenshots/RomDiscSmith-3.png",
+    "alt": "SC ROM & Disc Smith screenshot 3",
+    "label": "View 3"
+   }
+  ],
+  "demo": "",
+  "trust": [
+   {
+    "icon": "🔒",
+    "title": "Private by design",
+    "text": "Your files are processed on your own computer. Nothing is uploaded."
+   },
+   {
+    "icon": "👀",
+    "title": "See it before it happens",
+    "text": "Previews and checks before anything is changed. Your originals stay safe."
+   },
+   {
+    "icon": "💎",
+    "title": "Pay once",
+    "text": "Pay once and it's yours to keep. No subscription and no adverts."
+   }
+  ],
+  "features": {
+   "eyebrow": "What it does",
+   "title": "SC ROM & Disc Smith at a glance",
+   "intro": "Works on Windows 10 and 11 and on Linux. SC ROM & Disc Smith does not include or download any games. Use it with disc images you own.",
+   "items": [
+    {
+     "title": "Shrink to CHD",
+     "text": "Convert ISO and single-track BIN/CUE disc images to CHD, the compressed format most emulators open directly, often around half the size. Convert a whole batch at once, even straight from ZIP or 7z archives. An optional check after every conversion proves the CHD matches the original, byte for byte."
+    },
+    {
+     "title": "Check and get the original back",
+     "text": "Verify a CHD is complete and undamaged without unpacking it. Turn a CHD back into an ISO or BIN file whenever you need it."
+    },
+    {
+     "title": "See what's inside",
+     "text": "Format, tracks and volume details for ISO, BIN/CUE, CHD, RVZ and WIA images. RVZ, WIA and multi-track audio CDs are inspected only, and the app tells you so."
+    },
+    {
+     "title": "Private",
+     "text": "Everything runs on your computer. Nothing is uploaded."
+    }
+   ]
+  },
+  "steps": [],
+  "videos": null,
+  "pricing": {
+   "eyebrow": "Price",
+   "title": "Pay once. Keep it for life.",
+   "intro": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
+   "cards": []
+  },
+  "faq": []
+ }
+}

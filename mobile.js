@@ -31,12 +31,14 @@
 
   function run() {
     /* Product pages: the hero download buttons. */
-    document.querySelectorAll('.hero-cta-group').forEach(function (g) {
+    document.querySelectorAll('.hero-cta-group:not(.p-ctas)').forEach(function (g) {
       var files = [].filter.call(g.querySelectorAll('a[href]'), function (a) { return desktopFile.test(a.href); });
       if (!files.length) return;
       files.forEach(function (a) { a.classList.add('desktop-only'); });
       g.parentNode.insertBefore(card(), g.nextSibling);
     });
+    /* Product pages (2026 design): the direct-download rows become the card. */
+    document.querySelectorAll('.p-files').forEach(function (f) { f.classList.add('desktop-only'); f.parentNode.insertBefore(card(), f); });
     /* Home page: the download table becomes one card. */
     var matrix = document.querySelector('#download-matrix .matrix-container');
     if (matrix) matrix.parentNode.insertBefore(card(), matrix);

@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fast Duplicate File Finder for Windows - Dup Scrub | Safe & Offline</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
+<title>Fast Duplicate File Finder for Windows - Dup Scrub | Safe & Offline</title>
   <meta name="description" content="Find and delete duplicate files, photos, and documents safely on Windows 10 & 11. 3-stage SHA-256 verification, Recycle Bin safety, zero cloud indexing.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="author" content="SC Software">
@@ -25,7 +27,6 @@
   <meta name="twitter:image" content="https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png">
 
   <!-- Resource Hints -->
-  <link rel="preconnect" href="https://gc.zgo.at" crossorigin>
   <link rel="dns-prefetch" href="https://gc.zgo.at">
   <link rel="dns-prefetch" href="https://apps.microsoft.com">
   <link rel="dns-prefetch" href="https://scsoftware.gumroad.com">
@@ -153,758 +154,65 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="alternate" type="application/atom+xml" title="SC Utility Suite Updates" href="feed.xml">
 
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=20261122.1">
-  <link rel="stylesheet" href="assets/redesign.css?v=20261117.5">
-  <style>
-    /* Landing Page Specific Enhancements */
-    .landing-hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      align-items: center;
-      gap: 48px;
-      padding-block: 70px 60px;
-    }
-    .landing-hero h1 {
-      font-size: clamp(34px, 3.2vw, 46px);
-      line-height: 1.15;
-      letter-spacing: -1.5px;
-      font-weight: 680;
-      margin-block: 16px 20px;
-    }
-    .landing-hero h1 span {
-      color: var(--accent-light);
-    }
-    .landing-hero-desc {
-      color: var(--text-secondary);
-      font-size: 16px;
-      line-height: 1.7;
-      margin-bottom: 26px;
-    }
-    .winget-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 14px;
-      background: #181b22;
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      font-size: 12px;
-      font-family: var(--font-mono);
-      color: #93c5fd;
-      margin-top: 14px;
-    }
-    .winget-badge code {
-      color: #e2e8f0;
-    }
-    .product-frame {
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-      background: #0b1018;
-    }
-    .product-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .tutorial-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 36px;
-    }
-    .tutorial-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 28px 24px;
-      position: relative;
-    }
-    .step-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: var(--accent-subtle);
-      color: var(--accent-light);
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 16px;
-      border: 1px solid rgba(96, 165, 250, 0.3);
-    }
-    .tutorial-card h3 {
-      font-size: 17px;
-      font-weight: 650;
-      margin-bottom: 8px;
-      letter-spacing: -0.3px;
-    }
-    .tutorial-card p {
-      color: var(--text-secondary);
-      font-size: 13.5px;
-      line-height: 1.65;
-    }
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-      margin-top: 32px;
-    }
-    .feature-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 24px;
-    }
-    .feature-box h3 {
-      font-size: 17px;
-      font-weight: 650;
-      margin-bottom: 8px;
-      color: #fff;
-    }
-    .feature-box p {
-      color: var(--text-secondary);
-      font-size: 13.5px;
-      line-height: 1.65;
-    }
-    /* Balanced & Symmetrically Aligned Pricing Grid */
-    .compare-container {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-      align-items: stretch;
-    }
-    .compare-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      box-sizing: border-box;
-      height: 100%;
-    }
-    .compare-card.pro {
-      border-color: #507ba4;
-      background: linear-gradient(145deg, #1d2c3d, #1a222e);
-    }
-    .compare-badge {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.2px;
-      color: var(--text-muted);
-      margin-bottom: 8px;
-    }
-    .compare-card.pro .compare-badge {
-      color: var(--accent-light);
-    }
-    .compare-card h3 {
-      font-size: 22px;
-      font-weight: 650;
-      margin-bottom: 12px;
-    }
-    .compare-price {
-      font-size: 36px;
-      font-weight: 700;
-      margin-block: 10px 18px;
-      line-height: 1.2;
-    }
-    .compare-price span {
-      font-size: 13px;
-      font-weight: 400;
-      color: var(--text-muted);
-      margin-left: 6px;
-    }
-    .compare-desc {
-      color: var(--text-secondary);
-      font-size: 14px;
-      line-height: 1.6;
-      margin-bottom: 20px;
-      min-height: 72px;
-      box-sizing: border-box;
-    }
-    .compare-card .plan-features {
-      flex: 1 0 auto;
-      list-style: none;
-      padding: 0;
-      margin: 0 0 28px;
-      min-height: 140px;
-    }
-    .compare-card .plan-features li {
-      position: relative;
-      padding-left: 22px;
-      margin-bottom: 12px;
-      font-size: 13.5px;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-    .compare-card .plan-features li:last-child {
-      margin-bottom: 0;
-    }
-    .compare-card .plan-features li::before {
-      content: "\2713";
-      position: absolute;
-      left: 0;
-      color: var(--accent-light);
-      font-weight: bold;
-    }
-    .compare-card-footer {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-    }
-    .compare-card-footer .btn {
-      width: 100%;
-      box-sizing: border-box;
-      min-height: 48px;
-    }
-    .pricing-cta-sub {
-      margin-top: 12px;
-      font-size: 12px;
-      color: var(--text-muted);
-      text-align: center;
-      line-height: 1.5;
-      min-height: 42px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-    .pricing-cta-sub a {
-      color: var(--text-secondary);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-    .pricing-cta-sub a:hover {
-      color: var(--accent-light);
-    }
-    .cross-suite-strip {
-      margin-top: 60px;
-      padding: 32px;
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      background: #181b22;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 32px;
-    }
-    .cross-suite-copy h3 {
-      font-size: 20px;
-      font-weight: 650;
-      margin-bottom: 6px;
-    }
-    .cross-suite-copy p {
-      color: var(--text-secondary);
-      font-size: 13.5px;
-    }
-    .other-apps-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
-    .other-app-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      font-size: 12px;
-      color: var(--text-secondary);
-      transition: border-color .15s, color .15s;
-    }
-    .other-app-chip:hover {
-      border-color: var(--accent-light);
-      color: #fff;
-    }
-    @media (max-width: 900px) {
-      .landing-hero {
-        grid-template-columns: 1fr;
-        padding-block: 40px;
-      }
-      .tutorial-grid, .features-grid, .compare-container {
-        grid-template-columns: 1fr;
-      }
-      .cross-suite-strip {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>
-<link rel="stylesheet" href="mobile.css?v=1">
-<script src="mobile.js?v=1" defer></script>
-<!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
-<style id="sc-family-css">.sc-family{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}.sc-family__in{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}.sc-family__in::-webkit-scrollbar{display:none}.sc-family a{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}.sc-family a:hover{color:#fff}.sc-family a[aria-current]{color:#fff}.sc-family a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}.sc-family .sc-family__home{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}.sc-family__dot{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}.sc-family .sc-family__home[aria-current]::after{left:13px;right:0}@media (max-width:640px){.sc-family a{min-height:34px;padding:0 8px;font-size:12.5px}}@media print{.sc-family{display:none}}</style>
+  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
+<link rel="stylesheet" href="assets/sc.css?v=2">
 </head>
-
-<body data-app-theme="DupScrub">
+<body class="product" style="--app: 244, 63, 94">
+<style id="sc-family-css">.sc-family{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}.sc-family__in{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}.sc-family__in::-webkit-scrollbar{display:none}.sc-family a{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}.sc-family a:hover{color:#fff}.sc-family a[aria-current]{color:#fff}.sc-family a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}.sc-family .sc-family__home{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}.sc-family__dot{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}.sc-family .sc-family__home[aria-current]::after{left:13px;right:0}@media (max-width:640px){.sc-family a{min-height:34px;padding:0 8px;font-size:12.5px}}@media print{.sc-family{display:none}}</style>
 <nav class="sc-family" aria-label="SC Software sites"><div class="sc-family__in"><a href="https://scsoftwarehq.com/" class="sc-family__home"><span class="sc-family__dot" aria-hidden="true"></span>SC Software</a><a href="https://apps.scsoftwarehq.com/" aria-current="page">Apps</a><a href="https://games.scsoftwarehq.com/">Games</a><a href="https://docs.scsoftwarehq.com/">Jira apps</a></div></nav>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="navbar">
-    <div class="nav-container container">
-      <a class="brand" href="index.html" aria-label="SC Software home">
-        <img src="favicon-32x32.png" width="30" height="30" alt="">
-        <span>SC Software</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html#applications">All 7 Apps</a>
-        <a href="#features">Features</a>
-        <a href="#how-to">How-To</a>
-        <a href="#pricing">Free vs Pro</a>
-        <a href="#faq">FAQ</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="favicon.svg?v=5" alt="" width="32" height="32">SC Software <small>apps</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#applications">Apps</a><a href="index.html#suite">Utility Suite</a><a href="guides.html">Guides</a><a href="downloads.html">Downloads</a><a href="support.html">Support</a>
+    </nav>
+    <details class="menu"><summary>Menu <span aria-hidden="true">&#9776;</span></summary>
+      <nav class="menu-panel" aria-label="Main">
+        <a href="#top">Dup Scrub</a><a href="index.html#applications">All apps</a><a href="index.html#suite">SC Utility Suite</a><a href="guides.html">Guides</a><a href="downloads.html">Downloads</a><a href="support.html">Support</a>
       </nav>
-      <a class="nav-download" href="#download">Download <span aria-hidden="true">↓</span></a>
-      <details class="mobile-menu">
-        <summary>Menu <span aria-hidden="true">☰</span></summary>
-        <nav aria-label="Mobile navigation">
-          <a href="index.html#applications">All 7 Apps</a>
-          <a href="#features">Features</a>
-          <a href="#how-to">How-To</a>
-          <a href="#pricing">Free vs Pro</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-      </details>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap p-hero__grid">
+      <div class="p-hero__copy">
+        <div class="p-id"><img src="assets/icons/DupScrub.png?v=5" alt="" width="64" height="64"><div><p class="p-name">Dup Scrub</p><p class="p-eyebrow">Reclaim Storage Safely</p></div></div>
+        <h1 id="hero-title">Find &amp; Clean Duplicate Files on Windows.</h1>
+        <p class="p-sub">Without the Risk.</p>
+        <p class="lead">Duplicate downloads, repeated photo backups, and multiple copies of large videos silently consume gigabytes of valuable SSD storage. Dup Scrub uses a rigorous 3-stage hashing pipeline to locate identical files without false positives, sending deleted items safely to the Windows Recycle Bin.</p>
+        <div class="hero-cta-group p-ctas" id="download"><a class="btn btn--primary" href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener" data-goatcounter-click="store-dup-scrub">Get it free from Microsoft Store</a><a class="btn" href="https://scsoftware.gumroad.com/l/sc-dup-scrub" target="_blank" rel="noopener" data-goatcounter-click="buy-dup-scrub">Buy a PRO key</a></div>
+        <div class="p-badges"><span class="badge">Free + Pro</span><span class="p-plat">Windows</span><span class="p-plat">Linux</span><span class="p-plat">Android</span></div>
+        <div class="p-files"><div class="p-files__row"><span>Windows</span><a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe" target="_blank" rel="noopener" data-goatcounter-click="dl-Installer (.exe)">Installer (.exe)</a><a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_v1.2.7_Portable.zip" target="_blank" rel="noopener" data-goatcounter-click="dl-Portable (.zip)">Portable (.zip)</a></div><div class="p-files__row"><span>Linux</span><a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-dup-scrub_1.2.7_amd64.deb" target="_blank" rel="noopener" data-goatcounter-click="dl-.deb">.deb</a><a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-linux-x64.tar.gz" target="_blank" rel="noopener" data-goatcounter-click="dl-.tar.gz">.tar.gz</a><a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-x86_64.AppImage" target="_blank" rel="noopener" data-goatcounter-click="dl-AppImage">AppImage</a><a href="https://snapcraft.io/sc-dup-scrub" target="_blank" rel="noopener" data-goatcounter-click="dl-Snap Store">Snap Store</a></div></div>
+        <p class="p-winget desktop-only"><span>winget</span><code>winget install --id 9NL51TH9QR3M --source msstore</code><button type="button" class="p-copy" data-copy="winget install --id 9NL51TH9QR3M --source msstore">Copy</button></p>
+        <ul class="p-notes"><li class="desktop-only">Direct downloads aren&#x27;t code-signed yet, so Windows may show &quot;Windows protected your PC&quot;. The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.</li><li>Runs on Windows 10 &amp; 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry.</li></ul>
+      </div>
+      <div class="p-gallery">
+        <div class="p-stage"><img id="p-shot" src="assets/screenshots/DupScrub.png" alt="Dup Scrub on Windows" fetchpriority="high"><video id="p-demo" muted loop playsinline controls hidden></video></div>
+        <div class="p-thumbs"><button type="button" class="p-thumb on" data-src="assets/screenshots/DupScrub.png" data-alt="Dup Scrub on Windows" aria-label="Show Windows 11"><img src="assets/screenshots/DupScrub.png" alt="" loading="lazy"><span>Windows 11</span></button><button type="button" class="p-thumb" data-src="assets/linux/sc-dup-scrub.png" data-alt="Dup Scrub on Linux" aria-label="Show Linux"><img src="assets/linux/sc-dup-scrub.png" alt="" loading="lazy"><span>Linux</span></button><button type="button" class="p-thumb" data-src="assets/android/DupScrub.png" data-alt="Dup Scrub on Android" aria-label="Show Android"><img src="assets/android/DupScrub.png" alt="" loading="lazy"><span>Android</span></button><button type="button" class="p-thumb p-thumb--video" data-video="assets/videos/DupScrub/trailer.mp4" aria-label="Play the demo"><span class="p-play" aria-hidden="true"></span><span>Demo</span></button></div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main id="main">
-    <!-- Hero Section -->
-    <section class="container landing-hero" id="top" aria-labelledby="hero-title">
-      <div class="app-hero-bg" aria-hidden="true"><img src="assets/screenshots/DupScrub-wide.png" alt="" aria-hidden="true"></div><div class="app-hero-scrim" aria-hidden="true"></div><div class="aurora-orb" aria-hidden="true"></div><div class="aurora-orb orb-2" aria-hidden="true"></div>
-      <div class="landing-hero-copy">
-        <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Reclaim Storage Safely</p>
-        <h1 id="hero-title">Find & Clean Duplicate Files on Windows.<br><span>Without the Risk.</span></h1>
-        <p class="landing-hero-desc">Duplicate downloads, repeated photo backups, and multiple copies of large videos silently consume gigabytes of valuable SSD storage. Dup Scrub uses a rigorous 3-stage hashing pipeline to locate identical files without false positives, sending deleted items safely to the Windows Recycle Bin.</p>
-        
-        <div class="hero-cta-group" id="download">
-          <a class="btn btn-fluent-primary" title="Signed installer from Microsoft; installs the Microsoft Store edition" href="https://get.microsoft.com/installer/download/9NL51TH9QR3M?referrer=appbadge" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" style="width:18px;height:18px;"><path d="M2 3.5 9 2.6v6.7H2zm8.5-1.1L18 1.5v7.8h-7.5zM2 10.8h7v6.7l-7-.9zm8.5 0H18v7.7l-7.5-.9z"/></svg> Download for Windows</a>
-          <a class="btn btn-fluent-secondary" href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe" target="_blank" rel="noopener noreferrer">Direct installer (.exe)</a>
-          <a class="btn btn-fluent-secondary" href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_v1.2.7_Portable.zip" target="_blank" rel="noopener noreferrer">Portable (.zip)</a>
-          <a class="btn btn-fluent-secondary" href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-dup-scrub_1.2.7_amd64.deb" target="_blank" rel="noopener noreferrer">Linux (.deb)</a>
-          <a class="btn btn-fluent-secondary" href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-linux-x64.tar.gz" target="_blank" rel="noopener noreferrer">Linux (.tar.gz)</a>
-          <a class="btn btn-fluent-secondary" href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-x86_64.AppImage" target="_blank" rel="noopener noreferrer">Linux (AppImage)</a>
-          <a href="https://snapcraft.io/sc-dup-scrub" target="_blank" rel="noopener" class="btn btn-fluent-secondary">Snap Store ↗</a>
-        </div>
-        <p class="hero-platform smartscreen-note" style="margin-top:12px;">Direct downloads aren't code-signed yet, so Windows may show "Windows protected your PC". The Microsoft Store version installs in one click with no warning. For a direct download, click More info, then Run anyway.</p>
-
-        <div class="winget-badge" title="Copy command to install via Windows Package Manager">
-          <span style="color:var(--text-muted)">winget:</span>
-          <code>winget install --id 9NL51TH9QR3M --source msstore</code>
-        </div>
-        
-        <p class="hero-platform" style="margin-top:16px;">Runs on Windows 10 &amp; 11 (x64), Linux (Snap Store, .deb, .tar.gz), and Android. No sign-up, no subscriptions, zero cloud telemetry.</p>
-      </div>
-
-      <div class="product-frame">
-        <div class="platform-switcher" role="tablist" aria-label="Platform preview">
-          <button type="button" class="plat-btn active" data-src="assets/screenshots/DupScrub.png" data-alt="Dup Scrub on Windows">Windows 11</button>
-          <button type="button" class="plat-btn" data-src="assets/linux/sc-dup-scrub.png" data-alt="Dup Scrub on Linux">Linux</button>
-          <button type="button" class="plat-btn" data-mode="video" data-vid="assets/videos/DupScrub/trailer.mp4">&#9654; Live Demo</button>
-          <button type="button" class="plat-btn" data-src="assets/android/DupScrub.png" data-alt="Dup Scrub on Android">Android</button>
-        </div>
-        <video id="hero-platform-vid" muted loop playsinline controls hidden style="max-height:486px;width:100%;border-radius:10px;background:#07090e;" src="assets/videos/DupScrub/trailer.mp4" poster="assets/screenshots/DupScrub.png"></video>
-        <img id="hero-platform-img" src="assets/screenshots/DupScrub.png" alt="Dup Scrub on Windows" width="680" height="486" style="max-height:486px;width:auto;max-width:100%;object-fit:contain;" fetchpriority="high">
-      </div>
-    </section>
-
-    <!-- Trust Band -->
-    <section class="trust-band">
-      <div class="container trust-grid">
-        <div>
-          <span class="trust-icon" aria-hidden="true">🔒</span>
-          <div>
-            <strong>100% Local &amp; Private</strong>
-            <p><span>Your files never leave your PC. No cloud uploads, no third-party tracking.</span></p>
-          </div>
-        </div>
-        <div>
-          <span class="trust-icon" aria-hidden="true">⚡</span>
-          <div>
-            <strong>Zero Background Bloat</strong>
-            <p><span>No startup daemons, no background services, no persistent system tray bloat.</span></p>
-          </div>
-        </div>
-        <div>
-          <span class="trust-icon" aria-hidden="true">💎</span>
-          <div>
-            <strong>Free Forever + Optional Lifetime PRO</strong>
-            <p><span>Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions.</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="container section" id="features">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Designed for Performance</p>
-          <h2>Key Features &amp; Capabilities</h2>
-        </div>
-        <p>Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.</p>
-      </div>
-
-      <div class="features-grid">
-        
-        <div class="feature-box">
-          <h3>3-Stage Exact Match</h3>
-          <p>Filters files by size first, then checks sample headers, and performs full cryptographic SHA-256 hashing to guarantee 100% identical duplicates.</p>
-        </div>
-        <div class="feature-box">
-          <h3>Recycle Bin Protection</h3>
-          <p>Files are never permanently vaporized without your consent; deleted items are safely moved to the Windows Recycle Bin for easy recovery.</p>
-        </div>
-        <div class="feature-box">
-          <h3>Side-by-Side Review</h3>
-          <p>Examine duplicate groups with clear file paths, creation dates, and sizes before making any deletion decisions.</p>
-        </div>
-        <div class="feature-box">
-          <h3>Fast Drive Scanning</h3>
-          <p>Optimized directory traversal quickly scans entire drives, USB disks, or specific project folders.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Step-by-Step How-To Section -->
-
-    <!-- Signature Interactive Demonstration -->
-    <section class="container section" id="signature-demo" aria-labelledby="sig-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> 3-Stage XxHash64 Pipeline</p>
-          <h2 id="sig-title">Exact Content Matching &amp; Safe Cleanup</h2>
-        </div>
-        <p>Group identical files by exact content hash and send unwanted copies safely to the Recycle Bin.</p>
-      </div>
-      <div class="sig-demo-shell" data-sig-demo>
-        <div class="sig-demo-header">
-          <div class="sig-tabs" role="tablist" aria-label="Scan stage">
-            <button type="button" class="sig-tab active" role="tab" aria-selected="true" data-sig-target="scan">1. Size + Hash Match</button>
-            <button type="button" class="sig-tab" role="tab" aria-selected="false" data-sig-target="review">2. Keep Original</button>
-            <button type="button" class="sig-tab" role="tab" aria-selected="false" data-sig-target="clean">3. Recycle Bin Safety</button>
-          </div>
-          <span class="sig-note">Interactive preview</span>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-panel">
-            <div class="sig-list" data-sig-panel="scan">
-              <div class="sig-row is-safe"><span>&#128269; Group #1 (XxHash64: 9f41...c8)</span><span class="sig-badge">3 exact matches</span></div>
-              <div class="sig-row is-indent"><span>Holiday_2025.jpg (Pictures/)</span><span class="sig-badge">6.4 MB</span></div>
-              <div class="sig-row is-indent"><span>Holiday_2025 (1).jpg (Downloads/)</span><span class="sig-badge">6.4 MB</span></div>
-              <div class="sig-row is-indent"><span>IMG_copy.jpg (Desktop/)</span><span class="sig-badge">6.4 MB</span></div>
-            </div>
-            <div class="sig-list" data-sig-panel="review" hidden>
-              <div class="sig-row is-safe"><span>&#9989; Keep Oldest: Pictures/Holiday_2025.jpg</span><span class="sig-badge">Protected</span></div>
-              <div class="sig-row is-indent"><span>&#9745;&#65039; Downloads/Holiday_2025 (1).jpg</span><span class="sig-badge">Queued</span></div>
-              <div class="sig-row is-indent"><span>&#9745;&#65039; Desktop/IMG_copy.jpg</span><span class="sig-badge">Queued</span></div>
-              <div class="sig-row is-safe"><span>Reclaimable in group</span><span class="sig-badge">12.8 MB</span></div>
-            </div>
-            <div class="sig-list" data-sig-panel="clean" hidden>
-              <div class="sig-row is-safe"><span>&#9989; Pictures/Holiday_2025.jpg</span><span class="sig-badge">Kept safely</span></div>
-              <div class="sig-row is-removed"><span>Downloads/Holiday_2025 (1).jpg</span><span class="sig-badge">Recycle Bin</span></div>
-              <div class="sig-row is-removed"><span>Desktop/IMG_copy.jpg</span><span class="sig-badge">Recycle Bin</span></div>
-              <div class="sig-row is-safe"><span>Recoverable anytime</span><span class="sig-badge">12.8 MB freed</span></div>
-            </div>
-          </div>
-          <div class="sig-preview-img">
-            <img src="assets/screenshots/DupScrub-wide.png" alt="Dup Scrub duplicate group review interface" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="container section" id="how-to" style="border-top: 1px solid var(--border-subtle);">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Quick Start Guide</p>
-          <h2>How to Use Dup Scrub</h2>
-        </div>
-        <p>Three straightforward steps from file selection to completed task.</p>
-      </div>
-
-      <div class="tutorial-grid">
-        
-        <div class="tutorial-card">
-          <span class="step-badge">1</span>
-          <h3>Select Folder or Drive</h3>
-          <p>Pick the target folder, user directory, or external drive you want to scan for redundant files.</p>
-        </div>
-        <div class="tutorial-card">
-          <span class="step-badge">2</span>
-          <h3>Review Matching Groups</h3>
-          <p>Inspect duplicate file groups side by side. Dup Scrub clearly organizes duplicates so you always keep the original.</p>
-        </div>
-        <div class="tutorial-card">
-          <span class="step-badge">3</span>
-          <h3>Recycle Duplicates</h3>
-          <p>Clean unwanted copies with a single click, immediately freeing up disk space.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing / Free vs Pro Comparison -->
-        <section class="video-theater" id="videos" aria-labelledby="videos-heading">
-      <div class="container">
-        <p class="eyebrow">SEE IT IN ACTION</p>
-        <h2 id="videos-heading" style="margin-top:4px;">Watch Dup Scrub in Action</h2>
-        <p style="color:#a2aabb;max-width:680px;">Instant high-framerate demos, vertical 60-second Short, and full YouTube walkthrough.</p>
-        <div class="theater-tabs" role="tablist">
-          <button type="button" class="theater-tab active" data-kind="mp4" data-src="assets/videos/DupScrub/trailer.mp4">&#9654; Official Trailer</button>
-          <button type="button" class="theater-tab" data-kind="mp4" data-src="assets/videos/DupScrub/howto.mp4">&#128214; How-To Walkthrough</button>
-          <button type="button" class="theater-tab" data-kind="yt" data-vid="B2i0ye9X4G4">Watch on YouTube &#8599;</button>
-        </div>
-        <div class="theater-split">
-          <div class="theater-main-card">
-            <div class="theater-video-box">
-              <video id="app-theater-mp4" controls muted loop playsinline preload="metadata" poster="assets/gumroad-covers/DupScrub.png">
-                <source src="assets/videos/DupScrub/trailer.mp4" type="video/mp4">
-              </video>
-              <iframe id="app-theater-iframe" hidden title="Dup Scrub YouTube player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-          </div>
-          <div class="theater-short-card">
-            <span class="band-kicker" style="color: var(--accent);">60-Second Short</span>
-            <div class="short-phone-bezel">
-              <video controls muted loop playsinline preload="metadata">
-                <source src="assets/videos/DupScrub/short.mp4" type="video/mp4">
-              </video>
-            </div>
-            <span class="short-caption">Vertical quick tour &middot; <a href="https://youtube.com/shorts/kp342Z-HX4w" target="_blank" rel="noopener" style="color:#38bdf8;">Open Short on YouTube &#8599;</a></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="container section" id="pricing" style="border-top: 1px solid var(--border-subtle);">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Transparent &amp; Fair Pricing</p>
-          <h2>Free vs. Lifetime PRO</h2>
-        </div>
-        <p>Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.</p>
-      </div>
-
-      <div class="compare-container">
-        <!-- Free Card -->
-        <div class="compare-card">
-          <p class="compare-badge">FREE FOREVER</p>
-          <h3>Standard Edition</h3>
-          <p class="compare-price">Free <span>no expiration</span></p>
-          <p class="compare-desc">Full drive scanning, 3-stage SHA-256 duplicate detection, manual group selection, and safe recycling.</p>
-          <ul class="plan-features">
-            <li>100% offline file processing</li>
-            <li>No recurring subscription</li>
-            <li>Clean Windows 11 Fluent interface</li>
-            <li>No watermarks or cloud lock-in</li>
-          </ul>
-          <div class="compare-card-footer">
-            <a href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener" class="btn btn-fluent-secondary">
-              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;"><path d="M2 3.5 9 2.6v6.7H2zm8.5-1.1L18 1.5v7.8h-7.5zM2 10.8h7v6.7l-7-.9zm8.5 0H18v7.7l-7.5-.9z"/></svg> Get Free on Microsoft Store <span aria-hidden="true">↗</span>
-            </a>
-            <p class="pricing-cta-sub">
-              Prefer a standalone installer without the Store?<br>
-              <a href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe" target="_blank" rel="noopener noreferrer">Download direct installer (.exe)</a>
-            </p>
-          </div>
-        </div>
-
-        <!-- Pro Card -->
-        <div class="compare-card pro">
-          <p class="compare-badge">OPTIONAL LIFETIME UPGRADE</p>
-          <h3>PRO Edition</h3>
-          <p class="compare-price">One-time <span>pay once, keep it for life</span></p>
-          <p class="compare-desc">One-click automated selection across all duplicate groups, bulk cleaning, and upgrade banner removal.</p>
-          <ul class="plan-features">
-            <li>One-click auto-select oldest/newest</li><li>Batch delete across hundreds of groups</li><li>Remove upgrade banner</li><li>Lifetime license</li>
-          </ul>
-          <div class="compare-card-footer">
-            <a href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener" class="btn btn-fluent-primary">
-              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;"><path d="M2 3.5 9 2.6v6.7H2zm8.5-1.1L18 1.5v7.8h-7.5zM2 10.8h7v6.7l-7-.9zm8.5 0H18v7.7l-7.5-.9z"/></svg> Install from Store &amp; Upgrade in App <span aria-hidden="true">↗</span>
-            </a>
-            <p class="pricing-cta-sub">
-              1-click purchase via your Microsoft Account.<br>
-              <a href="https://scsoftware.gumroad.com/l/sc-dup-scrub" target="_blank" rel="noopener">Prefer standalone? Buy key on Gumroad <span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="container section faq-section" id="faq" style="border-top: 1px solid var(--border-subtle);">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow"><span class="fluent-dot" aria-hidden="true"></span> Answers</p>
-          <h2>Frequently Asked Questions</h2>
-        </div>
-      </div>
-
-      <div class="faq-list">
-        
-        <details>
-          <summary>How does Dup Scrub know two files are exact duplicates?</summary>
-          <p>Dup Scrub uses a multi-stage verification process: first matching exact file sizes in bytes, then sampling headers, and finally comparing full SHA-256 cryptographic hashes. Two files must be 100% byte-for-byte identical to be flagged as duplicates.</p>
-        </details>
-        <details>
-          <summary>Is it safe? What if I delete the wrong file?</summary>
-          <p>Dup Scrub moves files directly to the standard Windows Recycle Bin rather than deleting them permanently. If you ever change your mind, you can open your Recycle Bin and restore them instantly.</p>
-        </details>
-        <details>
-          <summary>Can it find duplicate photos with different filenames?</summary>
-          <p>Yes. Because Dup Scrub inspects actual file content rather than just filenames, identical photos downloaded under different names will be accurately matched.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- Cross-Promotion Strip -->
-    <section class="container" style="padding-bottom: 70px;">
-      <div class="cross-suite-strip">
-        <div class="cross-suite-copy">
-          <h3>Part of the SC Utility Suite</h3>
-          <p>Looking for other native Windows desktop tools? Explore the other 6 privacy-first utilities in our family:</p>
-          <div class="other-apps-nav">
-            <a href="heic-to-jpg.html" class="other-app-chip"><img src="assets/icons/HeicStudio.png" width="14" height="14" alt=""> HEIC Studio</a><a href="video-trimmer.html" class="other-app-chip"><img src="assets/icons/MediaTrim.png" width="14" height="14" alt=""> Media Trim</a><a href="screen-recorder.html" class="other-app-chip"><img src="assets/icons/ScreenLens.png" width="14" height="14" alt=""> Screen Lens</a><a href="pdf-tools.html" class="other-app-chip"><img src="assets/icons/PdfKnife.png" width="14" height="14" alt=""> PDF Knife</a><a href="archive-extractor.html" class="other-app-chip"><img src="assets/icons/ArchiveUnpacker.png" width="14" height="14" alt=""> Archive Unpacker</a><a href="usb-imager.html" class="other-app-chip"><img src="assets/icons/UsbFlasher.png" width="14" height="14" alt=""> USB Flasher</a>
-          </div>
-        </div>
-        <div>
-          <a href="index.html" class="btn btn-fluent-primary" style="white-space:nowrap;">View Full Suite <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-      <section class="sibling-suite-strip" aria-label="More SC Utility Suite apps">
-      <div class="container">
-        <p class="eyebrow">COMPLETE TOOLBOX</p>
-        <h2 style="margin-top:4px;font-size:1.35rem;">Explore the other 6 utilities in SC Utility Suite</h2>
-        <div class="sibling-grid">
-          <a class="sibling-card" href="archive-extractor.html">
-            <img src="assets/icons/ArchiveUnpacker.png" width="32" height="32" alt="">
-            <div><span>Archive Unpacker</span><small>ZIP · RAR · 7Z · TAR</small></div>
-          </a>
-          <a class="sibling-card" href="heic-to-jpg.html">
-            <img src="assets/icons/HeicStudio.png" width="32" height="32" alt="">
-            <div><span>HEIC Studio</span><small>HEIC · AVIF · WebP</small></div>
-          </a>
-          <a class="sibling-card" href="video-trimmer.html">
-            <img src="assets/icons/MediaTrim.png" width="32" height="32" alt="">
-            <div><span>Media Trim</span><small>FFmpeg · Lossless Cut</small></div>
-          </a>
-          <a class="sibling-card" href="pdf-tools.html">
-            <img src="assets/icons/PdfKnife.png" width="32" height="32" alt="">
-            <div><span>PDF Knife</span><small>Merge · Split · Burst</small></div>
-          </a>
-          <a class="sibling-card" href="screen-recorder.html">
-            <img src="assets/icons/ScreenLens.png" width="32" height="32" alt="">
-            <div><span>Screen Lens</span><small>60 FPS · MP4 · GIF</small></div>
-          </a>
-          <a class="sibling-card" href="usb-imager.html">
-            <img src="assets/icons/UsbFlasher.png" width="32" height="32" alt="">
-            <div><span>USB Flasher</span><small>Bootable ISO · IMG</small></div>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-content">
-      <div>
-        <a class="brand" href="index.html">
-          <img src="favicon-32x32.png" width="24" height="24" alt="">
-          <span>SC Software</span>
-        </a>
-        <p>Practical desktop utilities for Windows 10 &amp; 11.</p>
-        <p class="copyright">© 2026 SC Software · Developed by Martin Wright</p>
-      </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#applications">All 7 Apps</a>
-        
-        <a href="guides.html">Guides</a><a href="LICENSE">Licence</a><a href="privacy/">Privacy Policy</a>
-        <a href="pad.xml">PAD XML</a>
-        <a href="mailto:support@scsoftwarehq.com">Contact</a>
-      <a href="https://games.scsoftwarehq.com/" target="_blank" rel="noopener noreferrer">SC Games</a><a href="https://docs.scsoftwarehq.com/" target="_blank" rel="noopener noreferrer">SC Engineering Suite</a></nav>
+  <section class="section p-trust" aria-label="Why Dup Scrub"><div class="wrap"><div class="values values--3"><div class="value"><i aria-hidden="true">🔒</i><b>100% Local &amp; Private</b><p>Your files never leave your PC. No cloud uploads, no third-party tracking.</p></div><div class="value"><i aria-hidden="true">⚡</i><b>Zero Background Bloat</b><p>No startup daemons, no background services, no persistent system tray bloat.</p></div><div class="value"><i aria-hidden="true">💎</i><b>Free Forever + Optional Lifetime PRO</b><p>Useful free edition with no expiry. Upgrade once for lifetime extras; no subscriptions.</p></div></div></div></section>
+  <section class="section" id="features"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Designed for Performance</p><h2>Key Features &amp; Capabilities</h2><p>Built with native Windows 11 Fluent styling, high-efficiency local engines, and zero friction.</p></div></div><div class="p-features"><div class="p-feature"><h3>3-Stage Exact Match</h3><p>Filters files by size first, then checks sample headers, and performs full cryptographic SHA-256 hashing to guarantee 100% identical duplicates.</p></div><div class="p-feature"><h3>Recycle Bin Protection</h3><p>Files are never permanently vaporized without your consent; deleted items are safely moved to the Windows Recycle Bin for easy recovery.</p></div><div class="p-feature"><h3>Side-by-Side Review</h3><p>Examine duplicate groups with clear file paths, creation dates, and sizes before making any deletion decisions.</p></div><div class="p-feature"><h3>Fast Drive Scanning</h3><p>Optimized directory traversal quickly scans entire drives, USB disks, or specific project folders.</p></div></div></div></section><section class="section" id="how-to"><div class="wrap"><div class="section-head"><div><p class="eyebrow">How it works</p><h2>Three steps and you are done</h2></div></div><ol class="p-steps"><li><h3>Select Folder or Drive</h3><p>Pick the target folder, user directory, or external drive you want to scan for redundant files.</p></li><li><h3>Review Matching Groups</h3><p>Inspect duplicate file groups side by side. Dup Scrub clearly organizes duplicates so you always keep the original.</p></li><li><h3>Recycle Duplicates</h3><p>Clean unwanted copies with a single click, immediately freeing up disk space.</p></li></ol></div></section><section class="section" id="videos"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Watch</p><h2>See Dup Scrub in action</h2><p>Plays right here. Open it on YouTube for the full channel.</p></div></div>
+<div class="p-theater"><div class="p-main-video"><div class="chips p-vtabs" role="group" aria-label="Choose a video"><button type="button" class="chip" aria-pressed="true" data-src="assets/videos/DupScrub/trailer.mp4">Official Trailer</button><button type="button" class="chip" aria-pressed="false" data-src="assets/videos/DupScrub/howto.mp4">How-To Walkthrough</button></div><video id="p-player" controls playsinline preload="none" poster="assets/gumroad-covers/DupScrub.png" src="assets/videos/DupScrub/trailer.mp4"></video><a class="p-yt" href="https://www.youtube.com/watch?v=B2i0ye9X4G4" target="_blank" rel="noopener">Watch on YouTube</a></div><figure class="p-short"><div class="p-phone"><video controls muted loop playsinline preload="none" src="assets/videos/DupScrub/short.mp4" poster="assets/screenshots/DupScrub.png"></video></div><figcaption>60-second tour <a class="p-yt" href="https://youtube.com/shorts/kp342Z-HX4w" target="_blank" rel="noopener">Open the Short on YouTube</a></figcaption></figure></div></div></section><section class="section" id="pricing"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Transparent &amp; Fair Pricing</p><h2>Free vs. Lifetime PRO</h2><p>Available free on Microsoft Store, Snap Store, direct installer/portable ZIP, and Linux .deb/.tar.gz. Upgrade anytime with a one-time PRO licence.</p></div></div><div class="p-plans"><div class="p-plan"><p class="p-plan__badge">Free forever</p><h3>Standard Edition</h3><p class="p-plan__desc">Full drive scanning, 3-stage SHA-256 duplicate detection, manual group selection, and safe recycling.</p><ul><li>100% offline file processing</li><li>No recurring subscription</li><li>Clean Windows 11 Fluent interface</li><li>No watermarks or cloud lock-in</li></ul><div class="p-plan__ctas"><a class="btn btn--primary" href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener">Get it free</a></div></div><div class="p-plan p-plan--pro"><p class="p-plan__badge">Optional lifetime upgrade</p><h3>PRO Edition</h3><p class="p-plan__desc">One-click automated selection across all duplicate groups, bulk cleaning, and upgrade banner removal.</p><ul><li>One-click auto-select oldest/newest</li><li>Batch delete across hundreds of groups</li><li>Remove upgrade banner</li><li>Lifetime license</li></ul><div class="p-plan__ctas"><a class="btn btn--primary" href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener">Upgrade in the Store app</a><a class="btn" href="https://scsoftware.gumroad.com/l/sc-dup-scrub" target="_blank" rel="noopener">Buy a PRO key</a></div></div></div></div></section><section class="section" id="faq"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Questions</p><h2>Good to know</h2></div></div><div class="faq"><details><summary>How does Dup Scrub know two files are exact duplicates?</summary><div class="answer"><p>Dup Scrub uses a multi-stage verification process: first matching exact file sizes in bytes, then sampling headers, and finally comparing full SHA-256 cryptographic hashes. Two files must be 100% byte-for-byte identical to be flagged as duplicates.</p></div></details><details><summary>Is it safe? What if I delete the wrong file?</summary><div class="answer"><p>Dup Scrub moves files directly to the standard Windows Recycle Bin rather than deleting them permanently. If you ever change your mind, you can open your Recycle Bin and restore them instantly.</p></div></details><details><summary>Can it find duplicate photos with different filenames?</summary><div class="answer"><p>Yes. Because Dup Scrub inspects actual file content rather than just filenames, identical photos downloaded under different names will be accurately matched.</p></div></details></div></div></section><section class="section" id="more-apps"><div class="wrap"><div class="section-head"><div><p class="eyebrow">More from SC Software</p><h2>Other apps you might like</h2></div></div><div class="p-others"><a class="p-other" href="pulse-cut.html" style="--app: 16, 185, 129"><img src="assets/icons/PulseCut.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Pulse Cut</b><small>Free + Premium</small></span></a><a class="p-other" href="heic-to-jpg.html" style="--app: 245, 158, 11"><img src="assets/icons/HeicStudio.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>HEIC Studio</b><small>Free + Pro</small></span></a><a class="p-other" href="pdf-tools.html" style="--app: 56, 189, 248"><img src="assets/icons/PdfKnife.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>PDF Knife</b><small>Free + Pro</small></span></a><a class="p-other" href="video-trimmer.html" style="--app: 139, 92, 246"><img src="assets/icons/MediaTrim.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Media Trim</b><small>Free + Pro</small></span></a><a class="p-other" href="pulse-studio.html" style="--app: 52, 211, 153"><img src="assets/icons/PulseStudio.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Pulse Studio</b><small>Pay once</small></span></a><a class="p-other" href="creator-forge.html" style="--app: 245, 177, 61"><img src="assets/icons/CreatorForge.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Creator Forge</b><small>Pay once</small></span></a><a class="p-other" href="screen-recorder.html" style="--app: 6, 182, 212"><img src="assets/icons/ScreenLens.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Screen Lens</b><small>Free + Pro</small></span></a><a class="p-other" href="receipt-organizer.html" style="--app: 56, 189, 248"><img src="assets/icons/PaperTrail.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>PaperTrail</b><small>Pay once</small></span></a><a class="p-other" href="archive-extractor.html" style="--app: 16, 185, 129"><img src="assets/icons/ArchiveUnpacker.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>Archive Unpacker</b><small>Free + Pro</small></span></a><a class="p-other" href="file-organizer.html" style="--app: 16, 185, 129"><img src="assets/icons/FileFlow.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>FileFlow</b><small>Pay once</small></span></a><a class="p-other" href="usb-imager.html" style="--app: 251, 146, 60"><img src="assets/icons/UsbFlasher.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>USB Flasher</b><small>Free + Pro</small></span></a><a class="p-other" href="chd-converter.html" style="--app: 139, 92, 246"><img src="assets/icons/RomDiscSmith.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>ROM &amp; Disc Smith</b><small>Pay once</small></span></a><a class="p-other p-other--suite" href="index.html#suite"><img src="assets/icons/SCUtilitySuite.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>SC Utility Suite</b><small>Seven tools, one free app</small></span></a></div></div></section>
+</main>
+<div class="p-sticky" aria-hidden="true"><img src="assets/icons/DupScrub.png?v=5" alt="" width="40" height="40"><span><b>Dup Scrub</b><small>Free + Pro &middot; Windows, Linux, Android</small></span><a class="btn btn--primary" href="https://apps.microsoft.com/detail/9NL51TH9QR3M" target="_blank" rel="noopener" tabindex="-1">Get it</a></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="index.html"><img src="favicon.svg?v=5" alt="" width="32" height="32">SC Software</a><p>Offline apps for Windows, Linux and Android. Made in the UK.</p></div>
+      <div><h4>Apps</h4><ul><li><a href="index.html#applications">All apps</a></li><li><a href="index.html#suite">Utility Suite</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="guides.html">Guides</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="support.html">Support</a></li><li><a href="mailto:support@scsoftwarehq.com">Email us</a></li><li><a href="privacy/">Privacy</a></li></ul></div>
+      <div><h4>SC Software</h4><ul><li><a href="https://scsoftwarehq.com/">Home</a></li><li><a href="https://games.scsoftwarehq.com/">Games</a></li><li><a href="https://docs.scsoftwarehq.com/">Jira apps</a></li></ul></div>
     </div>
-    <p class="container trademark-note">Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
-  </footer>
-
-  <!-- Privacy-friendly analytics & granular conversion tracking -->
-  <script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-  <script>
-    document.addEventListener('click', function(e) {
-      var a = e.target.closest('a');
-      if (!a || !window.goatcounter || !window.goatcounter.count) return;
-      var href = a.getAttribute('href');
-      if (!href) return;
-      if (href.endsWith('.exe') || href.endsWith('.zip')) {
-        var filename = href.split('/').pop();
-        window.goatcounter.count({
-          path: 'download/' + filename,
-          title: 'Download: ' + filename,
-          event: true
-        });
-      } else if (href.indexOf('apps.microsoft.com') !== -1) {
-        window.goatcounter.count({
-          path: 'store/dup-scrub',
-          title: 'Store: Dup Scrub',
-          event: true
-        });
-      } else if (href.indexOf('gumroad.com') !== -1) {
-        window.goatcounter.count({
-          path: 'gumroad/dup-scrub',
-          title: 'Gumroad: Dup Scrub',
-          event: true
-        });
-      } else if (a.classList.contains('other-app-chip')) {
-        var dest = href.replace('.html', '');
-        window.goatcounter.count({
-          path: 'cross-suite/' + dest,
-          title: 'Cross-Suite: ' + dest,
-          event: true
-        });
-      }
-    });
-  </script>
-  <script>
-    (function() {
-      var heroImg = document.getElementById('hero-platform-img');
-      var heroVid = document.getElementById('hero-platform-vid');
-      document.querySelectorAll('.plat-btn').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          document.querySelectorAll('.plat-btn').forEach(function(b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          if (btn.getAttribute('data-mode') === 'video') {
-            if (heroImg) heroImg.hidden = true;
-            if (heroVid) { heroVid.hidden = false; var p = heroVid.play(); if (p && p.catch) p.catch(function(){}); }
-          } else {
-            if (heroVid) { heroVid.pause(); heroVid.hidden = true; }
-            if (heroImg) { heroImg.hidden = false; heroImg.src = btn.getAttribute('data-src'); heroImg.alt = btn.getAttribute('data-alt'); }
-          }
-        });
-      });
-      var mp4 = document.getElementById('app-theater-mp4');
-      var yt = document.getElementById('app-theater-iframe');
-      document.querySelectorAll('.theater-tab').forEach(function(tab) {
-        tab.addEventListener('click', function() {
-          document.querySelectorAll('.theater-tab').forEach(function(t) { t.classList.remove('active'); });
-          tab.classList.add('active');
-          if (tab.getAttribute('data-kind') === 'yt') {
-            if (mp4) { mp4.pause(); mp4.hidden = true; }
-            if (yt) { yt.hidden = false; yt.src = 'https://www.youtube-nocookie.com/embed/' + tab.getAttribute('data-vid') + '?autoplay=1&rel=0'; }
-          } else {
-            if (yt) { yt.hidden = true; yt.src = ''; }
-            if (mp4) { mp4.hidden = false; mp4.src = tab.getAttribute('data-src'); var p = mp4.play(); if (p && p.catch) p.catch(function(){}); }
-          }
-        });
-      });
-    })();
-  </script>
-  <script src="assets/redesign.js?v=20261117.5"></script>
+    <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
+  </div>
+</footer>
+<script src="mobile.js?v=2"></script>
+<script src="assets/sc.js?v=2"></script>
 </body>
 </html>

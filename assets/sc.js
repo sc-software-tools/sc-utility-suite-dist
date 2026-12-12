@@ -47,3 +47,41 @@
     a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.open = false; });
   });
 })();
+
+/* Product pages: screenshot gallery, demo video, video tabs, copy buttons and the phone "Get it" bar. */
+(function () {
+  var shot = document.getElementById('p-shot'), demo = document.getElementById('p-demo');
+  document.querySelectorAll('.p-thumb').forEach(function (t) {
+    t.addEventListener('click', function () {
+      document.querySelectorAll('.p-thumb').forEach(function (x) { x.classList.toggle('on', x === t); });
+      if (t.dataset.video) {
+        if (!demo.src) demo.src = t.dataset.video;
+        demo.hidden = false; shot.hidden = true; demo.play().catch(function () {});
+      } else {
+        if (demo) { demo.pause(); demo.hidden = true; }
+        shot.hidden = false; shot.src = t.dataset.src; shot.alt = t.dataset.alt || '';
+      }
+    });
+  });
+  var player = document.getElementById('p-player');
+  document.querySelectorAll('.p-vtabs .chip').forEach(function (c, i, all) {
+    c.addEventListener('click', function () {
+      all.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      player.src = c.dataset.src; player.play().catch(function () {});
+    });
+  });
+  document.querySelectorAll('.p-copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); });
+    });
+  });
+  var bar = document.querySelector('.p-sticky'), ctas = document.getElementById('download');
+  if (bar && ctas && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      var show = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+      bar.classList.toggle('show', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+      var a = bar.querySelector('a'); if (a) a.tabIndex = show ? 0 : -1;
+    }).observe(ctas);
+  }
+})();
