@@ -113,7 +113,7 @@ def page(g):
   <meta property="og:description" content="{e(g["desc"])}">
   <meta property="og:image" content="{SITE}assets/screenshots/{g["app"]}.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="shortcut icon" href="favicon.ico?v=4">
+  <link rel="shortcut icon" href="favicon.ico?v=5">
   <link rel="stylesheet" href="style.css?v=20261111.3">
   <link rel="stylesheet" href="assets/redesign.css?v=20261117.5">
   <script type="application/ld+json">{json.dumps(howto)}</script>
