@@ -14,23 +14,23 @@ jobs:
           curl -s -X POST "https://api.indexnow.org/indexnow" \
             -H "Content-Type: application/json; charset=utf-8" \
             -d '{
-              "host": "sc-software-tools.github.io",
+              "host": "apps.scsoftwarehq.com",
               "key": "c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a",
-              "keyLocation": "https://sc-software-tools.github.io/sc-utility-suite-dist/c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a.txt",
+              "keyLocation": "https://apps.scsoftwarehq.com/c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a.txt",
               "urlList": [
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/heic-to-jpg.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/duplicate-finder.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/video-trimmer.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/screen-recorder.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/pdf-tools.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/archive-extractor.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/usb-imager.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/guides.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-open-heic-on-windows.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-merge-pdf-files-offline.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-open-rar-and-7z-files.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-make-a-bootable-usb.html",
-                "https://sc-software-tools.github.io/sc-utility-suite-dist/feed.xml"
+                "https://apps.scsoftwarehq.com/",
+                "https://apps.scsoftwarehq.com/heic-to-jpg.html",
+                "https://apps.scsoftwarehq.com/duplicate-finder.html",
+                "https://apps.scsoftwarehq.com/video-trimmer.html",
+                "https://apps.scsoftwarehq.com/screen-recorder.html",
+                "https://apps.scsoftwarehq.com/pdf-tools.html",
+                "https://apps.scsoftwarehq.com/archive-extractor.html",
+                "https://apps.scsoftwarehq.com/usb-imager.html",
+                "https://apps.scsoftwarehq.com/guides.html",
+                "https://apps.scsoftwarehq.com/how-to-open-heic-on-windows.html",
+                "https://apps.scsoftwarehq.com/how-to-merge-pdf-files-offline.html",
+                "https://apps.scsoftwarehq.com/how-to-open-rar-and-7z-files.html",
+                "https://apps.scsoftwarehq.com/how-to-make-a-bootable-usb.html",
+                "https://apps.scsoftwarehq.com/feed.xml"
               ]
             }'

@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Support & Help Page
-    url: https://sc-software-tools.github.io/sc-utility-suite-dist/support.html
+    url: https://apps.scsoftwarehq.com/support.html
     about: Licensing help, troubleshooting, and bug report guidance for Windows, Linux, and Android.
   - name: Direct Developer Email
     url: mailto:sc-developer@outlook.com

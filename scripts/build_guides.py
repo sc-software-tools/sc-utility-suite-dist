@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://sc-software-tools.github.io/sc-utility-suite-dist/"
+SITE = "https://apps.scsoftwarehq.com/"
 UPDATED = "2026-11-21"
 
 GUIDES = [

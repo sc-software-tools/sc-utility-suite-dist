@@ -10,7 +10,7 @@
     <Address_1>London, UK</Address_1>
     <City_Town>London</City_Town>
     <Country>United Kingdom</Country>
-    <Company_WebSite_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/</Company_WebSite_URL>
+    <Company_WebSite_URL>https://apps.scsoftwarehq.com/</Company_WebSite_URL>
     <Contact_Info>
       <Author_First_Name>Martin</Author_First_Name>
       <Author_Last_Name>Wright</Author_Last_Name>
@@ -70,11 +70,11 @@ The suite includes:
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/</Application_Info_URL>
-      <Application_Order_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/</Application_Order_URL>
-      <Application_Screenshot_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/ArchiveUnpacker.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/favicon.png</Application_Icon_URL>
-      <Application_XML_File_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/pad.xml</Application_XML_File_URL>
+      <Application_Info_URL>https://apps.scsoftwarehq.com/</Application_Info_URL>
+      <Application_Order_URL>https://apps.scsoftwarehq.com/</Application_Order_URL>
+      <Application_Screenshot_URL>https://apps.scsoftwarehq.com/assets/screenshots/ArchiveUnpacker.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://apps.scsoftwarehq.com/favicon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://apps.scsoftwarehq.com/pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
       <Primary_Download_URL>https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.1.2/SC_Utility_Suite_AllInOne_Setup_v1.1.2.exe</Primary_Download_URL>
