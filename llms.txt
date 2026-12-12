@@ -3,7 +3,6 @@
 > Practical, privacy-first desktop utilities for Windows 10 and Windows 11. 100% offline local processing, zero telemetry, no recurring subscriptions, and native Fluent Design interfaces.
 
 Official Website: https://apps.scsoftwarehq.com/
-GitHub Repository: https://github.com/sc-software-tools/sc-utility-suite-dist
 Developer: SC Software (Martin Wright)
 Supported OS: Windows 10 (64-bit), Windows 11 (64-bit)
 License: Free editions forever, optional lifetime PRO upgrades ($3.99 per app)
