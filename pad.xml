@@ -14,14 +14,14 @@
     <Contact_Info>
       <Author_First_Name>Martin</Author_First_Name>
       <Author_Last_Name>Wright</Author_Last_Name>
-      <Author_Email>sc-developer@outlook.com</Author_Email>
+      <Author_Email>support@scsoftwarehq.com</Author_Email>
       <Contact_First_Name>Martin</Contact_First_Name>
       <Contact_Last_Name>Wright</Contact_Last_Name>
-      <Contact_Email>sc-developer@outlook.com</Contact_Email>
+      <Contact_Email>support@scsoftwarehq.com</Contact_Email>
     </Contact_Info>
     <Support_Info>
-      <Support_Email>sc-developer@outlook.com</Support_Email>
-      <Support_URL>https://github.com/sc-software-tools/sc-utility-suite-dist/issues</Support_URL>
+      <Support_Email>support@scsoftwarehq.com</Support_Email>
+      <Support_URL>https://apps.scsoftwarehq.com/support.html</Support_URL>
     </Support_Info>
   </Company_Info>
   <Program_Info>
@@ -83,6 +83,6 @@ The suite includes:
   </Web_Info>
   <Permissions>
     <Distribution_Permissions>You are granted a non-exclusive license to mirror, host, and distribute unmodified copies of SC Utility Suite binary packages.</Distribution_Permissions>
-    <EULA>https://github.com/sc-software-tools/sc-utility-suite-dist/blob/main/LICENSE</EULA>
+    <EULA>https://apps.scsoftwarehq.com/LICENSE</EULA>
   </Permissions>
 </XML_DIZ_INFO>

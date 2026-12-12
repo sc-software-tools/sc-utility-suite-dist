@@ -132,6 +132,7 @@ def page(g):
     .guide-more {{ margin-top: 40px; font-size: 0.92rem; }}
     .guide p a, .guide li a {{ color: #38BDF8; }}
   </style>
+<!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
 </head>
 <body data-app-theme="{g["app"]}">
   <a class="skip-link" href="#main">Skip to content</a>
