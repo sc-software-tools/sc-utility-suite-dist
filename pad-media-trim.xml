@@ -9,7 +9,7 @@
     <Company_Name>SC Software</Company_Name>
     <Address_1>United Kingdom</Address_1>
     <Country>United Kingdom</Country>
-    <Company_WebSite_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/</Company_WebSite_URL>
+    <Company_WebSite_URL>https://apps.scsoftwarehq.com/</Company_WebSite_URL>
     <Contact_Info>
       <Author_First_Name>Martin</Author_First_Name>
       <Author_Last_Name>Wright</Author_Last_Name>
@@ -58,11 +58,11 @@
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/video-trimmer.html</Application_Info_URL>
+      <Application_Info_URL>https://apps.scsoftwarehq.com/video-trimmer.html</Application_Info_URL>
       <Application_Order_URL>https://scsoftware.gumroad.com/l/sc-media-trim</Application_Order_URL>
-      <Application_Screenshot_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/MediaTrim.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/icons/MediaTrim.png</Application_Icon_URL>
-      <Application_XML_File_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-media-trim.xml</Application_XML_File_URL>
+      <Application_Screenshot_URL>https://apps.scsoftwarehq.com/assets/screenshots/MediaTrim.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://apps.scsoftwarehq.com/assets/icons/MediaTrim.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://apps.scsoftwarehq.com/pad-media-trim.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
       <Primary_Download_URL>https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.1/MediaTrim_Setup_v1.2.1.exe</Primary_Download_URL>

@@ -2,172 +2,172 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/</loc>
+    <loc>https://apps.scsoftwarehq.com/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/previews/ArchiveUnpacker.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png</image:loc>
       <image:title>SC Utility Suite - Native Windows 10 and 11 Desktop Utilities</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/heic-to-jpg.html</loc>
+    <loc>https://apps.scsoftwarehq.com/heic-to-jpg.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/HeicStudio.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png</image:loc>
       <image:title>HEIC Studio - Free Offline iPhone HEIC to JPG Converter for Windows</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/duplicate-finder.html</loc>
+    <loc>https://apps.scsoftwarehq.com/duplicate-finder.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/DupScrub.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png</image:loc>
       <image:title>Dup Scrub - Safe Offline Duplicate File Finder for Windows</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/video-trimmer.html</loc>
+    <loc>https://apps.scsoftwarehq.com/video-trimmer.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/MediaTrim.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/MediaTrim.png</image:loc>
       <image:title>Media Trim - Fast Local Video Trimmer and Batch Media Converter</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/screen-recorder.html</loc>
+    <loc>https://apps.scsoftwarehq.com/screen-recorder.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/ScreenLens.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/ScreenLens.png</image:loc>
       <image:title>Screen Lens - Lightweight Screen Recorder and GIF Capture for Windows</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pdf-tools.html</loc>
+    <loc>https://apps.scsoftwarehq.com/pdf-tools.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/PdfKnife.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/PdfKnife.png</image:loc>
       <image:title>PDF Knife - Offline PDF Merger, Page Extractor and Splitter</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/archive-extractor.html</loc>
+    <loc>https://apps.scsoftwarehq.com/archive-extractor.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/ArchiveUnpacker.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/ArchiveUnpacker.png</image:loc>
       <image:title>Archive Unpacker - Fast Clean RAR, 7z and ZIP Archive Extractor</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/usb-imager.html</loc>
+    <loc>https://apps.scsoftwarehq.com/usb-imager.html</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/UsbFlasher.png</image:loc>
+      <image:loc>https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png</image:loc>
       <image:title>USB Flasher - Safe Bootable ISO USB Flasher and Disk Imager</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-heic-studio.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-heic-studio.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-dup-scrub.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-dup-scrub.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-media-trim.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-media-trim.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-screen-lens.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-screen-lens.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-pdf-knife.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-pdf-knife.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-archive-unpacker.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-archive-unpacker.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-usb-flasher.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/pad-usb-flasher.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/feed.xml</loc>
+    <loc>https://apps.scsoftwarehq.com/feed.xml</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/privacy/</loc>
+    <loc>https://apps.scsoftwarehq.com/privacy/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/guides.html</loc>
+    <loc>https://apps.scsoftwarehq.com/guides.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-open-heic-on-windows.html</loc>
+    <loc>https://apps.scsoftwarehq.com/how-to-open-heic-on-windows.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-merge-pdf-files-offline.html</loc>
+    <loc>https://apps.scsoftwarehq.com/how-to-merge-pdf-files-offline.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-open-rar-and-7z-files.html</loc>
+    <loc>https://apps.scsoftwarehq.com/how-to-open-rar-and-7z-files.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sc-software-tools.github.io/sc-utility-suite-dist/how-to-make-a-bootable-usb.html</loc>
+    <loc>https://apps.scsoftwarehq.com/how-to-make-a-bootable-usb.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://sc-software-tools.github.io/sc-utility-suite-dist/creator-forge.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sc-software-tools.github.io/sc-utility-suite-dist/file-organizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sc-software-tools.github.io/sc-utility-suite-dist/receipt-organizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sc-software-tools.github.io/sc-utility-suite-dist/chd-converter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sc-software-tools.github.io/sc-utility-suite-dist/pulse-studio.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://apps.scsoftwarehq.com/creator-forge.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://apps.scsoftwarehq.com/file-organizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://apps.scsoftwarehq.com/receipt-organizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://apps.scsoftwarehq.com/chd-converter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://apps.scsoftwarehq.com/pulse-studio.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

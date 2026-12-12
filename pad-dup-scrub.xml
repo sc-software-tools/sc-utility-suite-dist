@@ -9,7 +9,7 @@
     <Company_Name>SC Software</Company_Name>
     <Address_1>United Kingdom</Address_1>
     <Country>United Kingdom</Country>
-    <Company_WebSite_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/</Company_WebSite_URL>
+    <Company_WebSite_URL>https://apps.scsoftwarehq.com/</Company_WebSite_URL>
     <Contact_Info>
       <Author_First_Name>Martin</Author_First_Name>
       <Author_Last_Name>Wright</Author_Last_Name>
@@ -58,11 +58,11 @@
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/duplicate-finder.html</Application_Info_URL>
+      <Application_Info_URL>https://apps.scsoftwarehq.com/duplicate-finder.html</Application_Info_URL>
       <Application_Order_URL>https://scsoftware.gumroad.com/l/sc-dup-scrub</Application_Order_URL>
-      <Application_Screenshot_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/screenshots/DupScrub.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/assets/icons/DupScrub.png</Application_Icon_URL>
-      <Application_XML_File_URL>https://sc-software-tools.github.io/sc-utility-suite-dist/pad-dup-scrub.xml</Application_XML_File_URL>
+      <Application_Screenshot_URL>https://apps.scsoftwarehq.com/assets/screenshots/DupScrub.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://apps.scsoftwarehq.com/assets/icons/DupScrub.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://apps.scsoftwarehq.com/pad-dup-scrub.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
       <Primary_Download_URL>https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.0/DupScrub_Setup_v1.2.0.exe</Primary_Download_URL>
