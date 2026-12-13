@@ -153,7 +153,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=4">
+<link rel="stylesheet" href="assets/sc.css?v=5">
 </head>
 <body class="product" style="--app: {app["rgb"]}">
 {HOME["family_bar"]}
