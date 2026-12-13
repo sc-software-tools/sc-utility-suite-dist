@@ -153,7 +153,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=2">
+<link rel="stylesheet" href="assets/sc.css?v=3">
 </head>
 <body class="product" style="--app: {app["rgb"]}">
 {HOME["family_bar"]}
@@ -209,7 +209,7 @@ def build(app, p):
   </div>
 </footer>
 <script src="mobile.js?v=2"></script>
-<script src="assets/sc.js?v=2"></script>
+<script src="assets/sc.js?v=3"></script>
 </body>
 </html>
 '''
