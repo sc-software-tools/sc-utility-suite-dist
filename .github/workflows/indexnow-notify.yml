@@ -1,36 +1,19 @@
-name: IndexNow Search Engine Notification
+name: IndexNow search engine notification
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
-  notify-indexnow:
+  notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping IndexNow API
+      - uses: actions/checkout@v4
+      - name: Tell IndexNow engines (Bing, Yandex, Seznam, Naver and others) about every page in the sitemap
         run: |
-          curl -s -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json; charset=utf-8" \
-            -d '{
-              "host": "apps.scsoftwarehq.com",
-              "key": "c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a",
-              "keyLocation": "https://apps.scsoftwarehq.com/c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a.txt",
-              "urlList": [
-                "https://apps.scsoftwarehq.com/",
-                "https://apps.scsoftwarehq.com/heic-to-jpg.html",
-                "https://apps.scsoftwarehq.com/duplicate-finder.html",
-                "https://apps.scsoftwarehq.com/video-trimmer.html",
-                "https://apps.scsoftwarehq.com/screen-recorder.html",
-                "https://apps.scsoftwarehq.com/pdf-tools.html",
-                "https://apps.scsoftwarehq.com/archive-extractor.html",
-                "https://apps.scsoftwarehq.com/usb-imager.html",
-                "https://apps.scsoftwarehq.com/guides.html",
-                "https://apps.scsoftwarehq.com/how-to-open-heic-on-windows.html",
-                "https://apps.scsoftwarehq.com/how-to-merge-pdf-files-offline.html",
-                "https://apps.scsoftwarehq.com/how-to-open-rar-and-7z-files.html",
-                "https://apps.scsoftwarehq.com/how-to-make-a-bootable-usb.html",
-                "https://apps.scsoftwarehq.com/feed.xml"
-              ]
-            }'
+          SITE="https://apps.scsoftwarehq.com"
+          KEY="c4e8a1f39b7d2e5a8c1f0d3b6a9e2f4a"
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          BODY=$(python3 -c "import json,sys; print(json.dumps({'host':'apps.scsoftwarehq.com','key':'$KEY','keyLocation':'$SITE/$KEY.txt','urlList':json.loads(sys.argv[1])}))" "$URLS")
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
