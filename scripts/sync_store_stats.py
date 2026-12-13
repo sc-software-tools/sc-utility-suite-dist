@@ -239,6 +239,72 @@ def fetch_play_stats():
         return previous_payload_section("play") or {"configured": False, "apps": []}
 
 
+CHOCO_PACKAGES = {  # Chocolatey community package id -> app name (added 13 Dec 2026)
+    "sc-heic-studio": "HEIC Studio", "sc-pdf-knife": "PDF Knife", "sc-archive-unpacker": "Archive Unpacker",
+    "sc-media-trim": "Media Trim", "sc-dup-scrub": "Dup Scrub", "sc-screen-lens": "Screen Lens",
+    "sc-usb-flasher": "USB Flasher", "sc-utility-suite": "SC Utility Suite", "sc-creator-forge": "Creator Forge",
+    "sc-file-flow": "FileFlow", "sc-paper-trail": "PaperTrail", "sc-rom-disc-smith": "ROM & Disc Smith",
+    "sc-pulse-studio": "Pulse Studio", "sc-pulse-cut": "Pulse Cut",
+}
+
+
+def fetch_chocolatey():
+    """Chocolatey community feed (public, no key): downloads summed over every approved version of each package."""
+    import re as _re
+    out, total = [], 0
+    for pid, name in CHOCO_PACKAGES.items():
+        try:
+            r = requests.get("https://community.chocolatey.org/api/v2/FindPackagesById()", params={"id": f"'{pid}'"},
+                             headers={"Accept": "application/atom+xml"}, timeout=30)
+            if r.status_code != 200:
+                continue
+            versions = _re.findall(r"<d:Version>([^<]+)</d:Version>", r.text)
+            counts = [int(x) for x in _re.findall(r'<d:VersionDownloadCount m:type="Edm.Int32">(\d+)<', r.text)]
+            n = sum(counts); total += n
+            out.append({"id": pid, "name": name, "downloads": n, "latest": max(versions, key=lambda v: [int(x) if x.isdigit() else 0 for x in v.split(".")]) if versions else None})
+        except Exception:
+            pass
+    if not out:
+        return previous_payload_section("chocolatey") or {"packages": [], "total": 0}
+    return {"packages": out, "total": total}
+
+
+CLOUDFLARE_ACCOUNT = "89197b0746ec7762dae85777ab7d31bb"   # not secret; the token (CLOUDFLARE_ANALYTICS_TOKEN) is read-only analytics
+
+
+def fetch_cloudflare():
+    """Cloudflare Web Analytics (privacy-friendly, no cookies) for the SC sites: page views and visits per site, last 30 days."""
+    token = os.environ.get("CLOUDFLARE_ANALYTICS_TOKEN", "")
+    if not token:
+        return previous_payload_section("cloudflare") or {"configured": False}
+    end = datetime.utcnow().date(); start = end - timedelta(days=29)
+    q = """query($acct: String!, $start: Date!, $end: Date!) { viewer { accounts(filter: {accountTag: $acct}) {
+      rumPageloadEventsAdaptiveGroups(filter: {date_geq: $start, date_leq: $end}, limit: 5000) {
+        count sum { visits } dimensions { date requestHost } } } } }"""
+    try:
+        r = requests.post("https://api.cloudflare.com/client/v4/graphql", headers={"Authorization": f"Bearer {token}"},
+                          json={"query": q, "variables": {"acct": CLOUDFLARE_ACCOUNT, "start": str(start), "end": str(end)}}, timeout=60)
+        d = r.json()
+        if d.get("errors"):
+            prev = previous_payload_section("cloudflare") or {}
+            prev["error"] = str(d["errors"])[:300]
+            return prev
+        rows = d["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]
+        hosts, days = {}, {}
+        for row in rows:
+            h = (row["dimensions"].get("requestHost") or "?").lower(); day = row["dimensions"]["date"]
+            v = int((row.get("sum") or {}).get("visits") or 0); pv = int(row.get("count") or 0)
+            e = hosts.setdefault(h, {"host": h, "page_views": 0, "visits": 0}); e["page_views"] += pv; e["visits"] += v
+            dd = days.setdefault(day, {"date": day, "page_views": 0, "visits": 0}); dd["page_views"] += pv; dd["visits"] += v
+        sites = sorted(hosts.values(), key=lambda x: -x["page_views"])
+        return {"configured": True, "from": str(start), "to": str(end), "sites": sites, "daily": [days[k] for k in sorted(days)],
+                "page_views": sum(x["page_views"] for x in sites), "visits": sum(x["visits"] for x in sites)}
+    except Exception as e:
+        prev = previous_payload_section("cloudflare") or {}
+        prev["error"] = str(e)[:300]
+        return prev
+
+
 def fetch_github_downloads():
     """Download counts for every release asset (server-side, with the workflow's GITHUB_TOKEN, so visitors' browsers
     never hit GitHub's 60-requests-per-hour anonymous limit). Keeps the last published numbers if GitHub fails."""
@@ -623,6 +689,8 @@ def main():
         "snap": fetch_snap_stats(),
         "github": fetch_github_downloads(),
         "play": fetch_play_stats(),
+        "chocolatey": fetch_chocolatey(),
+        "cloudflare": fetch_cloudflare(),
         "store_ledger": ledger
     }
     
