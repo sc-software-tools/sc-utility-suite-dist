@@ -66,7 +66,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
       <div><a class="logo" href="{b}index.html"><img src="{b}favicon.svg?v=5" alt="" width="32" height="32">SC Software</a><p>Offline apps for Windows, Linux and Android. Made in the UK.</p></div>
       <div><h4>Apps</h4><ul><li><a href="{b}index.html#applications">All apps</a></li><li><a href="{b}index.html#suite">Utility Suite</a></li><li><a href="{b}downloads.html">Downloads</a></li><li><a href="{b}guides.html">Guides</a></li></ul></div>
       <div><h4>Help</h4><ul><li><a href="{b}support.html">Support</a></li><li><a href="mailto:support@scsoftwarehq.com">Email us</a></li><li><a href="{b}privacy/">Privacy</a></li></ul></div>
-      <div><h4>SC Software</h4><ul><li><a href="https://scsoftwarehq.com/">Home</a></li><li><a href="https://games.scsoftwarehq.com/">Games</a></li><li><a href="https://docs.scsoftwarehq.com/">Jira apps</a></li></ul></div>
+      <div><h4>SC Software</h4><ul><li><a href="https://scsoftwarehq.com/">Home</a></li><li><a href="https://games.scsoftwarehq.com/">Games</a></li><li><a href="https://suite.scsoftwarehq.com/">Jira apps</a></li></ul></div>
     </div>
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
