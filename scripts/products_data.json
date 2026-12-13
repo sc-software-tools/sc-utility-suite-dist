@@ -134,23 +134,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-heic-studio_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-heic-studio_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -284,7 +284,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/HeicStudio_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/HeicStudio_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -344,23 +344,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/PdfKnife_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/PdfKnife_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-pdf-knife_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-pdf-knife_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/PdfKnife-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/PdfKnife-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -494,7 +494,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/PdfKnife_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/PdfKnife_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -554,23 +554,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/MediaTrim_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/MediaTrim_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-media-trim_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-media-trim_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/MediaTrim-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/MediaTrim-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -704,7 +704,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/MediaTrim_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/MediaTrim_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -1010,23 +1010,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-screen-lens_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-screen-lens_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -1160,7 +1160,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ScreenLens_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ScreenLens_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -1332,23 +1332,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ArchiveUnpacker_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ArchiveUnpacker_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-archive-unpacker_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-archive-unpacker_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ArchiveUnpacker-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ArchiveUnpacker-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -1482,7 +1482,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/ArchiveUnpacker_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/ArchiveUnpacker_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -1662,23 +1662,23 @@
    },
    {
     "label": "Direct installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/DupScrub_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/DupScrub_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-dup-scrub_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-dup-scrub_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/DupScrub-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/DupScrub-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -1812,7 +1812,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/DupScrub_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/DupScrub_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
@@ -1860,7 +1860,7 @@
  },
  "usb-flasher": {
   "page": "usb-imager.html",
-  "head": "<title>USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux</title>\n  <meta name=\"description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n  <meta property=\"og:title\" content=\"USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux\">\n  <meta property=\"og:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux\">\n  <meta name=\"twitter:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"USB Flasher\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Disk Imaging & OS Deployment\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"softwareVersion\": \"1.1.2\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\",\n    \"downloadUrl\": \"https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"USB Flasher\",\n        \"item\": \"https://apps.scsoftwarehq.com/usb-imager.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can USB Flasher accidentally overwrite my C: drive?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. USB Flasher queries Windows storage management APIs and strictly filters out non-removable physical drives (such as your internal boot SSD). Only confirmed removable USB storage devices are presented in the drive selector.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What operating system images are supported?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"You can flash standard bootable Linux distributions (Ubuntu, Debian, Fedora, Arch), Windows installation ISOs, and raw disk images for single-board computers like Raspberry Pi.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How does Drive Backup mode work?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"In PRO mode, you can select any connected USB drive or microSD card and clone its raw partition structure and data into a single .IMG file on your computer for safekeeping.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Safe USB Image Writer\",\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Select Disk Image\",\n        \"text\": \"Choose your ISO or raw IMG file (Ubuntu, Fedora, Windows, Raspberry Pi OS, etc.).\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Select Removable USB Drive\",\n        \"text\": \"Pick your target removable USB drive. Internal drives are automatically protected and filtered out.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Flash Safely\",\n        \"text\": \"Confirm the drive selection and start the write. A real-time progress bar shows write speeds and byte verification.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux</title>\n  <meta name=\"description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n\n  <!-- Open Graph / Social Media -->\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/usb-imager.html\">\n  <meta property=\"og:title\" content=\"USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux\">\n  <meta property=\"og:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n  <meta property=\"og:image:width\" content=\"980\">\n  <meta property=\"og:image:height\" content=\"580\">\n\n  <!-- Twitter Card -->\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"USB Flasher: Free Bootable USB Creator &amp; Disk Imager for Windows and Linux\">\n  <meta name=\"twitter:description\" content=\"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\">\n\n  <!-- Resource Hints -->\n  <link rel=\"dns-prefetch\" href=\"https://gc.zgo.at\">\n  <link rel=\"dns-prefetch\" href=\"https://apps.microsoft.com\">\n  <link rel=\"dns-prefetch\" href=\"https://scsoftware.gumroad.com\">\n\n  <!-- Schema.org SoftwareApplication Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"SoftwareApplication\",\n    \"name\": \"USB Flasher\",\n    \"operatingSystem\": \"Windows 10, Windows 11 (64-bit)\",\n    \"applicationCategory\": \"Disk Imaging & OS Deployment\",\n    \"inLanguage\": \"en-US\",\n    \"offers\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Standard Edition\",\n        \"price\": \"0.00\",\n        \"priceCurrency\": \"USD\",\n        \"description\": \"Permanent free edition\"\n      }\n    ],\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"softwareVersion\": \"1.1.2\",\n    \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/UsbFlasher.png\",\n    \"downloadUrl\": \"https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher_Setup_v1.2.8.exe\",\n    \"author\": {\n      \"@type\": \"Organization\",\n      \"name\": \"SC Software\",\n      \"url\": \"https://apps.scsoftwarehq.com/\"\n    }\n  }\n  </script>\n\n  <!-- Schema.org BreadcrumbList Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 1,\n        \"name\": \"SC Utility Suite\",\n        \"item\": \"https://apps.scsoftwarehq.com/\"\n      },\n      {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"name\": \"USB Flasher\",\n        \"item\": \"https://apps.scsoftwarehq.com/usb-imager.html\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org FAQPage Structured Data -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"FAQPage\",\n    \"mainEntity\": [\n      {\n        \"@type\": \"Question\",\n        \"name\": \"Can USB Flasher accidentally overwrite my C: drive?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"No. USB Flasher queries Windows storage management APIs and strictly filters out non-removable physical drives (such as your internal boot SSD). Only confirmed removable USB storage devices are presented in the drive selector.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"What operating system images are supported?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"You can flash standard bootable Linux distributions (Ubuntu, Debian, Fedora, Arch), Windows installation ISOs, and raw disk images for single-board computers like Raspberry Pi.\"\n        }\n      },\n      {\n        \"@type\": \"Question\",\n        \"name\": \"How does Drive Backup mode work?\",\n        \"acceptedAnswer\": {\n          \"@type\": \"Answer\",\n          \"text\": \"In PRO mode, you can select any connected USB drive or microSD card and clone its raw partition structure and data into a single .IMG file on your computer for safekeeping.\"\n        }\n      }\n    ]\n  }\n  </script>\n\n  <!-- Schema.org HowTo Structured Data (Background SEO Rich Snippet) -->\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"HowTo\",\n    \"name\": \"Safe USB Image Writer\",\n    \"description\": \"Flash bootable ISO, IMG, and raw disk images to USB drives safely on Windows. Strict drive isolation, write speed verification, and USB image backup mode.\",\n    \"step\": [\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 1,\n        \"name\": \"Select Disk Image\",\n        \"text\": \"Choose your ISO or raw IMG file (Ubuntu, Fedora, Windows, Raspberry Pi OS, etc.).\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 2,\n        \"name\": \"Select Removable USB Drive\",\n        \"text\": \"Pick your target removable USB drive. Internal drives are automatically protected and filtered out.\"\n      },\n      {\n        \"@type\": \"HowToStep\",\n        \"position\": 3,\n        \"name\": \"Flash Safely\",\n        \"text\": \"Confirm the drive selection and start the write. A real-time progress bar shows write speeds and byte verification.\"\n      }\n    ]\n  }\n  </script>\n\n  <!-- Favicons -->\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/UsbFlasher.png?v=5\">\n  <link rel=\"manifest\" href=\"site.webmanifest\">\n\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Safe USB Image Writer",
   "h1": "Write Bootable ISO & Raw Disk Images to USB.",
   "sub": "With Strict Drive Protection.",
@@ -1872,23 +1872,23 @@
    },
    {
     "label": "Download Installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher_Setup_v1.2.8.exe"
    },
    {
     "label": "Portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_v1.2.7_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher_v1.2.8_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/sc-usb-flasher_1.2.7_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/sc-usb-flasher_1.2.8_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher-1.2.7-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher-1.2.8-linux-x64.tar.gz"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher-1.2.7-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher-1.2.8-x86_64.AppImage"
    },
    {
     "label": "Snap Store",
@@ -2022,7 +2022,7 @@
       },
       {
        "label": "Download direct installer (.exe)",
-       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.7/UsbFlasher_Setup_v1.2.7.exe"
+       "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.8/UsbFlasher_Setup_v1.2.8.exe"
       }
      ],
      "sub": "Prefer a standalone installer without the Store? Download direct installer (.exe)"
