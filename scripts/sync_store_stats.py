@@ -171,6 +171,26 @@ def merge_ledger(old, fresh, start_date, ok):
     return merged
 
 
+def fetch_failures(app_id, start_date, end_date, headers):
+    """Crashes and hangs per day from Partner Center's error reporting. The count field is eventCount (failureCount
+    does not exist, which made every app show 0 until 13 Dec 2026). Keys are "YYYY-MM-DD|crash" / "YYYY-MM-DD|hang"."""
+    url = (f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/failurehits?applicationId={app_id}"
+           f"&startDate={start_date}&endDate={end_date}&aggregationLevel=day&groupby=date,eventType&top=10000")
+    resp = call_api(url, headers)
+    fresh = {}
+    for item in resp.get("Value", []):
+        d = (item.get("date") or "")[:10] or "?"
+        kind = "hang" if "hang" in str(item.get("eventType") or "").lower() else "crash"
+        fresh[f"{d}|{kind}"] = fresh.get(f"{d}|{kind}", 0) + int(item.get("eventCount") or 0)
+    return resp, fresh
+
+
+def failure_totals(failures):
+    crashes = sum(v for k, v in failures.items() if not k.endswith("|hang"))
+    hangs = sum(v for k, v in failures.items() if k.endswith("|hang"))
+    return crashes, hangs
+
+
 def fetch_github_downloads():
     """Download counts for every release asset (server-side, with the workflow's GITHUB_TOKEN, so visitors' browsers
     never hit GitHub's 60-requests-per-hour anonymous limit). Keeps the last published numbers if GitHub fails."""
@@ -423,12 +443,7 @@ def main():
         
         time.sleep(1.2)
         # Failures
-        fail_url = f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/failurehits?applicationId={app_id}&startDate={start_date}&endDate={end_date}"
-        fail_data = call_api(fail_url, headers)
-        fail_fresh = {}
-        for item in fail_data.get("Value", []):
-            d = (item.get("date") or "")[:10] or "?"
-            fail_fresh[d] = fail_fresh.get(d, 0) + (item.get("failureCount", 0) or 0)
+        fail_data, fail_fresh = fetch_failures(app_id, start_date, end_date, headers)
         
         time.sleep(1.2)
         # Installs
@@ -443,10 +458,11 @@ def main():
         ledger[app_id] = {
             "installs": merge_ledger(prev.get("installs"), inst_fresh, start_date, "error" not in inst_data),
             "acquisitions": merge_ledger(prev.get("acquisitions"), acq_fresh, start_date, "error" not in acq_data),
-            "failures": merge_ledger(prev.get("failures"), fail_fresh, start_date, "error" not in fail_data),
+            "failures": merge_ledger({k: v for k, v in (prev.get("failures") or {}).items() if "|" in k}, fail_fresh, start_date, "error" not in fail_data),
         }
         acq_count = sum(ledger[app_id]["acquisitions"].values())
-        fail_count = sum(ledger[app_id]["failures"].values())
+        crash_count, hang_count = failure_totals(ledger[app_id]["failures"])
+        fail_count = crash_count + hang_count
         inst_count = sum(ledger[app_id]["installs"].values())
         for k, cnt in ledger[app_id]["installs"].items():
             _, m, osv = k.split("|", 2)
@@ -472,7 +488,8 @@ def main():
             "installs": inst_count,
             "inapp_purchases": inapp_count,
             "inapp_revenue_usd": round(inapp_rev, 2),
-            "crashes": fail_count
+            "crashes": crash_count,
+            "hangs": hang_count
         })
         
     # Paid apps: a sale is a paid acquisition (purchasePriceUSDAmount > 0); free/promotional ones are owner tests.
@@ -492,27 +509,26 @@ def main():
                 continue
             sold += qty; revenue += round(qty * price, 2)
             m_code = (item.get("market") or "").upper()
-            store_sales.append({"source": "Microsoft Store", "app": app_name, "product_id": app_id, "addon_name": f"SC {app_name} (app purchase)",
+            store_sales.append({"source": "Microsoft Store", "app": app_name, "product_id": app_id, "addon_name": f"SC {app_name} (app purchase)", "kind": "app purchase",
                                 "addon_id": "", "date": (item.get("date") or end_date)[:10], "market": m_code or "Store",
                                 "country": COUNTRY_MAP.get(m_code, m_code or "Microsoft Store"), "quantity": qty, "revenue_usd": round(qty * price, 2), "os": ""})
         time.sleep(1.2)
         inst_resp = call_api(f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/installs?applicationId={app_id}&startDate={start_date}&endDate={end_date}&aggregationLevel=day&groupby=date,market", headers)
         time.sleep(1.2)
-        fail_resp = call_api(f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/failurehits?applicationId={app_id}&startDate={start_date}&endDate={end_date}", headers)
-        inst_fresh, fail_fresh = {}, {}
+        fail_resp, fail_fresh = fetch_failures(app_id, start_date, end_date, headers)
+        inst_fresh = {}
         for i in inst_resp.get("Value", []):
             k = f"{(i.get('date') or '')[:10] or '?'}|{i.get('market') or 'Unknown'}"
             inst_fresh[k] = inst_fresh.get(k, 0) + (i.get("successfulInstallCount", 0) or 0)
-        for i in fail_resp.get("Value", []):
-            d = (i.get("date") or "")[:10] or "?"
-            fail_fresh[d] = fail_fresh.get(d, 0) + (i.get("failureCount", 0) or 0)
         prev = old_ledger.get(app_id, {})
         ledger[app_id] = {"installs": merge_ledger(prev.get("installs"), inst_fresh, start_date, "error" not in inst_resp),
-                          "failures": merge_ledger(prev.get("failures"), fail_fresh, start_date, "error" not in fail_resp)}
+                          "failures": merge_ledger({k: v for k, v in (prev.get("failures") or {}).items() if "|" in k}, fail_fresh, start_date, "error" not in fail_resp)}
+        p_crash, p_hang = failure_totals(ledger[app_id]["failures"])
+        total_crashes += p_crash + p_hang
         paid_apps.append({"name": app_name, "store_id": app_id, "snap": ids["snap"], "gumroad_product": ids["gumroad"],
                           "store_sales": sold, "store_revenue_usd": round(revenue, 2),
                           "store_installs": sum(ledger[app_id]["installs"].values()),
-                          "crashes": sum(ledger[app_id]["failures"].values())})
+                          "crashes": p_crash, "hangs": p_hang})
 
     markets_formatted = []
     for code, cnt in sorted(market_counts.items(), key=lambda x: x[1], reverse=True):
@@ -544,6 +560,8 @@ def main():
             "total_acquisitions": total_acquisitions,
             "total_installs": total_installs,
             "total_crashes": total_crashes,
+            "total_crash_events": sum(a.get("crashes", 0) for a in apps_data) + sum(a.get("crashes", 0) for a in paid_apps),
+            "total_hangs": sum(a.get("hangs", 0) for a in apps_data) + sum(a.get("hangs", 0) for a in paid_apps),
             "total_inapp_purchases": total_inapp,
             "total_inapp_revenue_usd": round(total_inapp_revenue, 2),
             "apps_tracked": len(APPS)
