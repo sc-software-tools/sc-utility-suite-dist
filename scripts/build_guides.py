@@ -87,120 +87,46 @@ GUIDES = [
 ]
 
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sc_shell import shell, page_hero, HOME  # noqa: E402
+
+APP = {a["icon"].split("/")[-1].replace(".png", ""): a for a in HOME["apps"]}
+
+
 def page(g):
-    url = SITE + g["slug"] + ".html"
     howto = {"@context": "https://schema.org", "@type": "HowTo", "name": g["title"], "description": g["desc"],
              "step": [{"@type": "HowToStep", "position": i, "name": n, "text": t} for i, (n, t) in enumerate(g["steps"], 1)]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}
     e = html.escape
-    sections = "\n".join(f'      <h2>{e(h)}</h2>\n      <p>{body}</p>' for h, body in g["sections"])
-    steps = "\n".join(f'        <li><strong>{e(n)}.</strong> {e(t)}</li>' for n, t in g["steps"])
-    faqs = "\n".join(f'      <details class="guide-faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in g["faq"])
-    others = " · ".join(f'<a href="{o["slug"]}.html">{e(o["title"].split(" (")[0])}</a>' for o in GUIDES if o is not g)
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{e(g["title"])} | SC Utility Suite</title>
-  <meta name="description" content="{e(g["desc"])}">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" href="{url}">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="{url}">
-  <meta property="og:title" content="{e(g["title"])}">
-  <meta property="og:description" content="{e(g["desc"])}">
-  <meta property="og:image" content="{SITE}assets/screenshots/{g["app"]}.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="shortcut icon" href="favicon.ico?v=5">
-  <link rel="stylesheet" href="style.css?v=20261111.3">
-  <link rel="stylesheet" href="assets/redesign.css?v=20261117.5">
-  <script type="application/ld+json">{json.dumps(howto)}</script>
-  <script type="application/ld+json">{json.dumps(faq)}</script>
-  <style>
-    .guide {{ max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }}
-    .guide h1 {{ font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin-bottom: 12px; }}
-    .guide h2 {{ font-size: 1.3rem; margin: 32px 0 10px; }}
-    .guide p, .guide li {{ line-height: 1.7; color: var(--text-secondary, #c7cbd4); }}
-    .guide ol {{ padding-left: 22px; }} .guide li {{ margin: 8px 0; }}
-    .guide .updated {{ color: var(--text-muted, #8b90a0); font-size: 0.85rem; }}
-    .guide-cta {{ margin: 28px 0; padding: 18px; border: 1px solid var(--border-subtle, #2a2f3a); border-radius: 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }}
-    .guide-faq {{ border-bottom: 1px solid var(--border-subtle, #2a2f3a); padding: 12px 0; }}
-    .guide-faq summary {{ cursor: pointer; font-weight: 600; }}
-    .guide code {{ background: rgba(255,255,255,0.07); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }}
-    .guide-more {{ margin-top: 40px; font-size: 0.92rem; }}
-    .guide p a, .guide li a {{ color: #38BDF8; }}
-  </style>
-<link rel="stylesheet" href="mobile.css?v=1">
-<script src="mobile.js?v=1" defer></script>
-<!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
-<style id="sc-family-css">.sc-family{{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}}.sc-family__in{{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}}.sc-family__in::-webkit-scrollbar{{display:none}}.sc-family a{{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}}.sc-family a:hover{{color:#fff}}.sc-family a[aria-current]{{color:#fff}}.sc-family a[aria-current]::after{{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}}.sc-family .sc-family__home{{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}}.sc-family__dot{{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}}.sc-family .sc-family__home[aria-current]::after{{left:13px;right:0}}@media (max-width:640px){{.sc-family a{{min-height:34px;padding:0 8px;font-size:12.5px}}}}@media print{{.sc-family{{display:none}}}}</style>
-</head>
-<body data-app-theme="{g["app"]}">
-<nav class="sc-family" aria-label="SC Software sites"><div class="sc-family__in"><a href="https://scsoftwarehq.com/" class="sc-family__home"><span class="sc-family__dot" aria-hidden="true"></span>SC Software</a><a href="https://apps.scsoftwarehq.com/" aria-current="page">Apps</a><a href="https://games.scsoftwarehq.com/">Games</a><a href="https://docs.scsoftwarehq.com/">Jira apps</a></div></nav>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="navbar">
-    <div class="nav-container container">
-      <a class="brand" href="index.html" aria-label="SC Utility Suite Home"><img src="favicon-32x32.png" width="30" height="30" alt=""><span>SC Utility Suite</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html#applications">All 7 Apps</a>
-        <a href="guides.html">Guides</a>
-        <a href="{g["landing"]}">{e(g["app_name"])}</a>
-      </nav>
-      <a class="nav-download" href="{g["landing"]}#download">Download <span aria-hidden="true">↓</span></a>
-    </div>
-  </header>
-  <main id="main">
-    <article class="guide">
-      <p class="updated">Guide · Updated {UPDATED}</p>
-      <h1>{e(g["title"])}</h1>
-      <p>{e(g["intro"])}</p>
+    app = APP[g["app"]]
+    sections = "\n".join(f'<h2>{e(h)}</h2>\n<p>{body}</p>' for h, body in g["sections"])
+    steps = "\n".join(f'<li><h3>{e(n)}</h3><p>{e(t)}</p></li>' for n, t in g["steps"])
+    faqs = "\n".join(f'<details><summary>{e(q)}</summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in g["faq"])
+    others = "".join(f'<a class="p-other" href="{o["slug"]}.html" style="--app: {APP[o["app"]]["rgb"]}"><img src="{APP[o["app"]]["icon"]}?v=5" alt="" width="40" height="40"><span><b>{e(o["title"].split(" (")[0])}</b><small>{e(o["app_name"])}</small></span></a>' for o in GUIDES if o is not g)
+    body = f"""{page_hero("Guide · Updated " + UPDATED, g["title"], e(g["intro"]))}
+<section class="section doc-section"><div class="wrap doc">
 {sections}
-      <h2>Step by step with {e(g["app_name"])}</h2>
-      <ol>
-{steps}
-      </ol>
-      <div class="guide-cta">
-        <span><strong>{e(g["app_name"])}</strong> is free, works offline and runs on Windows and Linux.</span>
-        <a class="btn btn-fluent-primary" href="{g["landing"]}#download">Get {e(g["app_name"])}</a>
-      </div>
-      <h2>Questions</h2>
-{faqs}
-      <p class="guide-more">More guides: {others}</p>
-    </article>
-  </main>
-  <footer class="footer">
-    <div class="container footer-content">
-      <div><a class="brand" href="index.html"><img src="favicon-32x32.png" width="24" height="24" alt=""><span>SC Utility Suite</span></a>
-        <p class="copyright">© 2026 SC Software</p></div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="index.html">Home</a><a href="guides.html">Guides</a><a href="privacy/">Privacy Policy</a><a href="mailto:sc-developer@outlook.com">Contact</a>
-      </nav>
-    </div>
-    <p class="container trademark-note">Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
-  </footer>
-  <script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
-</html>
-"""
+<h2>Step by step with {e(g["app_name"])}</h2>
+<ol class="p-steps p-steps--list">{steps}</ol>
+<div class="doc-cta" style="--app: {app["rgb"]}"><img src="{app["icon"]}?v=5" alt="" width="56" height="56"><div><b>{e(g["app_name"])}</b><p>Free, works offline and runs on Windows and Linux.</p></div><a class="btn btn--primary" href="{g["landing"]}">Get {e(g["app_name"])}</a></div>
+<h2>Questions</h2>
+<div class="faq">{faqs}</div>
+<h2>More guides</h2>
+<div class="p-others p-others--3">{others}</div>
+</div></section>"""
+    head = f'<script type="application/ld+json">{json.dumps(howto)}</script>\n<script type="application/ld+json">{json.dumps(faq)}</script>'
+    return shell(f'{g["title"]} | SC Software', g["desc"], g["slug"] + ".html", body, extra_head=head, og_type="article",
+                 og_image=f'assets/screenshots/{g["app"]}.png', body_class="page guide")
 
 
 def index_page():
-    items = "\n".join(f'        <li><a href="{g["slug"]}.html"><strong>{html.escape(g["title"])}</strong></a><br><span>{html.escape(g["desc"])}</span></li>' for g in GUIDES)
-    body = page(dict(GUIDES[0], slug="guides", title="How-to Guides", desc="Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.",
-                     intro="", sections=[], steps=[], faq=[]))
-    start, end = body.index('<article class="guide">'), body.index('</article>')
-    article = f"""<article class="guide">
-      <h1>How-to Guides</h1>
-      <p>Plain, honest guides for everyday PC jobs. Each one covers the free built-in options first.</p>
-      <ul style="list-style:none;padding:0;display:grid;gap:18px;">
-{items}
-      </ul>
-    """
-    body = body[:start] + article + body[end:]
-    import re
-    return re.sub(r'  <script type="application/ld\+json">.*?</script>\n', '', body)   # no HowTo/FAQ data on the index
+    e = html.escape
+    cards = "".join(f'''<a class="app-card" href="{g["slug"]}.html" style="--app: {APP[g["app"]]["rgb"]}"><div class="app-top"><img src="{APP[g["app"]]["icon"]}?v=5" alt="" width="56" height="56"><div><h3>{e(g["title"])}</h3><p class="app-kicker">{e(g["app_name"])}</p></div></div><p class="app-pitch">{e(g["desc"])}</p><span class="app-go">Read the guide</span></a>''' for g in GUIDES)
+    body = page_hero("Guides", "How-to guides", "Plain, honest guides for everyday PC jobs. Each one covers the free built-in options first, then shows how our app does it.") +         f'<section class="section"><div class="wrap"><div class="catalogue catalogue--2">{cards}</div></div></section>'
+    return shell("How-to guides | SC Software", "Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.",
+                 "guides.html", body)
 
 
 def main():

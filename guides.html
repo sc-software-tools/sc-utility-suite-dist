@@ -1,76 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How-to Guides | SC Utility Suite</title>
-  <meta name="description" content="Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <link rel="canonical" href="https://apps.scsoftwarehq.com/guides.html">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://apps.scsoftwarehq.com/guides.html">
-  <meta property="og:title" content="How-to Guides">
-  <meta property="og:description" content="Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.">
-  <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="shortcut icon" href="favicon.ico?v=5">
-  <link rel="stylesheet" href="style.css?v=20261122.1">
-  <link rel="stylesheet" href="assets/redesign.css?v=20261117.5">
-  <style>
-    .guide { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
-    .guide h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin-bottom: 12px; }
-    .guide h2 { font-size: 1.3rem; margin: 32px 0 10px; }
-    .guide p, .guide li { line-height: 1.7; color: var(--text-secondary, #c7cbd4); }
-    .guide ol { padding-left: 22px; } .guide li { margin: 8px 0; }
-    .guide .updated { color: var(--text-muted, #8b90a0); font-size: 0.85rem; }
-    .guide-cta { margin: 28px 0; padding: 18px; border: 1px solid var(--border-subtle, #2a2f3a); border-radius: 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
-    .guide-faq { border-bottom: 1px solid var(--border-subtle, #2a2f3a); padding: 12px 0; }
-    .guide-faq summary { cursor: pointer; font-weight: 600; }
-    .guide code { background: rgba(255,255,255,0.07); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
-    .guide-more { margin-top: 40px; font-size: 0.92rem; }
-    .guide p a, .guide li a { color: #38BDF8; }
-  </style>
-<link rel="stylesheet" href="mobile.css?v=1">
-<script src="mobile.js?v=1" defer></script>
-<!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
-<style id="sc-family-css">.sc-family{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}.sc-family__in{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}.sc-family__in::-webkit-scrollbar{display:none}.sc-family a{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}.sc-family a:hover{color:#fff}.sc-family a[aria-current]{color:#fff}.sc-family a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}.sc-family .sc-family__home{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}.sc-family__dot{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}.sc-family .sc-family__home[aria-current]::after{left:13px;right:0}@media (max-width:640px){.sc-family a{min-height:34px;padding:0 8px;font-size:12.5px}}@media print{.sc-family{display:none}}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How-to guides | SC Software</title>
+<meta name="description" content="Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://apps.scsoftwarehq.com/guides.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=5">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=5">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.scsoftwarehq.com/guides.html">
+<meta property="og:title" content="How-to guides | SC Software">
+<meta property="og:description" content="Plain guides for everyday PC jobs: HEIC photos, PDFs, RAR and 7z archives and bootable USB drives.">
+<meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/sc.css?v=3">
+
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
+<script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body data-app-theme="HeicStudio">
+<body class="page">
+<style id="sc-family-css">.sc-family{background:rgba(0,0,0,.28);border-bottom:1px solid rgba(255,255,255,.06);font:500 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;position:relative;z-index:60}.sc-family__in{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none}.sc-family__in::-webkit-scrollbar{display:none}.sc-family a{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 10px;color:rgba(203,213,225,.62);text-decoration:none!important;white-space:nowrap;position:relative;transition:color .15s}.sc-family a:hover{color:#fff}.sc-family a[aria-current]{color:#fff}.sc-family a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:currentColor;opacity:.7}.sc-family .sc-family__home{margin-right:auto;padding-left:0;font-weight:700;color:rgba(255,255,255,.8)}.sc-family__dot{width:6px;height:6px;margin-right:7px;border-radius:50%;background:linear-gradient(135deg,#22c55e,#0ea5e9,#8b5cf6,#f59e0b)}.sc-family .sc-family__home[aria-current]::after{left:13px;right:0}@media (max-width:640px){.sc-family a{min-height:34px;padding:0 8px;font-size:12.5px}}@media print{.sc-family{display:none}}</style>
 <nav class="sc-family" aria-label="SC Software sites"><div class="sc-family__in"><a href="https://scsoftwarehq.com/" class="sc-family__home"><span class="sc-family__dot" aria-hidden="true"></span>SC Software</a><a href="https://apps.scsoftwarehq.com/" aria-current="page">Apps</a><a href="https://games.scsoftwarehq.com/">Games</a><a href="https://docs.scsoftwarehq.com/">Jira apps</a></div></nav>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="navbar">
-    <div class="nav-container container">
-      <a class="brand" href="index.html" aria-label="SC Software home"><img src="favicon-32x32.png" width="30" height="30" alt=""><span>SC Software</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html#applications">All 7 Apps</a>
-        <a href="guides.html">Guides</a>
-        <a href="heic-to-jpg.html">HEIC Studio</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="favicon.svg?v=5" alt="" width="32" height="32">SC Software <small>apps</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#applications">Apps</a><a href="index.html#suite">Utility Suite</a><a href="guides.html">Guides</a><a href="downloads.html">Downloads</a><a href="support.html">Support</a>
+    </nav>
+    <details class="menu"><summary>Menu <span aria-hidden="true">&#9776;</span></summary>
+      <nav class="menu-panel" aria-label="Main">
+        <a href="index.html#applications">All apps</a><a href="index.html#suite">SC Utility Suite</a><a href="guides.html">Guides</a><a href="downloads.html">Downloads</a><a href="support.html">Support</a><a href="privacy/">Privacy</a>
       </nav>
-      <a class="nav-download" href="heic-to-jpg.html#download">Download <span aria-hidden="true">↓</span></a>
+    </details>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Guides</p><h1>How-to guides</h1><p class="lead">Plain, honest guides for everyday PC jobs. Each one covers the free built-in options first, then shows how our app does it.</p></div></section><section class="section"><div class="wrap"><div class="catalogue catalogue--2"><a class="app-card" href="how-to-open-heic-on-windows.html" style="--app: 245, 158, 11"><div class="app-top"><img src="assets/icons/HeicStudio.png?v=5" alt="" width="56" height="56"><div><h3>How to Open and Convert HEIC Photos on Windows 10 and 11</h3><p class="app-kicker">HEIC Studio</p></div></div><p class="app-pitch">Three ways to open iPhone HEIC photos on a Windows PC: Microsoft&#x27;s extensions, an iPhone setting, or converting them to JPG offline with HEIC Studio.</p><span class="app-go">Read the guide</span></a><a class="app-card" href="how-to-merge-pdf-files-offline.html" style="--app: 56, 189, 248"><div class="app-top"><img src="assets/icons/PdfKnife.png?v=5" alt="" width="56" height="56"><div><h3>How to Merge PDF Files Offline on Windows and Linux</h3><p class="app-kicker">PDF Knife</p></div></div><p class="app-pitch">Combine several PDFs into one document without uploading them to a website. Step-by-step for Windows and Linux, plus how to split and extract pages.</p><span class="app-go">Read the guide</span></a><a class="app-card" href="how-to-open-rar-and-7z-files.html" style="--app: 16, 185, 129"><div class="app-top"><img src="assets/icons/ArchiveUnpacker.png?v=5" alt="" width="56" height="56"><div><h3>How to Open RAR and 7z Files on Windows and Linux</h3><p class="app-kicker">Archive Unpacker</p></div></div><p class="app-pitch">Open and extract RAR, 7z, ZIP, TAR and GZ archives on Windows 10, Windows 11 and Linux, including password-protected archives, without trial software.</p><span class="app-go">Read the guide</span></a><a class="app-card" href="how-to-make-a-bootable-usb.html" style="--app: 251, 146, 60"><div class="app-top"><img src="assets/icons/UsbFlasher.png?v=5" alt="" width="56" height="56"><div><h3>How to Make a Bootable USB Drive from an ISO (Windows and Linux)</h3><p class="app-kicker">USB Flasher</p></div></div><p class="app-pitch">Write a Linux or Windows ISO to a USB stick safely on Windows or Linux, verify it, and avoid erasing the wrong drive.</p><span class="app-go">Read the guide</span></a></div></div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="index.html"><img src="favicon.svg?v=5" alt="" width="32" height="32">SC Software</a><p>Offline apps for Windows, Linux and Android. Made in the UK.</p></div>
+      <div><h4>Apps</h4><ul><li><a href="index.html#applications">All apps</a></li><li><a href="index.html#suite">Utility Suite</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="guides.html">Guides</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="support.html">Support</a></li><li><a href="mailto:support@scsoftwarehq.com">Email us</a></li><li><a href="privacy/">Privacy</a></li></ul></div>
+      <div><h4>SC Software</h4><ul><li><a href="https://scsoftwarehq.com/">Home</a></li><li><a href="https://games.scsoftwarehq.com/">Games</a></li><li><a href="https://docs.scsoftwarehq.com/">Jira apps</a></li></ul></div>
     </div>
-  </header>
-  <main id="main">
-    <article class="guide">
-      <h1>How-to Guides</h1>
-      <p>Plain, honest guides for everyday PC jobs. Each one covers the free built-in options first.</p>
-      <ul style="list-style:none;padding:0;display:grid;gap:18px;">
-        <li><a href="how-to-open-heic-on-windows.html"><strong>How to Open and Convert HEIC Photos on Windows 10 and 11</strong></a><br><span>Three ways to open iPhone HEIC photos on a Windows PC: Microsoft&#x27;s extensions, an iPhone setting, or converting them to JPG offline with HEIC Studio.</span></li>
-        <li><a href="how-to-merge-pdf-files-offline.html"><strong>How to Merge PDF Files Offline on Windows and Linux</strong></a><br><span>Combine several PDFs into one document without uploading them to a website. Step-by-step for Windows and Linux, plus how to split and extract pages.</span></li>
-        <li><a href="how-to-open-rar-and-7z-files.html"><strong>How to Open RAR and 7z Files on Windows and Linux</strong></a><br><span>Open and extract RAR, 7z, ZIP, TAR and GZ archives on Windows 10, Windows 11 and Linux, including password-protected archives, without trial software.</span></li>
-        <li><a href="how-to-make-a-bootable-usb.html"><strong>How to Make a Bootable USB Drive from an ISO (Windows and Linux)</strong></a><br><span>Write a Linux or Windows ISO to a USB stick safely on Windows or Linux, verify it, and avoid erasing the wrong drive.</span></li>
-      </ul>
-    </article>
-  </main>
-  <footer class="footer">
-    <div class="container footer-content">
-      <div><a class="brand" href="index.html"><img src="favicon-32x32.png" width="24" height="24" alt=""><span>SC Software</span></a>
-        <p class="copyright">© 2026 SC Software</p></div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="index.html">Home</a><a href="guides.html">Guides</a><a href="privacy/">Privacy Policy</a><a href="mailto:support@scsoftwarehq.com">Contact</a>
-      <a href="https://games.scsoftwarehq.com/" target="_blank" rel="noopener noreferrer">SC Games</a><a href="https://docs.scsoftwarehq.com/" target="_blank" rel="noopener noreferrer">SC Engineering Suite</a></nav>
-    </div>
-    <p class="container trademark-note">Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
-  </footer>
-  <script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
+  </div>
+</footer>
+<script src="mobile.js?v=2"></script>
+<script src="assets/sc.js?v=3"></script>
 </body>
 </html>

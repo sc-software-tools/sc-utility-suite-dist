@@ -85,3 +85,26 @@
     }).observe(ctas);
   }
 })();
+
+/* Privacy and long pages: build the "on this page" list from the headings and highlight the current section. */
+(function () {
+  var toc = document.querySelector('.doc-toc'); if (!toc) return;
+  var hs = [].slice.call(document.querySelectorAll('.doc h2'));
+  hs.forEach(function (h, i) {
+    if (!h.id) h.id = 's-' + (i + 1);
+    var a = document.createElement('a'); a.href = '#' + h.id; a.textContent = h.textContent.replace(/^\d+\.\s*/, ''); toc.appendChild(a);
+  });
+  if (!('IntersectionObserver' in window)) return;
+  var links = [].slice.call(toc.querySelectorAll('a'));
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (l) {
+        var on = l.getAttribute('href') === '#' + e.target.id;
+        l.classList.toggle('on', on);
+        if (on && toc.scrollWidth > toc.clientWidth) toc.scrollTo({ left: l.offsetLeft - 8, behavior: 'smooth' });
+      });
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  hs.forEach(function (h) { io.observe(h); });
+})();
