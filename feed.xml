@@ -15,6 +15,20 @@
     <summary>All seven apps and SC Utility Suite, for Windows (installer or portable ZIP) and Linux (.deb, portable .tar.gz or AppImage). Also on the Microsoft Store and the Snap Store.</summary>
   </entry>
   <entry>
+    <title>SC Pulse Cut 1.1.3</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.1.3"/>
+    <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.1.3</id>
+    <updated>2026-12-13T20:38:54Z</updated>
+    <summary>SC Pulse Cut 1.1.3 for Windows and Linux: a free video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube, with no watermark. Premium (4K and 60 fps export, unlimited layers, every style) unlocks with a licence from https://scsoftware.gumroad.com/l/sc-pulse-cut.</summary>
+  </entry>
+  <entry>
+    <title>SC Software paid desktop apps 1.2.9</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.9"/>
+    <id>https://apps.scsoftwarehq.com/#release-expansion-v1.2.9</id>
+    <updated>2026-12-13T20:34:13Z</updated>
+    <summary>SC Creator Forge, SC FileFlow, SC PaperTrail, SC ROM &amp; Disc Smith and Pulse Studio 1.2.9 for Windows and Linux.</summary>
+  </entry>
+  <entry>
     <title>SC Pulse Cut 1.1.1</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.1.1"/>
     <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.1.1</id>
@@ -202,19 +216,5 @@
     <id>https://apps.scsoftwarehq.com/#release-suite-v1.0.2</id>
     <updated>2026-11-13T17:07:30Z</updated>
     <summary>Seven practical Windows utilities, with the shared PRO upgrade window repaired and a suite-branded all-in-one installer.</summary>
-  </entry>
-  <entry>
-    <title>Media Trim v1.0.2 - PRO Batch Conversion &amp; Bundled FFmpeg</title>
-    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/media-trim-v1.0.2"/>
-    <id>https://apps.scsoftwarehq.com/#release-media-trim-v1.0.2</id>
-    <updated>2026-11-13T12:47:45Z</updated>
-    <summary>Media Trim 1.0.2 restores a dedicated PRO batch workspace alongside the classic single-file video trimmer and audio extractor.</summary>
-  </entry>
-  <entry>
-    <title>SC Utility Suite v1.0.1</title>
-    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/v1.0.1"/>
-    <id>https://apps.scsoftwarehq.com/#release-v1.0.1</id>
-    <updated>2026-11-11T14:24:42Z</updated>
-    <summary>Standalone v1.0.1 release. Microsoft Store packages use package identity 1.0.1.0 and remain in the existing certification submission; they predate the latest standalone binaries.</summary>
   </entry>
 </feed>
