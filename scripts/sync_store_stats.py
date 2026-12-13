@@ -191,6 +191,54 @@ def failure_totals(failures):
     return crashes, hangs
 
 
+def fetch_play_stats():
+    """Google Play (Android apps and games): crash and ANR rates when Google has enough users to publish them, and the
+    individual error reports (errorIssues) for every app. Key: PLAY_REPORTING_KEY (service account JSON). Added 13 Dec 2026."""
+    raw = os.environ.get("PLAY_REPORTING_KEY", "")
+    if not raw:
+        return previous_payload_section("play") or {"configured": False, "apps": []}
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import AuthorizedSession
+        creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=["https://www.googleapis.com/auth/playdeveloperreporting"])
+        s = AuthorizedSession(creds)
+        base = "https://playdeveloperreporting.googleapis.com/v1beta1/"
+        apps = s.get(base + "apps:search?pageSize=100", timeout=30).json().get("apps", [])
+        end = datetime.utcnow() - timedelta(days=2)
+        start = end - timedelta(days=28)
+        span = {"startTime": {"year": start.year, "month": start.month, "day": start.day}, "endTime": {"year": end.year, "month": end.month, "day": end.day}}
+        out = []
+        for a in apps:
+            row = {"name": a.get("displayName"), "package": a.get("packageName"), "crashes": 0, "anrs": 0, "crash_rate": None, "anr_rate": None, "issues": []}
+            for metric_set, metric, key in (("crashRateMetricSet", "userPerceivedCrashRate", "crash_rate"), ("anrRateMetricSet", "userPerceivedAnrRate", "anr_rate")):
+                try:
+                    r = s.post(f"{base}{a['name']}/{metric_set}:query", json={"timelineSpec": dict(span, aggregationPeriod="DAILY"), "metrics": [metric]}, timeout=30).json()
+                    vals = [float(m["decimalValue"]["value"]) for rw in r.get("rows", []) for m in rw.get("metrics", []) if m.get("decimalValue", {}).get("value") is not None]
+                    if vals:
+                        row[key] = round(sum(vals) / len(vals) * 100, 2)
+                except Exception:
+                    pass
+            try:
+                params = {"pageSize": 50, "interval.startTime.year": 2026, "interval.startTime.month": 7, "interval.startTime.day": 1,
+                          "interval.endTime.year": end.year, "interval.endTime.month": end.month, "interval.endTime.day": end.day}
+                for i in s.get(f"{base}{a['name']}/errorIssues:search", params=params, timeout=30).json().get("errorIssues", []):
+                    n = int(i.get("errorReportCount") or 0)
+                    if i.get("type") == "ANR":
+                        row["anrs"] += n
+                    else:
+                        row["crashes"] += n
+                    row["issues"].append({"type": i.get("type"), "reports": n, "cause": (i.get("cause") or "")[:160], "location": (i.get("location") or "")[:120],
+                                          "version": (i.get("lastAppVersion") or {}).get("versionCode")})
+            except Exception:
+                pass
+            out.append(row)
+            time.sleep(0.3)
+        return {"configured": True, "apps": out, "as_of": end.strftime("%Y-%m-%d")}
+    except Exception as e:
+        print(f"Play stats unavailable: {e}")
+        return previous_payload_section("play") or {"configured": False, "apps": []}
+
+
 def fetch_github_downloads():
     """Download counts for every release asset (server-side, with the workflow's GITHUB_TOKEN, so visitors' browsers
     never hit GitHub's 60-requests-per-hour anonymous limit). Keeps the last published numbers if GitHub fails."""
@@ -574,6 +622,7 @@ def main():
         "paid_apps": paid_apps,
         "snap": fetch_snap_stats(),
         "github": fetch_github_downloads(),
+        "play": fetch_play_stats(),
         "store_ledger": ledger
     }
     
