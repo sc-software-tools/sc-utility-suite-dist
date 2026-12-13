@@ -1,11 +1,11 @@
 {
-  "name": "SC Utility Suite",
-  "short_name": "SC Utilities",
-  "description": "Practical native Windows 10 & 11 desktop utilities for photos, files, video, PDFs, and disk images.",
+  "name": "SC Software apps",
+  "short_name": "SC apps",
+  "description": "Offline apps for Windows, Linux and Android: edit video, make music, convert photos, tame PDFs, tidy folders and more.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0d1117",
-  "theme_color": "#0078d4",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
   "icons": [
     {
       "src": "favicon-32x32.png",
