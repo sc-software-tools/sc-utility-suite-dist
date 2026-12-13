@@ -84,8 +84,41 @@ GUIDES = [
   faq=[("Is it free?", "Writing and verifying one drive at a time is free. A one-time PRO upgrade writes several drives at once and backs up a USB drive to an image."),
        ("Can it erase my hard drive by mistake?", "It only lists removable USB drives and asks you to confirm the exact one."),
        ("Does it work on Linux?", "Yes, as a snap, a .deb or a portable .tar.gz.")]),
+ dict(slug="how-to-convert-iso-to-chd", app="RomDiscSmith", app_name="SC ROM & Disc Smith", landing="chd-converter.html", updated="2026-12-13", cta="Pay once, works offline and runs on Windows and Linux.",
+  title="How to Shrink PS1, PS2 and Other Disc Images to CHD (Windows and Linux)",
+  desc="Convert ISO and BIN/CUE game disc images to CHD to save space, check they converted perfectly, and turn them back whenever you need. Command line and desktop options.",
+  intro="If you play games you own on an emulator, each disc is a big image file. CHD is a compressed disc format most emulators open directly, often at around half the size, with nothing lost. Here are two ways to convert your collection.",
+  sections=[
+   ("What is CHD, and is it safe?", "CHD (Compressed Hunks of Data) came from the MAME project. It is lossless: the game data inside is exactly the same as the original disc image, and you can turn a CHD back into an ISO or BIN at any time. Popular emulators such as DuckStation, PCSX2, Flycast and many RetroArch cores load CHD files directly."),
+   ("Option 1: chdman on the command line (free)", "MAME ships a tool called <code>chdman</code>. For a CD game run <code>chdman createcd -i game.cue -o game.chd</code>; for a DVD game such as most PS2 titles, recent versions use <code>chdman createdvd -i game.iso -o game.chd</code>. It is powerful, but you convert one file at a time unless you write a script, and you need to check each result yourself."),
+   ("Option 2: a desktop app that converts and checks in batches", "<a href=\"chd-converter.html\">SC ROM &amp; Disc Smith</a> converts ISO and single-track BIN/CUE images to CHD in batches, even straight from ZIP or 7z archives, and can check every CHD after it is made. It can also verify existing CHDs and convert them back. Multi-track audio CDs, RVZ and WIA images are inspected but not converted, and the app tells you so; use chdman for those."),
+  ],
+  steps=[("Install SC ROM & Disc Smith", "Buy it once from the SC ROM & Disc Smith page and download it for Windows or Linux."),
+         ("Add your disc images", "Drag ISO or BIN/CUE files, a whole folder, or ZIP and 7z archives into the window."),
+         ("Turn on the check", "Leave the check after conversion switched on so every CHD is proved complete and matching."),
+         ("Convert", "Start the batch. Each CHD is saved next to the original, or in the folder you choose."),
+         ("Load the CHD in your emulator", "Point your emulator at the new CHD files. Delete the originals only once you are happy.")],
+  faq=[("Does converting to CHD lose quality?", "No. CHD compression is lossless, and you can convert a CHD back to an ISO or BIN file at any time."),
+       ("How much space does it save?", "It depends on the game. Many discs end up around half their original size; discs that are already full of compressed video save less."),
+       ("Can I convert multi-track audio CDs?", "SC ROM & Disc Smith inspects them but does not convert them. Use MAME's chdman for those discs.")]),
+ dict(slug="how-to-find-duplicate-photos-and-files", app="DupScrub", app_name="Dup Scrub", landing="duplicate-finder.html", updated="2026-12-13",
+  title="How to Find and Delete Duplicate Photos and Files on Windows (Free)",
+  desc="Find exact duplicate photos, videos and downloads on Windows or Linux, even with different file names, and clear them safely to the Recycle Bin. Free and offline.",
+  intro="Repeated phone backups, the same download saved three times, copies of copies: duplicates quietly eat gigabytes. Windows has no built-in duplicate finder, so here's how to track them down safely.",
+  sections=[
+   ("Exact duplicates vs similar photos", "An exact duplicate is the same file byte for byte, even if it has a different name or sits in another folder. A similar photo (resized, edited or a burst shot) is a different file. Exact-duplicate finders are the safe place to start, because removing an exact copy never loses anything."),
+   ("On Linux there are command line tools", "Tools such as <code>fdupes</code> and <code>rmlint</code> find exact duplicates from a terminal. Dup Scrub does the same with a visual review, on Linux and Windows."),
+   ("Always keep a way back", "Whatever tool you use, make sure removed files go to the Recycle Bin (or Trash) rather than being deleted permanently, so a wrong click can be undone. <a href=\"duplicate-finder.html\">Dup Scrub</a> does this by default."),
+  ],
+  steps=[("Install Dup Scrub", "Free from the Microsoft Store, the Snap Store, or as an installer, portable ZIP or Linux package from the Dup Scrub page."),
+         ("Choose where to look", "Pick a folder, your user folder or an external drive."),
+         ("Scan", "Dup Scrub matches file sizes, then samples, then compares full SHA-256 hashes, so only true byte-for-byte copies are shown."),
+         ("Review each group", "See the copies side by side and choose which ones to keep."),
+         ("Recycle the extras", "Clean up the copies you don't need. They go to the Recycle Bin, so you can restore them if you change your mind.")],
+  faq=[("Is it free?", "Yes. The free edition scans whole drives, finds exact duplicates and recycles them safely. A one-time PRO upgrade adds one-click selection across all groups and bulk cleaning."),
+       ("Will it find photos with different file names?", "Yes. It compares the actual file contents, not the names."),
+       ("Can it delete the wrong file?", "Files go to the Recycle Bin rather than being deleted permanently, so you can restore anything from there.")]),
 ]
-
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -105,12 +138,12 @@ def page(g):
     steps = "\n".join(f'<li><h3>{e(n)}</h3><p>{e(t)}</p></li>' for n, t in g["steps"])
     faqs = "\n".join(f'<details><summary>{e(q)}</summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in g["faq"])
     others = "".join(f'<a class="p-other" href="{o["slug"]}.html" style="--app: {APP[o["app"]]["rgb"]}"><img src="{APP[o["app"]]["icon"]}?v=5" alt="" width="40" height="40"><span><b>{e(o["title"].split(" (")[0])}</b><small>{e(o["app_name"])}</small></span></a>' for o in GUIDES if o is not g)
-    body = f"""{page_hero("Guide · Updated " + UPDATED, g["title"], e(g["intro"]))}
+    body = f"""{page_hero("Guide · Updated " + g.get("updated", UPDATED), g["title"], e(g["intro"]))}
 <section class="section doc-section"><div class="wrap doc">
 {sections}
 <h2>Step by step with {e(g["app_name"])}</h2>
 <ol class="p-steps p-steps--list">{steps}</ol>
-<div class="doc-cta" style="--app: {app["rgb"]}"><img src="{app["icon"]}?v=5" alt="" width="56" height="56"><div><b>{e(g["app_name"])}</b><p>Free, works offline and runs on Windows and Linux.</p></div><a class="btn btn--primary" href="{g["landing"]}">Get {e(g["app_name"])}</a></div>
+<div class="doc-cta" style="--app: {app["rgb"]}"><img src="{app["icon"]}?v=5" alt="" width="56" height="56"><div><b>{e(g["app_name"])}</b><p>{e(g.get("cta", "Free, works offline and runs on Windows and Linux."))}</p></div><a class="btn btn--primary" href="{g["landing"]}">Get {e(g["app_name"])}</a></div>
 <h2>Questions</h2>
 <div class="faq">{faqs}</div>
 <h2>More guides</h2>
