@@ -26,9 +26,9 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="{url}">
-<link rel="icon" type="image/svg+xml" href="{b}favicon.svg?v=5">
-<link rel="icon" type="image/png" sizes="32x32" href="{b}favicon-32x32.png?v=5">
-<link rel="apple-touch-icon" sizes="180x180" href="{b}apple-touch-icon.png?v=5">
+<link rel="icon" type="image/svg+xml" href="{b}favicon.svg?v=6">
+<link rel="icon" type="image/png" sizes="32x32" href="{b}favicon-32x32.png?v=6">
+<link rel="apple-touch-icon" sizes="180x180" href="{b}apple-touch-icon.png?v=6">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{E(title)}">
@@ -46,7 +46,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="logo" href="{b}index.html"><img src="{b}favicon.svg?v=5" alt="" width="32" height="32">SC Software <small>apps</small></a>
+    <a class="logo" href="{b}index.html"><img src="{b}favicon.svg?v=6" alt="" width="32" height="32">SC Software <small>apps</small></a>
     <nav class="nav" aria-label="Main">
       <a href="{b}index.html#applications">Apps</a><a href="{b}index.html#suite">Utility Suite</a><a href="{b}guides.html">Guides</a><a href="{b}downloads.html">Downloads</a><a href="{b}support.html">Support</a>
     </nav>
@@ -63,7 +63,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div><a class="logo" href="{b}index.html"><img src="{b}favicon.svg?v=5" alt="" width="32" height="32">SC Software</a><p>Offline apps for Windows, Linux and Android. Made in the UK.</p></div>
+      <div><a class="logo" href="{b}index.html"><img src="{b}favicon.svg?v=6" alt="" width="32" height="32">SC Software</a><p>Offline apps for Windows, Linux and Android. Made in the UK.</p></div>
       <div><h4>Apps</h4><ul><li><a href="{b}index.html#applications">All apps</a></li><li><a href="{b}index.html#suite">Utility Suite</a></li><li><a href="{b}downloads.html">Downloads</a></li><li><a href="{b}guides.html">Guides</a></li></ul></div>
       <div><h4>Help</h4><ul><li><a href="{b}support.html">Support</a></li><li><a href="mailto:support@scsoftwarehq.com">Email us</a></li><li><a href="{b}privacy/">Privacy</a></li></ul></div>
       <div><h4>SC Software</h4><ul><li><a href="https://scsoftwarehq.com/">Home</a></li><li><a href="https://games.scsoftwarehq.com/">Games</a></li><li><a href="https://suite.scsoftwarehq.com/">Jira apps</a></li></ul></div>
