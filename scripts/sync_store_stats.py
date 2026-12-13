@@ -274,7 +274,7 @@ CLOUDFLARE_ACCOUNT = "89197b0746ec7762dae85777ab7d31bb"   # not secret; the toke
 
 def fetch_cloudflare():
     """Cloudflare Web Analytics (privacy-friendly, no cookies) for the SC sites: page views and visits per site, last 30 days."""
-    token = os.environ.get("CLOUDFLARE_ANALYTICS_TOKEN", "")
+    token = os.environ.get("CLOUDFLARE_ANALYTICS_TOKEN", "").replace("Feff", "").strip()   # PowerShell may prepend a BOM
     if not token:
         return previous_payload_section("cloudflare") or {"configured": False}
     end = datetime.utcnow().date(); start = end - timedelta(days=29)
