@@ -52,7 +52,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add ecosystem-data.enc.json stats.html
+          git add ecosystem-data.enc.json   # stats.html is only a redirect now (the dashboard is scsoftwarehq.com/stats/)
           git rm -q --cached --ignore-unmatch store-stats.json ecosystem-data.json
           git diff-index --quiet HEAD && exit 0
           git commit -q -m "Auto-sync Microsoft Store and Gumroad analytics"
