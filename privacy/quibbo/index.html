@@ -42,8 +42,8 @@
   </div>
 </header>
 <main id="main">
-<section class="page-hero"><div class="wrap"><p class="eyebrow">Privacy</p><h1>Quibbo privacy policy</h1><p class="lead">Effective 17 December 2026. Quibbo is an assistant whose AI runs on your phone. What it reads stays on your phone: we never receive your messages, contacts, calendar or documents.</p></div></section><section class="section doc-section"><div class="wrap doc-layout"><nav class="doc-toc" aria-label="On this page"></nav><div class="doc"><div class="doc-callout">
-      <strong>In short:</strong> Quibbo's AI runs on your own phone. Your notifications, messages, contacts, calendar, documents and voice are read and processed on the phone and are never sent to us or anyone else. Quibbo contains no advertising and no tracking. It goes online only to download its AI model, to check a Pro purchase with Google Play, and for the anonymous diagnostics of Google's on-phone text recognition (section 5).
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Privacy</p><h1>Quibbo privacy policy</h1><p class="lead">Effective 17 December 2026 (updated the same day for weather outfits). Quibbo is an assistant whose AI runs on your phone. What it reads stays on your phone: we never receive your messages, contacts, calendar or documents.</p></div></section><section class="section doc-section"><div class="wrap doc-layout"><nav class="doc-toc" aria-label="On this page"></nav><div class="doc"><div class="doc-callout">
+      <strong>In short:</strong> Quibbo's AI runs on your own phone. Your notifications, messages, contacts, calendar, documents and voice are read and processed on the phone and are never sent to us or anyone else. Quibbo contains no advertising and no tracking. It goes online only to download its AI model, to check a Pro purchase with Google Play, for the anonymous diagnostics of Google's on-phone text recognition, and, only if you turn on weather outfits, to look up the weather for a town you choose (section 5).
     </div>
 
     <h2>1. Who we are</h2>
@@ -63,6 +63,7 @@
 
     <h2>3. Where your data is kept</h2>
     <p>Everything Quibbo keeps (reply cards, your activity history, routines you teach, Vault text, your settings and per-person choices) is stored only on your phone, encrypted with a key held in Android's Keystore. We have no copy of any of it and no account system. You can delete all of it in Quibbo under Control, "Erase everything I've stored". Uninstalling Quibbo removes the rest.</p>
+    <p>A few things are worked out on the phone and never leave it: Quibbo's own look and personality come from a random number made when you install it (no device identifier is used), and the outfits "picked for you" come from the kinds of apps on your phone. App names are never stored or sent.</p>
     <p>Android backup is not used for Quibbo's data.</p>
 
     <h2>4. Messages Quibbo sends for you</h2>
@@ -74,6 +75,7 @@
       <li><strong>The AI model download:</strong> once, when you set Quibbo up or choose a different model size, the model file (about 1 to 2.5 GB) is downloaded from Hugging Face and checked against a fixed fingerprint. Hugging Face sees the connection like any web server does.</li>
       <li><strong>Pro purchases:</strong> Google Play handles the purchase and tells Quibbo whether you own Pro. We never see your card details.</li>
       <li><strong>Text recognition diagnostics:</strong> Quibbo uses Google's ML Kit to read text from photos and scanned documents on the phone. The images and text never leave the phone, but ML Kit sends Google anonymous diagnostics: device model and Android version, Quibbo's package name and version, a per-installation identifier that does not identify you, and performance and error figures. Google uses this to keep ML Kit working and does not share it. It is sent encrypted.</li>
+      <li><strong>Weather outfits (optional):</strong> if you turn on weather outfits, you type a town once. Quibbo looks it up with Open-Meteo's free geocoding service, then asks Open-Meteo for that town's current weather (using the town's coordinates rounded to about 1 km) at most once an hour, only while Quibbo is on your screen. Quibbo never uses your phone's location and doesn't ask for location permission. Only the town, its coordinates and the last reading are kept, on your phone. Open-Meteo sees the request like any web server does. Turn weather outfits off and nothing more is sent.</li>
       <li><strong>Links and apps you open:</strong> when Quibbo opens another app or a web link for you (for example directions in your maps app), that app or website handles it under its own privacy policy.</li>
     </ul>
 
