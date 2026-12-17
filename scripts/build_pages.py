@@ -90,6 +90,14 @@ def privacy(base, path):
                  path, body, base=base)
 
 
+def quibbo_privacy():
+    base = "../../"
+    body = page_hero("Privacy", "Quibbo privacy policy", DATA["quibbo_privacy_lead"]) + \
+        f'<section class="section doc-section"><div class="wrap doc-layout"><nav class="doc-toc" aria-label="On this page"></nav><div class="doc">{DATA["quibbo_privacy_html"].replace("{base}", "../")}</div></div></section>'
+    return shell("Quibbo privacy policy | SC Software", "Quibbo's AI runs on your phone: what it reads stays there. What it reads, where it is kept, and the few times it goes online.",
+                 "privacy/quibbo/", body, base=base)
+
+
 def write(rel, text):
     open(os.path.join(ROOT, rel), "w", encoding="utf-8", newline="\n").write(text)
     print("built", rel)
@@ -99,3 +107,5 @@ write("downloads.html", downloads())
 write("support.html", support())
 write(os.path.join("privacy", "index.html"), privacy("../", "privacy/"))
 write("privacy.html", privacy("", "privacy/"))
+os.makedirs(os.path.join(ROOT, "privacy", "quibbo"), exist_ok=True)
+write(os.path.join("privacy", "quibbo", "index.html"), quibbo_privacy())
