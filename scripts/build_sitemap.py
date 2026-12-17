@@ -23,7 +23,7 @@ def lastmod(rel):
 
 
 pages = []
-for path in sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "privacy", "index.html"))):
+for path in sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "privacy", "index.html")) + glob.glob(os.path.join(ROOT, "privacy", "quibbo", "index.html"))):
     rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
     if rel in ("404.html", "privacy.html") or rel.startswith("google"):
         continue
