@@ -118,7 +118,41 @@
    "intro_html": "The editor is free, with no watermark. <a href=\"https://scsoftware.gumroad.com/l/sc-pulse-cut\" rel=\"noopener\" target=\"_blank\">Premium</a> is a one-time purchase that unlocks 4K and 60 fps export, unlimited layers and every style. After buying, click Go Premium in the app and paste the licence key from your receipt. No subscription and no adverts.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/sc-pulse-cut-premium-for-android",
+   "price": "$9.99",
+   "edition": "Premium"
+  },
+  "youtube": {
+   "main": {
+    "id": "kPAMSbPLRD0",
+    "title": "SC Pulse Cut for Windows and Linux: a free video editor for Shorts, Reels and TikTok",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "R60VfBFHh-E",
+     "title": "SC Pulse Cut: edit TikToks, Shorts and Reels, with auto captions and cuts on the beat",
+     "short": false
+    },
+    {
+     "id": "j9yz0UbIeHA",
+     "title": "How to edit a Short with titles, captions and music in SC Pulse Cut (step by step)",
+     "short": false
+    },
+    {
+     "id": "RTeT_baFw78",
+     "title": "8 clips and a song, cut on the beat in seconds",
+     "short": true
+    },
+    {
+     "id": "xJlWSeF20kQ",
+     "title": "Music for your videos, free to use, right in the editor",
+     "short": true
+    }
+   ]
+  }
  },
  "heic-studio": {
   "page": "heic-to-jpg.html",
@@ -251,12 +285,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "ROld8b81A5Q",
+     "vid": "3QhdrIA-KZY",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/HeicStudio/short.mp4",
-   "short_link": "https://youtube.com/shorts/5U0EqbCI2GE",
+   "short_link": "https://youtube.com/shorts/XfGiEvtQF3o",
    "poster": "assets/gumroad-covers/HeicStudio.png"
   },
   "pricing": {
@@ -328,7 +362,31 @@
     "q": "What formats can HEIC Studio convert to?",
     "a": "You can convert HEIC, HEIF, WebP, and AVIF files into standard JPG or PNG images."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/heic-studio-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "jdNNNWvYssU",
+    "title": "How to convert iPhone HEIC photos to JPG for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "3QhdrIA-KZY",
+     "title": "HEIC Studio: convert iPhone HEIC photos to JPG free (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "KHTDIvU-fOI",
+     "title": "Open iPhone HEIC photos on your PC, free (Windows and Linux)",
+     "short": true
+    }
+   ]
+  }
  },
  "pdf-knife": {
   "page": "pdf-tools.html",
@@ -461,12 +519,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "ymDUY4EcBzs",
+     "vid": "o0PlSI002dI",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/PdfKnife/short.mp4",
-   "short_link": "https://youtube.com/shorts/sqULGx948nY",
+   "short_link": "https://youtube.com/shorts/Tp4EgWGeRAU",
    "poster": "assets/gumroad-covers/PdfKnife.png"
   },
   "pricing": {
@@ -538,7 +596,31 @@
     "q": "Can I reorder pages before merging?",
     "a": "Yes. Drag and drop PDF files in your list to arrange them into the exact sequence you want before generating the combined document."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/pdf-knife-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "bPDzAB1HSkY",
+    "title": "How to merge PDF files for free, offline (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "o0PlSI002dI",
+     "title": "PDF Knife: merge and split PDF files free and offline (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "XMItgELg5y4",
+     "title": "Merge PDFs on your PC without uploading them",
+     "short": true
+    }
+   ]
+  }
  },
  "media-trim": {
   "page": "video-trimmer.html",
@@ -671,12 +753,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "y_Cted3elow",
+     "vid": "jLCMtbJ0iVQ",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/MediaTrim/short.mp4",
-   "short_link": "https://youtube.com/shorts/QE6QzP195PE",
+   "short_link": "https://youtube.com/shorts/06-MD5GWcBM",
    "poster": "assets/gumroad-covers/MediaTrim.png"
   },
   "pricing": {
@@ -748,7 +830,31 @@
     "q": "Does Media Trim compress videos for Discord or email?",
     "a": "Yes. You can trim away dead air and choose optimized export presets to reduce file size while maintaining clean visual quality."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/media-trim-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "mgaMDmwg84w",
+    "title": "How to trim a video and save the audio as MP3 for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "jLCMtbJ0iVQ",
+     "title": "Media Trim: trim video and save the audio as MP3, free (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "7FSU0mgNBGY",
+     "title": "Trim a video and save the audio as MP3 on your PC",
+     "short": true
+    }
+   ]
+  }
  },
  "sc-pulse-studio": {
   "page": "pulse-studio.html",
@@ -874,7 +980,36 @@
    "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/pulse-studio-for-android",
+   "price": "$14.99",
+   "edition": ""
+  },
+  "youtube": {
+   "main": {
+    "id": "gFvwextVIR8",
+    "title": "Pulse Studio: make dance tracks from loops, pads and any instrument",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "XVCw7hCqf0g",
+     "title": "How to start a track in Pulse Studio (step by step)",
+     "short": false
+    },
+    {
+     "id": "Xe7Uj_IgRow",
+     "title": "Make a track in minutes, fully offline",
+     "short": true
+    },
+    {
+     "id": "NmTA8fHMFh4",
+     "title": "Pulse Studio 1.2.9: slice, undo and loop on Android",
+     "short": true
+    }
+   ]
+  }
  },
  "sc-creator-forge": {
   "page": "creator-forge.html",
@@ -994,7 +1129,31 @@
    "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/sc-creator-forge-for-android",
+   "price": "$14.99",
+   "edition": ""
+  },
+  "youtube": {
+   "main": {
+    "id": "5_wmT8Aj_kE",
+    "title": "SC Creator Forge: YouTube thumbnails and social artwork in every size",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "opfsg-RbX0A",
+     "title": "How to make YouTube thumbnails in every size (step by step)",
+     "short": false
+    },
+    {
+     "id": "mfWqjYpbwmo",
+     "title": "One photo, every size: thumbnails in one tap",
+     "short": true
+    }
+   ]
+  }
  },
  "screen-lens": {
   "page": "screen-recorder.html",
@@ -1127,12 +1286,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "-GRiY58d5eo",
+     "vid": "EaKVmqxBoBI",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/ScreenLens/short.mp4",
-   "short_link": "https://youtube.com/shorts/sKfmMZEzvUw",
+   "short_link": "https://youtube.com/shorts/wMGP1COnW5s",
    "poster": "assets/gumroad-covers/ScreenLens.png"
   },
   "pricing": {
@@ -1204,7 +1363,31 @@
     "q": "Does it record system audio and microphone?",
     "a": "Yes. You can select your audio input device to record clear voiceovers or system sound alongside your screen."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/screen-lens-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "rBtrbNezcWQ",
+    "title": "How to record your screen as MP4 or GIF for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "EaKVmqxBoBI",
+     "title": "Screen Lens: free screen recorder for MP4 and GIF (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "oHXOOtj0A7g",
+     "title": "Record your PC screen as MP4 or GIF, no watermark",
+     "short": true
+    }
+   ]
+  }
  },
  "sc-paper-trail": {
   "page": "receipt-organizer.html",
@@ -1316,7 +1499,31 @@
    "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/sc-papertrail-for-android",
+   "price": "$19.99",
+   "edition": ""
+  },
+  "youtube": {
+   "main": {
+    "id": "r-pKXy5Ooxc",
+    "title": "SC PaperTrail: turn receipts into searchable PDFs",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "Rc_ghrQPz4Q",
+     "title": "How to organise your receipts on your phone (step by step)",
+     "short": false
+    },
+    {
+     "id": "QrspyKGTLyo",
+     "title": "Shoebox full of receipts? Snap them, search them",
+     "short": true
+    }
+   ]
+  }
  },
  "archive-unpacker": {
   "page": "archive-extractor.html",
@@ -1449,12 +1656,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "ZyScf7TUhJM",
+     "vid": "5Ixe3fbA150",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/ArchiveUnpacker/short.mp4",
-   "short_link": "https://youtube.com/shorts/gPr1moco9fs",
+   "short_link": "https://youtube.com/shorts/UGaXhFa8Ts0",
    "poster": "assets/gumroad-covers/ArchiveUnpacker.png"
   },
   "pricing": {
@@ -1526,7 +1733,31 @@
     "q": "Will it ever show trial expiration popups?",
     "a": "Never. The free version remains permanently free for standard single-archive decompression without nag dialogs."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/archive-unpacker-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "6YXNQF2jY00",
+    "title": "How to open a ZIP, RAR or 7z file for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "5Ixe3fbA150",
+     "title": "Archive Unpacker: open ZIP, RAR and 7z files free (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "lQMPMO7_l0I",
+     "title": "Open RAR and 7z files on Windows and Linux, free",
+     "short": true
+    }
+   ]
+  }
  },
  "sc-file-flow": {
   "page": "file-organizer.html",
@@ -1646,7 +1877,31 @@
    "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/sc-fileflow-for-android",
+   "price": "$19.99",
+   "edition": ""
+  },
+  "youtube": {
+   "main": {
+    "id": "NEf_nwvyS9s",
+    "title": "SC FileFlow: tidy your Downloads folder, with preview and undo",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "phc63M6DC0A",
+     "title": "How to organise your Downloads folder automatically (step by step)",
+     "short": false
+    },
+    {
+     "id": "7wecYx1KYcI",
+     "title": "Downloads folder chaos? Tidy it in one tap",
+     "short": true
+    }
+   ]
+  }
  },
  "dup-scrub": {
   "page": "duplicate-finder.html",
@@ -1779,12 +2034,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "B2i0ye9X4G4",
+     "vid": "nJbK5zsJQr4",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/DupScrub/short.mp4",
-   "short_link": "https://youtube.com/shorts/kp342Z-HX4w",
+   "short_link": "https://youtube.com/shorts/vQ_WacDi8ac",
    "poster": "assets/gumroad-covers/DupScrub.png"
   },
   "pricing": {
@@ -1856,7 +2111,31 @@
     "q": "Can it find duplicate photos with different filenames?",
     "a": "Yes. Because Dup Scrub inspects actual file content rather than just filenames, identical photos downloaded under different names will be accurately matched."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/dup-scrub-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "4VSJHby51K8",
+    "title": "How to find duplicate photos and files for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "nJbK5zsJQr4",
+     "title": "Dup Scrub: find duplicate photos and files free (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "oJ-0IYyD5yE",
+     "title": "Find duplicate photos on your PC, free (Windows and Linux)",
+     "short": true
+    }
+   ]
+  }
  },
  "usb-flasher": {
   "page": "usb-imager.html",
@@ -1989,12 +2268,12 @@
     {
      "kind": "yt",
      "src": "",
-     "vid": "SDGugV7kNp4",
+     "vid": "DUhabHRiu2c",
      "label": "Watch on YouTube"
     }
    ],
    "short": "assets/videos/UsbFlasher/short.mp4",
-   "short_link": "https://youtube.com/shorts/cPwYQwpFAec",
+   "short_link": "https://youtube.com/shorts/gmVbQimv_mQ",
    "poster": "assets/gumroad-covers/UsbFlasher.png"
   },
   "pricing": {
@@ -2066,7 +2345,31 @@
     "q": "How does Drive Backup mode work?",
     "a": "In PRO mode, you can select any connected USB drive or microSD card and clone its raw partition structure and data into a single .IMG file on your computer for safekeeping."
    }
-  ]
+  ],
+  "android": {
+   "href": "https://scsoftware.itch.io/usb-flasher-pro-for-android",
+   "price": "$3.99",
+   "edition": "PRO"
+  },
+  "youtube": {
+   "main": {
+    "id": "MLfLPZ5unRc",
+    "title": "How to make a bootable Linux USB for free (step by step)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "DUhabHRiu2c",
+     "title": "USB Flasher: make a bootable Linux USB free (Windows, Linux, Android)",
+     "short": false
+    },
+    {
+     "id": "vxno6yrPB8Y",
+     "title": "Make a bootable USB on Windows or Linux, free",
+     "short": true
+    }
+   ]
+  }
  },
  "sc-rom-disc-smith": {
   "page": "chd-converter.html",
@@ -2182,6 +2485,30 @@
    "intro_html": "Buy it once and download it for Windows or Linux. No subscription and no adverts. After you buy, the download for Windows and Linux appears straight away and is emailed to you.",
    "cards": []
   },
-  "faq": []
+  "faq": [],
+  "android": {
+   "href": "https://scsoftware.itch.io/sc-rom-disc-smith-for-android",
+   "price": "$6.99",
+   "edition": ""
+  },
+  "youtube": {
+   "main": {
+    "id": "LUWyeLBZejU",
+    "title": "SC ROM & Disc Smith: shrink game disc images to CHD (Windows, Linux, Android)",
+    "short": false
+   },
+   "more": [
+    {
+     "id": "RDFlSgop41s",
+     "title": "How to convert ISO or BIN/CUE to CHD (step by step)",
+     "short": false
+    },
+    {
+     "id": "dBj-gq-A030",
+     "title": "Game disc images too big? Shrink them to CHD",
+     "short": true
+    }
+   ]
+  }
  }
 }

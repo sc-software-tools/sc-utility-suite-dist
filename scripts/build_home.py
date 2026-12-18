@@ -82,7 +82,7 @@ page = f'''<!DOCTYPE html>
 <meta property="og:description" content="{n_apps} offline apps for photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=6">
+<link rel="stylesheet" href="assets/sc.css?v=7">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {DATA["head_extra"]}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -202,7 +202,7 @@ page = f'''<!DOCTYPE html>
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="mobile.js?v=1"></script>
+<script src="mobile.js?v=3"></script>
 <script src="assets/sc.js?v=3"></script>
 </body>
 </html>

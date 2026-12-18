@@ -66,6 +66,37 @@ def files_block(ctas):
     return f'<div class="p-files">{rows}</div>' if rows else ""
 
 
+ANDROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28"><path fill="currentColor" d="M7.2 4.1 6 2.2l.8-.5 1.2 2a8 8 0 0 1 8 0l1.2-2 .8.5-1.2 1.9A7 7 0 0 1 20 10H4a7 7 0 0 1 3.2-5.9M8.5 7.2a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8m7 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8M4 11h16v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>'
+
+
+def android_what(a):
+    return f'the full {a["edition"]} version' if a["edition"] else "the full app"
+
+
+def android_block(app, a):
+    """Hero card: where to get the Android version (itch.io). On phones mobile.js shows the same link in its card instead."""
+    if not a:
+        return ""
+    return (f'<div class="p-android"><span class="p-android__icon">{ANDROID_SVG}</span><span class="p-android__text"><b>On Android?</b>'
+            f'<small>Get {android_what(a)} on itch.io for {E(a["price"])}. Pay once, keep it.</small></span>'
+            f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Get it for Android on itch.io</a></div>')
+
+
+def yt_url(v):
+    return ("https://youtube.com/shorts/" if v["short"] else "https://www.youtube.com/watch?v=") + v["id"]
+
+
+def watch_block(app, y):
+    """One click-to-load YouTube video (nothing loads from YouTube until it is pressed) plus links to the others."""
+    m = y["main"]
+    more = "".join(f'<li><a href="{E(yt_url(v))}" target="_blank" rel="noopener"><small>{"Short" if v["short"] else "Video"}</small>{E(v["title"])}</a></li>' for v in y["more"])
+    more_html = f'<div class="p-watch__more"><p class="p-watch__label">More on YouTube</p><ul>{more}</ul></div>' if more else ""
+    return (f'<div class="p-watch"><div class="video"><button type="button" class="video-frame" data-vid="{E(m["id"])}" aria-label="Play the video: {E(m["title"])}">'
+            f'<img src="{E(app["shot"])}" alt="" loading="lazy"></button><div class="video-title"><span>{E(m["title"])}</span>'
+            f'<a href="{E(yt_url(m))}" target="_blank" rel="noopener">Open on YouTube</a></div>'
+            f'<p class="p-watch__note">The video loads from YouTube only when you press play.</p></div>{more_html}</div>')
+
+
 def section_head(eyebrow, title, intro="", hid=""):
     i = f"<p>{E(intro)}</p>" if intro else ""
     ida = ' id="%s"' % hid if hid else ""
@@ -111,15 +142,21 @@ def build(app, p):
         mp4 = [t for t in v["tabs"] if t["kind"] == "mp4"]
         yt = next((t["vid"] for t in v["tabs"] if t["kind"] == "yt"), "")
         tabs = "".join(f'<button type="button" class="chip" aria-pressed="{"true" if i == 0 else "false"}" data-src="{E(t["src"])}">{E(re.sub(r"^[^A-Za-z]+", "", t["label"]))}</button>' for i, t in enumerate(mp4))
-        ytlink = f'<a class="p-yt" href="https://www.youtube.com/watch?v={E(yt)}" target="_blank" rel="noopener">Watch on YouTube</a>' if yt else ""
+        ytlink = f'<a class="p-yt" href="https://www.youtube.com/watch?v={E(yt)}" target="_blank" rel="noopener">Watch on YouTube</a>' if yt and not p.get("youtube") else ""
+        watch = f'<h3 class="p-watch__head">On YouTube</h3>{watch_block(app, p["youtube"])}' if p.get("youtube") else ""
         short = ""
         if v["short"]:
             sl = f'<a class="p-yt" href="{E(v["short_link"])}" target="_blank" rel="noopener">Open the Short on YouTube</a>' if v["short_link"] else ""
             short = f'<figure class="p-short"><div class="p-phone"><video controls muted loop playsinline preload="none" src="{E(v["short"])}" poster="{E(views[0]["src"])}"></video></div><figcaption>60-second tour {sl}</figcaption></figure>'
         poster = v["poster"] or views[0]["src"]
         out.append(f'''<section class="section" id="videos"><div class="wrap">{section_head("Watch", f"See {name} in action", "Plays right here. Open it on YouTube for the full channel.")}
-<div class="p-theater"><div class="p-main-video"><div class="chips p-vtabs" role="group" aria-label="Choose a video">{tabs}</div><video id="p-player" controls playsinline preload="none" poster="{E(poster)}" src="{E(mp4[0]["src"] if mp4 else "")}"></video>{ytlink}</div>{short}</div></div></section>''')
+<div class="p-theater"><div class="p-main-video"><div class="chips p-vtabs" role="group" aria-label="Choose a video">{tabs}</div><video id="p-player" controls playsinline preload="none" poster="{E(poster)}" src="{E(mp4[0]["src"] if mp4 else "")}"></video>{ytlink}</div>{short}</div>{watch}</div></section>''')
+    elif p.get("youtube"):
+        out.append(f'<section class="section" id="videos"><div class="wrap">{section_head("Watch it", f"See {name} in action", "Tap to play, or open any video on YouTube.")}{watch_block(app, p["youtube"])}</div></section>')
     pr = p["pricing"]
+    a = p.get("android")
+    and_line = f'On Android, get {android_what(a)} on itch.io for {a["price"]}.' if a else ""
+    and_btn = f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Android on itch.io</a>' if a else ""
     if pr:
         if pr["cards"]:
             cards = ""
@@ -127,12 +164,13 @@ def build(app, p):
                 li = "".join(f"<li>{E(x)}</li>" for x in c["items"])
                 btn = (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Get it free</a>' if not c["pro"] else
                        (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Upgrade in the Store app</a>' if store else "") +
-                       (f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener">Buy a PRO key</a>' if buy else ""))
+                       (f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener">Buy a PRO key</a>' if buy else "") + and_btn)
                 cards += f'''<div class="p-plan{" p-plan--pro" if c["pro"] else ""}"><p class="p-plan__badge">{E(c["badge"].capitalize())}</p><h3>{E(c["title"])}</h3><p class="p-plan__desc">{E(c["desc"])}</p><ul>{li}</ul><div class="p-plan__ctas">{btn}</div></div>'''
-            out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], pr["intro"])}<div class="p-plans">{cards}</div></div></section>')
+            out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], (pr["intro"] + " " + and_line).strip())}<div class="p-plans">{cards}</div></div></section>')
         else:
-            btns = primary + second
-            out.append(f'''<section class="section" id="pricing"><div class="wrap"><div class="p-pay"><div><p class="eyebrow">{E(pr["eyebrow"] or "Price")}</p><h2>{E(pr["title"])}</h2><p>{pr["intro_html"]}</p></div><div class="p-pay__ctas">{btns}</div></div></div></section>''')
+            btns = primary + second + and_btn
+            and_p = f"<p>{E(and_line)}</p>" if and_line else ""
+            out.append(f'''<section class="section" id="pricing"><div class="wrap"><div class="p-pay"><div><p class="eyebrow">{E(pr["eyebrow"] or "Price")}</p><h2>{E(pr["title"])}</h2><p>{pr["intro_html"]}</p>{and_p}</div><div class="p-pay__ctas">{btns}</div></div></div></section>''')
     if p["faq"]:
         faq = "".join(f'<details><summary>{E(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>' for q in p["faq"])
         out.append(f'<section class="section" id="faq"><div class="wrap">{section_head("Questions", "Good to know")}<div class="faq">{faq}</div></div></section>')
@@ -144,6 +182,7 @@ def build(app, p):
     sticky_href = store or buy
     sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a></div>''' if sticky_href else ""
     head = p["head"]
+    android_attr = ' data-android="%s"' % E(p["android"]["href"]) if p.get("android") else ""
     plat_html = "".join('<span class="p-plat">%s</span>' % x for x in plats.split(", "))
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -153,10 +192,10 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=6">
+<link rel="stylesheet" href="assets/sc.css?v=7">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
-<body class="product" style="--app: {app["rgb"]}">
+<body class="product" style="--app: {app["rgb"]}"{android_attr}>
 {HOME["family_bar"]}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
@@ -183,6 +222,7 @@ def build(app, p):
         <p class="lead">{E(p["desc"])}</p>
         <div class="hero-cta-group p-ctas" id="download">{primary}{second}</div>
         <div class="p-badges"><span class="badge{" badge--pay" if pay else ""}">{E(app["badge"])}</span>{plat_html}</div>
+        {android_block(app, p.get("android"))}
         {files_block(p["ctas"])}
         {winget}
         <ul class="p-notes">{notes}</ul>
@@ -209,7 +249,7 @@ def build(app, p):
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="mobile.js?v=2"></script>
+<script src="mobile.js?v=3"></script>
 <script src="assets/sc.js?v=3"></script>
 </body>
 </html>

@@ -98,7 +98,8 @@
    "badge": "Pay once",
    "platforms": [
     "windows",
-    "linux"
+    "linux",
+    "android"
    ],
    "hero": true,
    "orbit": true,
@@ -118,7 +119,8 @@
    "badge": "Pay once",
    "platforms": [
     "windows",
-    "linux"
+    "linux",
+    "android"
    ],
    "hero": true,
    "orbit": false,
@@ -159,7 +161,8 @@
    "badge": "Pay once",
    "platforms": [
     "windows",
-    "linux"
+    "linux",
+    "android"
    ],
    "hero": false,
    "orbit": true,
@@ -200,7 +203,8 @@
    "badge": "Pay once",
    "platforms": [
     "windows",
-    "linux"
+    "linux",
+    "android"
    ],
    "hero": false,
    "orbit": false,
@@ -262,7 +266,8 @@
    "badge": "Pay once",
    "platforms": [
     "windows",
-    "linux"
+    "linux",
+    "android"
    ],
    "hero": false,
    "orbit": false,
@@ -340,37 +345,37 @@
  ],
  "videos": [
   {
-   "id": "ROld8b81A5Q",
+   "id": "3QhdrIA-KZY",
    "title": "HEIC Studio",
    "thumb": "assets/posters/HeicStudio.jpg"
   },
   {
-   "id": "y_Cted3elow",
+   "id": "jLCMtbJ0iVQ",
    "title": "Media Trim",
    "thumb": "assets/posters/MediaTrim.jpg"
   },
   {
-   "id": "-GRiY58d5eo",
+   "id": "EaKVmqxBoBI",
    "title": "Screen Lens",
    "thumb": "assets/posters/ScreenLens.jpg"
   },
   {
-   "id": "ymDUY4EcBzs",
+   "id": "o0PlSI002dI",
    "title": "PDF Knife",
    "thumb": "assets/posters/PdfKnife.jpg"
   },
   {
-   "id": "ZyScf7TUhJM",
+   "id": "5Ixe3fbA150",
    "title": "Archive Unpacker",
    "thumb": "assets/posters/ArchiveUnpacker.jpg"
   },
   {
-   "id": "B2i0ye9X4G4",
+   "id": "nJbK5zsJQr4",
    "title": "Dup Scrub",
    "thumb": "assets/posters/DupScrub.jpg"
   },
   {
-   "id": "SDGugV7kNp4",
+   "id": "DUhabHRiu2c",
    "title": "USB Flasher",
    "thumb": "assets/posters/UsbFlasher.jpg"
   }
@@ -383,6 +388,10 @@
   [
    "Do I need to install the whole suite?",
    "No. Get any app on its own, or get SC Utility Suite to have the seven everyday tools in one free download. You do not need an account."
+  ],
+  [
+   "Can I get the apps on Android?",
+   "Yes. Every app has an Android version on <a href=\"https://scsoftware.itch.io/\" target=\"_blank\" rel=\"noopener\">itch.io</a>. You pay once and get the full app. Each app's page links straight to it."
   ],
   [
    "Are my files uploaded anywhere?",

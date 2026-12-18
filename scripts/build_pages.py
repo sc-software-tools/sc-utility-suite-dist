@@ -35,15 +35,16 @@ def version(links):
     return ""
 
 
-def row(name, icon, rgb, badge, page, links, store):
+def row(name, icon, rgb, badge, page, links, store, android=None):
     win = [h for h in links if re.search(r"\.(exe|zip)$", h, re.I)]
     lin = [h for h in links if re.search(r"\.(deb|gz|appimage)$", h, re.I) or "snapcraft.io" in h]
     a = lambda h: f'<a href="{E(h)}" target="_blank" rel="noopener" data-goatcounter-click="dl-{E(label(h))}">{E(label(h))}</a>'
     v = version(links)
+    andr = (f'<div class="dl-group"><span>Android</span><a class="dl-itch" href="{E(android["href"])}" target="_blank" rel="noopener" data-goatcounter-click="dl-itch">itch.io ({E(android["price"])})</a></div>' if android else "")
     store_btn = f'<a class="btn btn--primary dl-store" href="{E(store)}" target="_blank" rel="noopener">Microsoft Store</a>' if store else ""
     return f'''<div class="dl-row" style="--app: {rgb}">
   <a class="dl-app" href="{E(page)}"><img src="{E(icon)}?v=5" alt="" width="48" height="48"><span><b>{E(name)}</b><small>{E(badge)}{" &middot; v" + v if v else ""}</small></span></a>
-  <div class="dl-links"><div class="dl-group"><span>Windows</span>{"".join(a(h) for h in win)}</div><div class="dl-group"><span>Linux</span>{"".join(a(h) for h in lin)}</div></div>
+  <div class="dl-links"><div class="dl-group"><span>Windows</span>{"".join(a(h) for h in win)}</div><div class="dl-group"><span>Linux</span>{"".join(a(h) for h in lin)}</div>{andr}</div>
   {store_btn}
 </div>'''
 
@@ -62,17 +63,17 @@ def downloads():
     for app in HOME["apps"]:
         p = PRODUCTS[app["id"]]
         links = [c["href"] for c in p["ctas"] if label(c["href"])]
-        rows.append(row(app["name"], app["icon"], app["rgb"], app["badge"], app["page"], links, store_of(p["ctas"])))
+        rows.append(row(app["name"], app["icon"], app["rgb"], app["badge"], app["page"], links, store_of(p["ctas"]), p.get("android")))
     extras = "".join(f'<li><a href="{E(h)}" target="_blank" rel="noopener">{E(t)}</a></li>' for t, h in DATA["extras"])
     body = page_hero("Downloads", "Every app, every way to get it",
-                     "The Microsoft Store is the easiest way on Windows: one click, automatic updates and no warnings. Prefer a direct download? Every installer, portable ZIP and Linux package is below.") + f'''
+                     "The Microsoft Store is the easiest way on Windows: one click, automatic updates and no warnings. Prefer a direct download? Every installer, portable ZIP and Linux package is below. On Android, every app is on itch.io.") + f'''
 <section class="section dl-section"><div class="wrap" id="download-matrix"><div class="matrix-container dl-list">{"".join(rows)}</div>
 <div class="dl-notes">
   <div class="value"><i aria-hidden="true">&#9888;</i><b>Windows may warn you</b><p>{E(DATA["unsigned"])}</p></div>
   <div class="value"><i aria-hidden="true">&#10003;</i><b>Check your download</b><p>SHA-256 checksums and source code for the bundled open-source parts.</p><ul class="dl-extras">{extras}</ul></div>
   <div class="value"><i aria-hidden="true">&#8635;</i><b>Updates</b><p>Every app checks for updates and tells you when a new version is ready, however you installed it.</p></div>
 </div></div></section>'''
-    return shell("Downloads | SC Software apps", "Every SC Software download for Windows and Linux in one place: Microsoft Store, installers, portable ZIPs, .deb, AppImage, Snap and checksums.",
+    return shell("Downloads | SC Software apps", "Every SC Software download for Windows, Linux and Android in one place: Microsoft Store, Snap Store, itch.io, installers, portable ZIPs, .deb, AppImage and checksums.",
                  "downloads.html", body, body_class="page downloads")
 
 
