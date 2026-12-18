@@ -1,0 +1,127 @@
+"""Offline checks for the itch.io and Amazon Appstore parts of scripts/sync_store_stats.py (no network, no keys).
+Run: python -m unittest discover -s tests"""
+
+import io
+import os
+import sys
+import unittest
+import zipfile
+from unittest import mock
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+import sync_store_stats as sss  # noqa: E402
+
+
+class Resp:
+    def __init__(self, status=200, body=None, text="", content=b"", headers=None):
+        self.status_code, self._body, self.text, self.content, self.headers = status, body, text, content, headers or {}
+
+    def json(self):
+        return self._body
+
+
+ITCH_GAMES = {"games": [
+    {"id": 1, "title": "PDF Knife PRO for Android", "url": "https://scsoftware.itch.io/pdf-knife-pro-for-android", "published": True,
+     "purchases_count": 2, "downloads_count": 5, "views_count": 40, "earnings": [{"currency": "USD", "amount": 798, "amount_formatted": "$7.98"}]},
+    {"id": 2, "title": "SC Pulse Cut Premium for Android", "url": "https://scsoftware.itch.io/sc-pulse-cut-premium-for-android", "published": True,
+     "purchases_count": 1, "downloads_count": 1, "views_count": 9, "earnings": [{"currency": "USD", "amount": 999, "amount_formatted": "$9.99"}]},
+    {"id": 3, "title": "SC ROM & Disc Smith for Android", "url": "https://scsoftware.itch.io/sc-rom-disc-smith-for-android", "published": True,
+     "purchases_count": 0, "downloads_count": 0, "views_count": 3},
+]}
+
+
+class MatchApp(unittest.TestCase):
+    def test_names(self):
+        self.assertEqual(sss.match_app("PDF Knife PRO for Android"), "PDF Knife")
+        self.assertEqual(sss.match_app("SC Pulse Cut Premium for Android"), "Pulse Cut Premium")
+        self.assertEqual(sss.match_app("Pulse Studio for Android"), "Pulse Studio")
+        self.assertEqual(sss.match_app("sc-rom-disc-smith-for-android"), "ROM & Disc Smith")
+        self.assertEqual(sss.match_app("com.scsoftware.preview.usbflasher"), "USB Flasher")
+        self.assertEqual(sss.match_app("SC Utility Suite PRO"), "SC Utility Suite")
+        self.assertIsNone(sss.match_app("Something else"))
+
+
+class Itch(unittest.TestCase):
+    def setUp(self):
+        sss._PREVIOUS = {}
+
+    def test_no_key_keeps_previous(self):
+        with mock.patch.dict(os.environ, {"ITCH_API_KEY": ""}), mock.patch.object(sss, "ITCH_LOCAL_KEY", "no-such-file"):
+            self.assertFalse(sss.fetch_itch()["configured"])
+
+    def test_snapshot(self):
+        with mock.patch.dict(os.environ, {"ITCH_API_KEY": "k"}), mock.patch.object(sss.requests, "get", return_value=Resp(body=ITCH_GAMES)):
+            d = sss.fetch_itch()
+        self.assertTrue(d["configured"])
+        self.assertEqual(d["total_purchases"], 3)
+        self.assertEqual(d["revenue_usd"], 17.97)
+        self.assertEqual([g["app"] for g in d["games"]], ["PDF Knife", "Pulse Cut Premium", "ROM & Disc Smith"])
+
+    def test_error_is_masked(self):
+        secret = "SECRETKEY123"
+        with mock.patch.dict(os.environ, {"ITCH_API_KEY": secret}), \
+                mock.patch.object(sss.requests, "get", side_effect=sss.requests.ConnectionError(f"https://itch.io/api/1/{secret}/my-games failed")):
+            d = sss.fetch_itch()
+        self.assertNotIn(secret, d["error"])
+
+
+CSV = ("Marketplace,Country/Region Code,Transaction Type,Adjustment,ASIN,Vendor SKU,Title,Item Name,Units,Marketplace Currency,Sales Price,Estimated Earnings\n"
+       "amazon.com,US,Purchase,No,B0X,com.scsoftware.pdfknife,PDF Knife PRO,PDF Knife PRO,1,USD,3.99,2.79\n"
+       "amazon.co.uk,GB,Purchase,No,B0Y,com.scsoftware.pulsestudio,Pulse Studio,Pulse Studio,2,GBP,15.98,11.18\n"
+       "amazon.com,US,Refund,Yes,B0X,com.scsoftware.pdfknife,PDF Knife PRO,PDF Knife PRO,-1,USD,-3.99,-2.79\n")
+
+
+class Amazon(unittest.TestCase):
+    def setUp(self):
+        sss._PREVIOUS = {}
+
+    def test_parse_zip(self):
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("sales-2026-12.csv", CSV)
+        apps = sss.parse_amazon_sales(buf.getvalue())
+        self.assertEqual(apps["PDF Knife"]["units"], 1)
+        self.assertEqual(apps["PDF Knife"]["sales"], {"USD": 3.99})
+        self.assertEqual(apps["Pulse Studio"]["sales"], {"GBP": 15.98})
+
+    def test_no_report_is_zero(self):
+        env = {"AMAZON_CLIENT_ID": "id", "AMAZON_CLIENT_SECRET": "secret"}
+        with mock.patch.dict(os.environ, env), \
+                mock.patch.object(sss.requests, "post", return_value=Resp(body={"access_token": "t"})), \
+                mock.patch.object(sss.requests, "get", return_value=Resp(400, text='{"message":"Report not found"}')), \
+                mock.patch.object(sss.time, "sleep"):
+            d = sss.fetch_amazon()
+        self.assertTrue(d["configured"])
+        self.assertFalse(d["live"])
+        self.assertEqual(d["total_units"], 0)
+        self.assertNotIn("error", d)
+
+    def test_report_url(self):
+        env = {"AMAZON_CLIENT_ID": "id", "AMAZON_CLIENT_SECRET": "secret"}
+        calls = []
+
+        def get(url, **kw):
+            calls.append(url)
+            if "developer.amazon.com" in url:
+                return Resp(200, text='"https://s3.example/sales.csv"')
+            return Resp(200, content=CSV.encode())
+        with mock.patch.dict(os.environ, env), \
+                mock.patch.object(sss.requests, "post", return_value=Resp(body={"access_token": "t"})), \
+                mock.patch.object(sss.requests, "get", side_effect=get), mock.patch.object(sss.time, "sleep"):
+            d = sss.fetch_amazon()
+        self.assertTrue(d["live"])
+        self.assertIn("https://s3.example/sales.csv", calls)
+        months = len(d["months"])
+        self.assertEqual(d["total_units"], 3 * months)
+
+    def test_token_failure_keeps_previous(self):
+        sss._PREVIOUS = {"amazon": {"configured": True, "total_units": 4, "apps": [], "months": {}}}
+        env = {"AMAZON_CLIENT_ID": "id", "AMAZON_CLIENT_SECRET": "secret"}
+        with mock.patch.dict(os.environ, env), mock.patch.object(sss.requests, "post", return_value=Resp(401, body={})):
+            d = sss.fetch_amazon()
+        self.assertEqual(d["total_units"], 4)
+        self.assertIn("token HTTP 401", d["error"])
+
+
+if __name__ == "__main__":
+    unittest.main()
