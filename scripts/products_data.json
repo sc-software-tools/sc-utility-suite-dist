@@ -177,7 +177,8 @@
     ],
     "sub": "Video editor for TikTok, YouTube Shorts and Instagram Reels"
    }
-  }
+  },
+  "gumroad_price": "$9.99"
  },
  "heic-studio": {
   "page": "heic-to-jpg.html",
@@ -437,7 +438,8 @@
     "h1": "Convert iPhone HEIC Photos to JPG on Your PC.",
     "desc": "Moving photos from an iPhone or iPad to a computer often leaves you with .HEIC files that will not open. Online converters want you to upload your private photos. HEIC Studio converts them directly on your PC with zero cloud dependency."
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "pdf-knife": {
   "page": "pdf-tools.html",
@@ -690,7 +692,8 @@
      }
     ]
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "media-trim": {
   "page": "video-trimmer.html",
@@ -943,7 +946,8 @@
      }
     ]
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "sc-pulse-studio": {
   "page": "pulse-studio.html",
@@ -1121,7 +1125,8 @@
      "After you buy on itch.io, the download appears straight away."
     ]
    }
-  }
+  },
+  "gumroad_price": "$14.99"
  },
  "sc-creator-forge": {
   "page": "creator-forge.html",
@@ -1289,7 +1294,8 @@
      "After you buy on itch.io, the download appears straight away."
     ]
    }
-  }
+  },
+  "gumroad_price": "$14.99"
  },
  "screen-lens": {
   "page": "screen-recorder.html",
@@ -1547,7 +1553,8 @@
    "pc": {
     "desc": "Powerful recorders can be hard to learn, while others cost a lot or stamp watermarks on your videos. Screen Lens is a clean recorder for your PC that opens fast and records MP4 videos and animated GIFs with ease."
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "sc-paper-trail": {
   "page": "receipt-organizer.html",
@@ -1707,7 +1714,8 @@
      "After you buy on itch.io, the download appears straight away."
     ]
    }
-  }
+  },
+  "gumroad_price": "$19.99"
  },
  "archive-unpacker": {
   "page": "archive-extractor.html",
@@ -1963,7 +1971,8 @@
    "pc": {
     "desc": "Older extraction tools nag you with trial pop-ups or look decades old. Archive Unpacker opens ZIP, RAR, 7z and TAR files on your PC with a clean, modern look and a quick view inside every archive."
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "sc-file-flow": {
   "page": "file-organizer.html",
@@ -2130,7 +2139,8 @@
      "After you buy on itch.io, the download appears straight away."
     ]
    }
-  }
+  },
+  "gumroad_price": "$19.99"
  },
  "dup-scrub": {
   "page": "duplicate-finder.html",
@@ -2388,7 +2398,8 @@
     "h1": "Find & Clean Duplicate Files on Your PC.",
     "desc": "Duplicate downloads, repeated photo backups and extra copies of big videos quietly eat your storage. Dup Scrub uses a careful three-stage check to find identical files without false matches."
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "usb-flasher": {
   "page": "usb-imager.html",
@@ -2641,7 +2652,8 @@
      }
     ]
    }
-  }
+  },
+  "gumroad_price": "$3.99"
  },
  "sc-rom-disc-smith": {
   "page": "chd-converter.html",
@@ -2804,6 +2816,7 @@
      "After you buy on itch.io, the download appears straight away."
     ]
    }
-  }
+  },
+  "gumroad_price": "$6.99"
  }
 }

@@ -81,7 +81,7 @@
     new IntersectionObserver(function (e) {
       var show = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
       bar.classList.toggle('show', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true');
-      var a = bar.querySelector('a'); if (a) a.tabIndex = show ? 0 : -1;
+      bar.querySelectorAll('a').forEach(function (a) { a.tabIndex = show ? 0 : -1; });
     }).observe(ctas);
   }
 })();
