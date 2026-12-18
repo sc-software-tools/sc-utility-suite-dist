@@ -163,6 +163,13 @@ def build(app, p):
     linux_btn = f'<a class="btn btn--primary os-only-linux" href="{E(linux_href)}" target="_blank" rel="noopener" data-goatcounter-click="linux-{app["id"]}">{linux_lab}</a>' if linux_href else ""
     DO = ' class="desktop-only"'
     notes = "".join(f'<li{DO if "code-signed" in n else ""}{tv(p, "notes", i)}>{E(n)}</li>' for i, n in enumerate(p["notes"]))
+    exe = next((c["href"] for c in p["ctas"] if c["href"].lower().endswith(".exe")), "")
+    exe_link = f'<a href="{E(exe)}" data-goatcounter-click="dl-exe-winget-note">Windows installer (.exe)</a>' if exe else "direct download"
+    # winget installs the Microsoft Store edition on purpose; Gumroad keys only work in the direct download.
+    winget_note = (f'<p class="p-winget-note desktop-only">winget installs the Microsoft Store version, where '
+                   + ("you buy it in the Store. Bought it on Gumroad? Use the " + exe_link + ", then Unlock with key." if pay else
+                      "PRO is bought in the Store. Bought a PRO key on Gumroad? Use the " + exe_link + " and enter your key there.")
+                   + '</p>') if p["winget"] else ""
     winget = f'<p class="p-winget desktop-only"><span>winget</span><code>{E(p["winget"])}</code><button type="button" class="p-copy" data-copy="{E(p["winget"])}">Copy</button></p>' if p["winget"] else ""
     views = p["views"] or [dict(src=app["shot"], alt=name, label="View 1")]
     thumbs = "".join(
@@ -238,7 +245,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=10">
+<link rel="stylesheet" href="assets/sc.css?v=11">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -273,6 +280,7 @@ def build(app, p):
         <p class="p-also os-only-android">Also on Windows and Linux</p>
         {files_block(p["ctas"])}
         {winget}
+        {winget_note}
         </div>
         <ul class="p-notes">{notes}</ul>
       </div>

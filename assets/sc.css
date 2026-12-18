@@ -570,3 +570,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .p-sticky .p-sticky__buy { padding: 0 14px; }
 .os-hide-android { }
 [data-os="android"] .os-hide-android { display: none; }
+.p-winget-note { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; max-width: 62ch; }
+.p-winget-note a { color: rgb(var(--app)); font-weight: 600; }
+[data-os="android"] .p-get > .p-winget-note { order: 2; }
