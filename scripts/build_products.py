@@ -6,6 +6,10 @@ import html
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sc_shell import OS_DETECT  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = json.load(open(os.path.join(ROOT, "scripts", "home_data.json"), encoding="utf-8"))
@@ -61,8 +65,8 @@ def files_block(ctas):
         elif re.search(r"\.(deb|gz|appimage)$", h, re.I) or "snapcraft.io" in h:
             lin.append(link)
     rows = ""
-    if win: rows += f'<div class="p-files__row"><span>Windows</span>{"".join(win)}</div>'
-    if lin: rows += f'<div class="p-files__row"><span>Linux</span>{"".join(lin)}</div>'
+    if win: rows += f'<div class="p-files__row p-files__row--win"><span>Windows</span>{"".join(win)}</div>'
+    if lin: rows += f'<div class="p-files__row p-files__row--linux"><span>Linux</span>{"".join(lin)}</div>'
     return f'<div class="p-files">{rows}</div>' if rows else ""
 
 
@@ -77,7 +81,7 @@ def android_block(app, a):
     """Hero card: where to get the Android version (itch.io). On phones mobile.js shows the same link in its card instead."""
     if not a:
         return ""
-    return (f'<div class="p-android"><span class="p-android__icon">{ANDROID_SVG}</span><span class="p-android__text"><b>On Android?</b>'
+    return (f'<div class="p-android"><span class="p-android__icon">{ANDROID_SVG}</span><span class="p-android__text"><b><span class="os-v-neutral">On Android?</span><span class="os-v-android">Get it for Android</span><span class="os-v-desktop">Also on Android</span></b>'
             f'<small>Get {android_what(a)} on itch.io for {E(a["price"])}. Pay once, keep it.</small></span>'
             f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Get it for Android on itch.io</a></div>')
 
@@ -118,6 +122,12 @@ def build(app, p):
             second = f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener" data-goatcounter-click="buy-{app["id"]}">{E(buy_lab)}</a>'
     else:
         second = ""
+    primary = primary.replace('class="btn btn--primary"', 'class="btn btn--primary btn--lead"', 1)
+    # Linux visitors (data-os="linux") lead with the Snap Store, or the .deb when there is no Snap.
+    snap = next((c["href"] for c in p["ctas"] if "snapcraft.io" in c["href"]), "")
+    deb = next((c["href"] for c in p["ctas"] if c["href"].lower().endswith(".deb")), "")
+    linux_href, linux_lab = (snap, "Get it from the Snap Store") if snap else (deb, "Download for Linux (.deb)")
+    linux_btn = f'<a class="btn btn--primary os-only-linux" href="{E(linux_href)}" target="_blank" rel="noopener" data-goatcounter-click="linux-{app["id"]}">{linux_lab}</a>' if linux_href else ""
     DO = ' class="desktop-only"'
     notes = "".join(f'<li{DO if "code-signed" in n else ""}>{E(n)}</li>' for n in p["notes"])
     winget = f'<p class="p-winget desktop-only"><span>winget</span><code>{E(p["winget"])}</code><button type="button" class="p-copy" data-copy="{E(p["winget"])}">Copy</button></p>' if p["winget"] else ""
@@ -156,7 +166,8 @@ def build(app, p):
     pr = p["pricing"]
     a = p.get("android")
     and_line = f'On Android, get {android_what(a)} on itch.io for {a["price"]}.' if a else ""
-    and_btn = f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Android on itch.io</a>' if a else ""
+    and_btn = f'<a class="btn btn--android" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Android on itch.io</a>' if a else ""
+    and_p = f'<p class="p-and-line">{E(and_line)}</p>' if and_line else ""
     if pr:
         if pr["cards"]:
             cards = ""
@@ -166,10 +177,9 @@ def build(app, p):
                        (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Upgrade in the Store app</a>' if store else "") +
                        (f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener">Buy a PRO key</a>' if buy else "") + and_btn)
                 cards += f'''<div class="p-plan{" p-plan--pro" if c["pro"] else ""}"><p class="p-plan__badge">{E(c["badge"].capitalize())}</p><h3>{E(c["title"])}</h3><p class="p-plan__desc">{E(c["desc"])}</p><ul>{li}</ul><div class="p-plan__ctas">{btn}</div></div>'''
-            out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], (pr["intro"] + " " + and_line).strip())}<div class="p-plans">{cards}</div></div></section>')
+            out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], pr["intro"])}{and_p}<div class="p-plans">{cards}</div></div></section>')
         else:
             btns = primary + second + and_btn
-            and_p = f"<p>{E(and_line)}</p>" if and_line else ""
             out.append(f'''<section class="section" id="pricing"><div class="wrap"><div class="p-pay"><div><p class="eyebrow">{E(pr["eyebrow"] or "Price")}</p><h2>{E(pr["title"])}</h2><p>{pr["intro_html"]}</p>{and_p}</div><div class="p-pay__ctas">{btns}</div></div></div></section>''')
     if p["faq"]:
         faq = "".join(f'<details><summary>{E(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>' for q in p["faq"])
@@ -180,7 +190,8 @@ def build(app, p):
     out.append(f'<section class="section" id="more-apps"><div class="wrap">{section_head("More from SC Software", "Other apps you might like")}<div class="p-others">{others}<a class="p-other p-other--suite" href="index.html#suite"><img src="assets/icons/SCUtilitySuite.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>SC Utility Suite</b><small>Seven tools, one free app</small></span></a></div></div></section>')
     plats = ", ".join({"windows": "Windows", "linux": "Linux", "android": "Android"}[x] for x in app["platforms"])
     sticky_href = store or buy
-    sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a></div>''' if sticky_href else ""
+    sticky_and = f'<a class="btn btn--primary os-only-android" href="{E(a["href"])}" target="_blank" rel="noopener" tabindex="-1">Get it</a>' if a else ""
+    sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary os-hide-android" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a>{sticky_and}</div>''' if sticky_href else ""
     head = p["head"]
     android_attr = ' data-android="%s"' % E(p["android"]["href"]) if p.get("android") else ""
     plat_html = "".join('<span class="p-plat">%s</span>' % x for x in plats.split(", "))
@@ -188,11 +199,12 @@ def build(app, p):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{OS_DETECT}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=7">
+<link rel="stylesheet" href="assets/sc.css?v=8">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -220,11 +232,14 @@ def build(app, p):
         <h1 id="hero-title">{E(p["h1"])}</h1>
         <p class="p-sub">{E(p["sub"])}</p>
         <p class="lead">{E(p["desc"])}</p>
-        <div class="hero-cta-group p-ctas" id="download">{primary}{second}</div>
+        <div class="p-get">
+        <div class="hero-cta-group p-ctas" id="download">{linux_btn}{primary}{second}</div>
         <div class="p-badges"><span class="badge{" badge--pay" if pay else ""}">{E(app["badge"])}</span>{plat_html}</div>
         {android_block(app, p.get("android"))}
+        <p class="p-also os-only-android">Also on Windows and Linux</p>
         {files_block(p["ctas"])}
         {winget}
+        </div>
         <ul class="p-notes">{notes}</ul>
       </div>
       <div class="p-gallery">
@@ -249,7 +264,7 @@ def build(app, p):
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="mobile.js?v=3"></script>
+<script src="mobile.js?v=4"></script>
 <script src="assets/sc.js?v=3"></script>
 </body>
 </html>

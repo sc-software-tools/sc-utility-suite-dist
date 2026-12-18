@@ -6,6 +6,10 @@ Edit home_data.json to change an app's text, links, colour or group, then run th
 import html
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sc_shell import OS_DETECT  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "scripts", "home_data.json"), encoding="utf-8"))
@@ -65,6 +69,7 @@ page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{OS_DETECT}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SC Software apps: offline tools for Windows, Linux and Android</title>
 <meta name="description" content="{n_apps} offline apps for Windows, Linux and Android from SC Software: photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
@@ -82,7 +87,7 @@ page = f'''<!DOCTYPE html>
 <meta property="og:description" content="{n_apps} offline apps for photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=7">
+<link rel="stylesheet" href="assets/sc.css?v=8">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {DATA["head_extra"]}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -113,7 +118,8 @@ page = f'''<!DOCTYPE html>
         <h1>Good tools that <em>stay on your device</em>.</h1>
         <p class="lead">Convert photos, trim and edit video, make music, tame PDFs, tidy folders, file receipts, flash USB drives and shrink retro game discs. Every app works offline and never uploads your files.</p>
         <div class="hero-ctas">
-          <a class="btn btn--primary" href="#applications">Browse the apps</a>
+          <a class="btn btn--primary os-only-android" href="https://scsoftware.itch.io/" target="_blank" rel="noopener" data-goatcounter-click="itch-home">Get the apps for Android</a>
+          <a class="btn btn--primary btn--lead" href="#applications">Browse the apps</a>
           <a class="btn btn--ghost" href="#suite">Get the free Utility Suite</a>
         </div>
         <ul class="trust"><li>Works offline</li><li>No account needed</li><li>Free versions that never expire</li><li>Pay once, no subscription</li></ul>
@@ -202,7 +208,7 @@ page = f'''<!DOCTYPE html>
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="mobile.js?v=3"></script>
+<script src="mobile.js?v=4"></script>
 <script src="assets/sc.js?v=3"></script>
 </body>
 </html>

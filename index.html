@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){var n=navigator,u=n.userAgent||"",p=((n.userAgentData&&n.userAgentData.platform)||"").toLowerCase(),o="";
+if(/android/.test(p)||/Android/i.test(u))o="android";
+else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o="ios";
+else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
+else if(/windows/.test(p)||/Windows/.test(u))o="windows";
+else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
+if(o)document.documentElement.setAttribute("data-os",o);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SC Software apps: offline tools for Windows, Linux and Android</title>
 <meta name="description" content="13 offline apps for Windows, Linux and Android from SC Software: photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
@@ -19,7 +26,7 @@
 <meta property="og:description" content="13 offline apps for photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=7">
+<link rel="stylesheet" href="assets/sc.css?v=8">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 <script type="application/ld+json">
   {
@@ -119,7 +126,8 @@
         <h1>Good tools that <em>stay on your device</em>.</h1>
         <p class="lead">Convert photos, trim and edit video, make music, tame PDFs, tidy folders, file receipts, flash USB drives and shrink retro game discs. Every app works offline and never uploads your files.</p>
         <div class="hero-ctas">
-          <a class="btn btn--primary" href="#applications">Browse the apps</a>
+          <a class="btn btn--primary os-only-android" href="https://scsoftware.itch.io/" target="_blank" rel="noopener" data-goatcounter-click="itch-home">Get the apps for Android</a>
+          <a class="btn btn--primary btn--lead" href="#applications">Browse the apps</a>
           <a class="btn btn--ghost" href="#suite">Get the free Utility Suite</a>
         </div>
         <ul class="trust"><li>Works offline</li><li>No account needed</li><li>Free versions that never expire</li><li>Pay once, no subscription</li></ul>
@@ -320,7 +328,7 @@
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="mobile.js?v=3"></script>
+<script src="mobile.js?v=4"></script>
 <script src="assets/sc.js?v=3"></script>
 </body>
 </html>

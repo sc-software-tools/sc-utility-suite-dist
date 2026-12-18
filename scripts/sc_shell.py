@@ -12,6 +12,17 @@ SITE = "https://apps.scsoftwarehq.com/"
 E = html.escape
 
 
+# Runs first in <head>: tags <html data-os="android|ios|mac|windows|linux"> so sc.css can lead with the right
+# download for the visitor's device before anything paints. No JS or an unknown device: no attribute, neutral page.
+OS_DETECT = """<script>(function(){var n=navigator,u=n.userAgent||"",p=((n.userAgentData&&n.userAgentData.platform)||"").toLowerCase(),o="";
+if(/android/.test(p)||/Android/i.test(u))o="android";
+else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o="ios";
+else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
+else if(/windows/.test(p)||/Windows/.test(u))o="windows";
+else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
+if(o)document.documentElement.setAttribute("data-os",o);})();</script>"""
+
+
 def shell(title, desc, path, body, base="", extra_head="", robots="index, follow", og_type="website", og_image="assets/previews/ArchiveUnpacker.png", body_class="page"):
     url = SITE + path
     b = base
@@ -19,6 +30,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{OS_DETECT}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
@@ -35,7 +47,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{b}assets/sc.css?v=7">
+<link rel="stylesheet" href="{b}assets/sc.css?v=8">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {extra_head}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -71,7 +83,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
     <p class="legal-line">&copy; 2026 SC Software. Microsoft Store is a trademark of Microsoft. Windows, Linux and Android are trademarks of their owners.</p>
   </div>
 </footer>
-<script src="{b}mobile.js?v=3"></script>
+<script src="{b}mobile.js?v=4"></script>
 <script src="{b}assets/sc.js?v=3"></script>
 </body>
 </html>
