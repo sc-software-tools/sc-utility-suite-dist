@@ -48,6 +48,9 @@ jobs:
           STATS_PASSPHRASE: ${{ secrets.STATS_PASSPHRASE }}
           PLAY_REPORTING_KEY: ${{ secrets.PLAY_REPORTING_KEY }}
           CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
+          ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
+          AMAZON_CLIENT_ID: ${{ secrets.AMAZON_CLIENT_ID }}
+          AMAZON_CLIENT_SECRET: ${{ secrets.AMAZON_CLIENT_SECRET }}
         run: python scripts/sync_store_stats.py
 
       - name: Commit and Push if Changed

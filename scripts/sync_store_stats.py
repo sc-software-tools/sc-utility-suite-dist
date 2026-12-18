@@ -1,5 +1,6 @@
 """
 Syncs Microsoft Store and Gumroad Analytics for SC Utility Suite
+(plus Snap, GitHub, Google Play vitals, Chocolatey, Cloudflare, itch.io and the Amazon Appstore)
 Outputs ecosystem-data.enc.json (encrypted) for the GitHub Pages Command Center dashboard.
 The site is public, so the data is only published encrypted (see stats_crypto.py; key from STATS_PASSPHRASE).
 """
@@ -303,6 +304,218 @@ def fetch_cloudflare():
         prev = previous_payload_section("cloudflare") or {}
         prev["error"] = str(e)[:300]
         return prev
+
+
+def _norm(text):
+    """Lower-case letters and digits only, with "&" / "and" dropped, so "SC ROM & Disc Smith for Android",
+    "sc-rom-disc-smith" and "com.scsoftware.romdiscsmith" all compare equal on "romdiscsmith"."""
+    import re as _re
+    s = str(text or "").lower().replace("&", " ")
+    s = _re.sub(r"\band\b", " ", s)
+    return _re.sub(r"[^a-z0-9]", "", s)
+
+
+def match_app(*texts):
+    """Dashboard app name for a store listing (title, URL slug or package id), or None. Longest name wins, so
+    "Pulse Cut Premium" beats "Pulse Cut". Android stores sell the full Pulse Cut as Premium."""
+    names = sorted(list(APPS) + list(PAID_APPS), key=lambda n: -len(_norm(n)))
+    for t in texts:
+        s = _norm(t)
+        if not s:
+            continue
+        for n in names:
+            key = _norm(n)
+            if key in s or (n == "SC Utility Suite" and "utilitysuite" in s):
+                return n
+    return None
+
+
+def _mask(text, *secrets):
+    """Never let a key reach the log: requests puts the full URL in its error messages."""
+    text = str(text)
+    for sec in secrets:
+        if sec:
+            text = text.replace(sec, "***")
+    return text
+
+
+ITCH_LOCAL_KEY = r"C:\Users\Martin\.sc-secrets\itch-api-key.txt"
+
+
+def fetch_itch():
+    """itch.io (Android apps, live since 18 Dec 2026, user "scsoftware"). Key: ITCH_API_KEY. The my-games figures
+    are already all time, so each run stores a fresh snapshot; if the call fails the last published one is kept."""
+    key = os.environ.get("ITCH_API_KEY", "").replace(chr(0xFEFF), "").strip()
+    if not key and os.path.exists(ITCH_LOCAL_KEY):   # local test runs on the owner's PC
+        try:
+            with open(ITCH_LOCAL_KEY, encoding="utf-8") as f:
+                key = f.read().replace(chr(0xFEFF), "").strip()
+        except OSError:
+            pass
+    empty = {"configured": False, "games": [], "total_purchases": 0, "total_downloads": 0, "total_views": 0, "earnings": {}, "revenue_usd": 0.0}
+    if not key:
+        return previous_payload_section("itch") or empty
+    try:
+        # The key goes in a header (itch accepts "key" in the path then), so it is never part of a printed URL.
+        r = requests.get("https://itch.io/api/1/key/my-games", headers={"Authorization": f"Bearer {key}"}, timeout=30)
+        body = r.json() if r.status_code == 200 else {}
+        if r.status_code != 200 or body.get("errors"):
+            r = requests.get(f"https://itch.io/api/1/{key}/my-games", timeout=30)
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}")
+            body = r.json()
+        if body.get("errors"):
+            raise RuntimeError("; ".join(str(e) for e in body["errors"]))
+        games, earn = [], {}
+        for g in body.get("games", []):
+            cents = {}
+            for e in g.get("earnings") or []:
+                cur = (e.get("currency") or "USD").upper()
+                cents[cur] = cents.get(cur, 0) + int(e.get("amount") or 0)
+                earn[cur] = earn.get(cur, 0) + int(e.get("amount") or 0)
+            games.append({"id": g.get("id"), "title": g.get("title"), "url": g.get("url"),
+                          "app": match_app(g.get("title"), g.get("url")), "published": bool(g.get("published")),
+                          "purchases": int(g.get("purchases_count") or 0), "downloads": int(g.get("downloads_count") or 0),
+                          "views": int(g.get("views_count") or 0), "earnings": cents})
+        return {"configured": True, "games": games,
+                "total_purchases": sum(g["purchases"] for g in games), "total_downloads": sum(g["downloads"] for g in games),
+                "total_views": sum(g["views"] for g in games), "earnings": earn, "revenue_usd": round(earn.get("USD", 0) / 100.0, 2),
+                "fetched": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")}
+    except Exception as e:
+        msg = _mask(e, key)[:300]
+        print(f"itch.io unavailable: {msg}; keeping the last published numbers.")
+        prev = dict(previous_payload_section("itch") or empty)
+        prev["error"] = msg
+        return prev
+
+
+AMAZON_FIRST_MONTH = "2026-12"   # apps submitted 18 Dec 2026; no earlier reports can exist
+AMAZON_LOCAL_CREDS = r"C:\Users\Martin\.sc-secrets\amazon-appsubmission.json"
+
+
+def _money(text):
+    try:
+        return float(str(text or "0").replace(",", "").strip() or 0)
+    except ValueError:
+        return 0.0
+
+
+def parse_amazon_sales(raw):
+    """Amazon's monthly sales report (a zip holding a CSV, or the CSV itself) -> {app: {units, sales, earnings}}.
+    As Amazon's docs say, rows with Adjustment = Yes are left out of units and revenue."""
+    import csv
+    import io
+    import zipfile
+    texts = []
+    if raw[:2] == b"PK":
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            texts = [z.read(n).decode("utf-8-sig", "replace") for n in z.namelist() if n.lower().endswith(".csv")]
+    else:
+        texts = [raw.decode("utf-8-sig", "replace")]
+    out = {}
+    for text in texts:
+        for row in csv.DictReader(io.StringIO(text)):
+            row = {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
+            if row.get("adjustment", "").lower() in ("yes", "y", "true"):
+                continue
+            app = match_app(row.get("vendor sku"), row.get("title"), row.get("item name")) or (row.get("title") or row.get("vendor sku") or "Other")
+            cur = (row.get("marketplace currency") or "USD").upper()
+            a = out.setdefault(app, {"units": 0, "sales": {}, "earnings": {}})
+            a["units"] += int(_money(row.get("units")))
+            a["sales"][cur] = round(a["sales"].get(cur, 0) + _money(row.get("sales price")), 2)
+            a["earnings"][cur] = round(a["earnings"].get(cur, 0) + _money(row.get("estimated earnings")), 2)
+    return out
+
+
+def _amazon_report_url(resp):
+    """The Reporting API answers with a short-lived S3 link: as a redirect, a bare URL, a JSON string or a JSON object."""
+    if resp.headers.get("location"):
+        return resp.headers["location"]
+    text = resp.text.strip()
+    try:
+        body = json.loads(text)
+    except ValueError:
+        body = text
+    if isinstance(body, dict):
+        body = next((v for v in body.values() if isinstance(v, str) and v.startswith("http")), "")
+    return body if isinstance(body, str) and body.startswith("http") else ""
+
+
+def fetch_amazon():
+    """Amazon Appstore Reporting API: monthly sales reports (units and revenue per app). Keys: AMAZON_CLIENT_ID and
+    AMAZON_CLIENT_SECRET (security profile "SC Software App Submission"). Months with no report count as zero. Past
+    months are kept in a ledger; the current and previous month are fetched again each run, as Amazon finishes them late."""
+    cid, secret = os.environ.get("AMAZON_CLIENT_ID", "").strip(), os.environ.get("AMAZON_CLIENT_SECRET", "").strip()
+    if not (cid and secret) and os.path.exists(AMAZON_LOCAL_CREDS):
+        try:
+            with open(AMAZON_LOCAL_CREDS, encoding="utf-8") as f:
+                c = json.load(f)
+            cid, secret = c.get("client_id", ""), c.get("client_secret", "")
+        except (OSError, ValueError):
+            pass
+    prev = previous_payload_section("amazon") or {}
+    empty = {"configured": False, "live": False, "apps": [], "months": {}, "total_units": 0, "sales": {}, "revenue_usd": 0.0}
+    if not (cid and secret):
+        return prev or empty
+    try:
+        t = requests.post("https://api.amazon.com/auth/o2/token", timeout=30,
+                          data={"grant_type": "client_credentials", "client_id": cid, "client_secret": secret, "scope": "adx_reporting::appstore:marketer"})
+        if t.status_code != 200:
+            raise RuntimeError(f"token HTTP {t.status_code}")
+        token = t.json()["access_token"]
+        months = dict(prev.get("months") or {})
+        now = datetime.utcnow()
+        y, m = (int(x) for x in AMAZON_FIRST_MONTH.split("-"))
+        recent = {now.strftime("%Y-%m"), (now.replace(day=1) - timedelta(days=1)).strftime("%Y-%m")}
+        errors = []
+        while (y, m) <= (now.year, now.month):
+            ym = f"{y:04d}-{m:02d}"
+            if ym in recent or months.get(ym, {}).get("status") != "ok":
+                r = requests.get(f"https://developer.amazon.com/api/appstore/download/report/sales/{y:04d}/{m:02d}",
+                                 headers={"Authorization": f"Bearer {token}"}, timeout=60, allow_redirects=False)
+                if r.status_code == 404 or (r.status_code == 400 and "not found" in r.text.lower()):
+                    months[ym] = {"status": "none", "apps": {}}   # no report for this month (yet): zero, not an error
+                elif r.status_code in (200, 301, 302, 303, 307) and _amazon_report_url(r):
+                    d = requests.get(_amazon_report_url(r), timeout=120)   # pre-signed S3 link: no auth header
+                    if d.status_code == 200:
+                        months[ym] = {"status": "ok", "apps": parse_amazon_sales(d.content)}
+                    elif d.status_code in (403, 404):
+                        months[ym] = {"status": "none", "apps": {}}
+                    else:
+                        errors.append(f"{ym} download HTTP {d.status_code}")
+                else:
+                    errors.append(f"{ym} HTTP {r.status_code}")
+                time.sleep(0.5)
+            m += 1
+            if m > 12:
+                y, m = y + 1, 1
+        apps = {}
+        for ym, month in months.items():
+            for app, a in (month.get("apps") or {}).items():
+                e = apps.setdefault(app, {"name": app, "units": 0, "sales": {}, "earnings": {}})
+                e["units"] += a.get("units", 0)
+                for k in ("sales", "earnings"):
+                    for cur, v in (a.get(k) or {}).items():
+                        e[k][cur] = round(e[k].get(cur, 0) + v, 2)
+        for e in apps.values():
+            e["revenue_usd"] = round(e["sales"].get("USD", 0), 2)
+        sales = {}
+        for e in apps.values():
+            for cur, v in e["sales"].items():
+                sales[cur] = round(sales.get(cur, 0) + v, 2)
+        out = {"configured": True, "live": any(v.get("status") == "ok" for v in months.values()), "apps": sorted(apps.values(), key=lambda a: -a["units"]),
+               "months": months, "total_units": sum(a["units"] for a in apps.values()), "sales": sales, "revenue_usd": round(sales.get("USD", 0), 2),
+               "fetched": now.strftime("%Y-%m-%d %H:%M:%S UTC")}
+        if errors:
+            out["error"] = "; ".join(errors)[:300]
+            print(f"Amazon Appstore: {out['error']}")
+        return out
+    except Exception as e:
+        msg = _mask(e, cid, secret)[:300]
+        print(f"Amazon Appstore unavailable: {msg}; keeping the last published numbers.")
+        out = dict(prev or empty)
+        out["error"] = msg
+        return out
 
 
 def fetch_github_downloads():
@@ -691,6 +904,8 @@ def main():
         "play": fetch_play_stats(),
         "chocolatey": fetch_chocolatey(),
         "cloudflare": fetch_cloudflare(),
+        "itch": fetch_itch(),
+        "amazon": fetch_amazon(),
         "store_ledger": ledger
     }
     
