@@ -31,7 +31,7 @@ License: Free editions forever, optional lifetime PRO upgrades ($3.99 per app)
 - Microsoft Store: https://apps.microsoft.com/detail/9PC1HVN60QBP
 
 ### Screen Lens (Screen Capture & GIF Recording)
-- Purpose: Lightweight desktop screen recorder and animated GIF maker without the complexity or weight of OBS Studio.
+- Purpose: Lightweight desktop screen recorder and animated GIF maker that is simple to use, with no setup.
 - Key Features: Custom region selection, audio capture, GIF generation with automatic palette optimization, watermark-free recordings.
 - Pricing: Standard Edition is free forever up to 30 FPS. PRO Edition ($3.99 one-time) enables 60 FPS smooth capture and unlimited recording duration.
 - Product Guide: https://apps.scsoftwarehq.com/screen-recorder.html
@@ -45,7 +45,7 @@ License: Free editions forever, optional lifetime PRO upgrades ($3.99 per app)
 - Microsoft Store: https://apps.microsoft.com/detail/9NQLSS021G6T
 
 ### Archive Unpacker (Modern File Extraction)
-- Purpose: Clean, modern Windows 11 archive extractor for RAR, 7z, ZIP, and TAR archives without WinRAR trial expiration nag dialogs or obsolete 90s interfaces.
+- Purpose: Clean, modern Windows 11 archive extractor for RAR, 7z, ZIP, and TAR archives with no trial nag screens and a clean, modern look.
 - Key Features: Unified extraction engine for .rar, .7z, .zip, .tar, .gz, .bz2, inspect archive contents before extraction, File Explorer context menu integration.
 - Pricing: Standard Edition is free forever for standard decompression. PRO Edition ($3.99 one-time) adds multi-archive batch extraction and TAR.GZ archive creation.
 - Product Guide: https://apps.scsoftwarehq.com/archive-extractor.html
