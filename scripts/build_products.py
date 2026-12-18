@@ -10,6 +10,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sc_shell import OS_DETECT, price_span, slug_of  # noqa: E402
+from guides_data import GUIDES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = json.load(open(os.path.join(ROOT, "scripts", "home_data.json"), encoding="utf-8"))
@@ -223,6 +224,10 @@ def build(app, p):
     if p["faq"]:
         faq = "".join(f'<details><summary>{E(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>' for q in p["faq"])
         out.append(f'<section class="section" id="faq"><div class="wrap">{section_head("Questions", "Good to know")}<div class="faq">{faq}</div></div></section>')
+    guides = [g for g in GUIDES if app["icon"].split("/")[-1] == g["app"] + ".png"]
+    if guides:
+        cards = "".join(f'<a class="p-other" href="{g["slug"]}.html"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40" loading="lazy"><span><b>{E(g.get("short") or g["title"])}</b><small>How-to guide</small></span></a>' for g in guides)
+        out.append(f'<section class="section" id="guides"><div class="wrap">{section_head("Guides", f"How to use {name}", "Step-by-step guides, including the free built-in ways where there are any.")}<div class="p-others">{cards}<a class="p-other" href="guides.html"><img src="favicon.svg?v=6" alt="" width="40" height="40" loading="lazy"><span><b>All how-to guides</b><small>{len(GUIDES)} guides</small></span></a></div></div></section>')
     others = "".join(
         f'<a class="p-other" href="{E(o["page"])}" style="--app: {o["rgb"]}"><img src="{E(o["icon"])}?v=5" alt="" width="40" height="40" loading="lazy"><span><b>{E(o["name"])}</b><small>{E(o["badge"])}</small></span></a>'
         for o in HOME["apps"] if o["id"] != app["id"])
