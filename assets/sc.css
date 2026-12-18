@@ -540,10 +540,10 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 [data-os="windows"] .p-get > .p-android, [data-os="linux"] .p-get > .p-android, [data-os="mac"] .p-get > .p-android { order: 5; padding: 0; background: none; border: 0; gap: 4px 10px; }
 [data-os="windows"] .p-android__icon, [data-os="linux"] .p-android__icon, [data-os="mac"] .p-android__icon { width: 28px; height: 28px; border-radius: 8px; }
 [data-os="windows"] .p-android__icon svg, [data-os="linux"] .p-android__icon svg, [data-os="mac"] .p-android__icon svg { width: 18px; height: 18px; }
-[data-os="windows"] .p-android__text, [data-os="linux"] .p-android__text, [data-os="mac"] .p-android__text { flex: 0 1 auto; display: block; color: var(--muted); font-size: 14px; }
+[data-os="windows"] .p-android__text, [data-os="linux"] .p-android__text, [data-os="mac"] .p-android__text { flex: 1 1 0; min-width: 0; display: block; color: var(--muted); font-size: 14px; }
 [data-os="windows"] .p-android__text b, [data-os="linux"] .p-android__text b, [data-os="mac"] .p-android__text b { font-size: 14px; color: var(--text-2); }
 [data-os="windows"] .p-android__text b::after, [data-os="linux"] .p-android__text b::after, [data-os="mac"] .p-android__text b::after { content: ": "; }
-[data-os="windows"] .p-android .btn, [data-os="linux"] .p-android .btn, [data-os="mac"] .p-android .btn { min-height: 32px; padding: 0; background: none; border: 0; color: rgb(var(--app)); font-size: 14px; text-decoration: underline; box-shadow: none; transform: none; }
+[data-os="windows"] .p-android .btn, [data-os="linux"] .p-android .btn, [data-os="mac"] .p-android .btn { margin-left: 38px; min-height: 32px; padding: 0; background: none; border: 0; color: rgb(var(--app)); font-size: 14px; text-decoration: underline; box-shadow: none; transform: none; }
 /* iPhone and iPad: no app to install there, so no Android push. The platform badges still say what runs where. */
 [data-os="ios"] .p-android, [data-os="ios"] .btn--android, [data-os="ios"] .p-and-line, [data-os="ios"] .dl-group--android { display: none !important; }
 /* Downloads page on phones: the Android link stays; the desktop files are covered by the "send the link" card */
@@ -555,3 +555,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 [data-os="android"] .p-get > .p-files, [data-os="android"] .p-get > .send-to-pc, [data-os="android"] .p-get > .p-winget { order: 2; }
 [data-os="android"] .dl-store { background: var(--surface-2) !important; color: var(--text) !important; border: 1px solid var(--line-2); min-height: 40px; }
 [data-os="android"] .dl-group--android a { background: linear-gradient(135deg, var(--brand), #14b8a6); border-color: transparent; color: var(--brand-ink); min-height: 44px; }
+/* Device wording and gallery: hidden for the moment until the swap script right after the hero has run */
+[data-os="android"]:not(.os-ready) [data-t-android], [data-os="linux"]:not(.os-ready) [data-t-pc],
+[data-os="android"]:not(.os-ready) #p-shot, [data-os="linux"]:not(.os-ready) #p-shot { visibility: hidden; }
+[data-os="android"] .p-thumb[data-for="android"], [data-os="linux"] .p-thumb[data-for="linux"] { order: -1; }

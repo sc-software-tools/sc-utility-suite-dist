@@ -58,6 +58,11 @@
     "src": "assets/screenshots/PulseCut-4.png",
     "alt": "SC Pulse Cut screenshot 4",
     "label": "View 4"
+   },
+   {
+    "src": "assets/android/PulseCut.png",
+    "alt": "Pulse Cut on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -152,6 +157,26 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Put your clips together on your phone, add music, captions, text and stickers, and post a finished video. No watermark.",
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your videos are edited on your phone. Nothing is uploaded."
+     },
+     {
+      "title": "No watermark",
+      "text": "Every export is clean and ready to post."
+     },
+     {
+      "title": "Pay once, Premium included",
+      "text": "The Android version includes Premium. No subscription and no adverts."
+     }
+    ],
+    "sub": "Video editor for TikTok, YouTube Shorts and Instagram Reels"
+   }
   }
  },
  "heic-studio": {
@@ -386,6 +411,32 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "eyebrow": "iPhone Photos on Android Made Easy",
+    "h1": "Convert iPhone HEIC Photos to JPG on Your Android Phone.",
+    "desc": "iPhone photos often arrive as HEIC files that many apps and websites cannot open. HEIC Studio converts HEIC, HEIF, WebP and AVIF photos to JPG, PNG, WebP or PDF right on your phone. Nothing is uploaded.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   },
+   "pc": {
+    "eyebrow": "Apple Photos on Your PC Made Easy",
+    "h1": "Convert iPhone HEIC Photos to JPG on Your PC.",
+    "desc": "Moving photos from an iPhone or iPad to a computer often leaves you with .HEIC files that will not open. Online converters want you to upload your private photos. HEIC Studio converts them directly on your PC with zero cloud dependency."
+   }
   }
  },
  "pdf-knife": {
@@ -620,6 +671,25 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Uploading tax returns, contracts or medical forms to a website PDF tool exposes private data. PDF Knife merges PDFs, pulls out page ranges and splits every page into its own file, right on your phone.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   }
   }
  },
  "media-trim": {
@@ -854,6 +924,25 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Need to cut a clip, shrink a video or save the audio as MP3? Media Trim trims video, compresses it to 720p and saves MP3 or WAV audio right on your phone, with no uploads and no watermark.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   }
   }
  },
  "sc-pulse-studio": {
@@ -924,6 +1013,11 @@
     "src": "assets/screenshots/PulseStudio-5.png",
     "alt": "Pulse Studio screenshot 5",
     "label": "View 5"
+   },
+   {
+    "src": "assets/android/PulseStudio.png",
+    "alt": "Pulse Studio on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -1009,6 +1103,18 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your music stays on your phone. Nothing is uploaded."
+     },
+     null,
+     null
+    ]
+   }
   }
  },
  "sc-creator-forge": {
@@ -1073,6 +1179,11 @@
     "src": "assets/screenshots/CreatorForge-3.png",
     "alt": "SC Creator Forge screenshot 3",
     "label": "View 3"
+   },
+   {
+    "src": "assets/android/CreatorForge.png",
+    "alt": "Creator Forge on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -1153,6 +1264,19 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Turn one photo or video into every artwork size social platforms ask for, saved straight to your gallery and ready to share.",
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your files are processed on your phone. Nothing is uploaded."
+     },
+     null,
+     null
+    ]
+   }
   }
  },
  "screen-lens": {
@@ -1387,6 +1511,30 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "eyebrow": "Simple Phone Screen Recording",
+    "sub": "No Watermark, No Clutter.",
+    "desc": "Record your phone or tablet screen as an MP4 video or an animated GIF, with an optional microphone voiceover and no watermark. Pause, resume or stop from the notification.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   },
+   "pc": {
+    "desc": "Powerful recorders can be hard to learn, while others cost a lot or stamp watermarks on your videos. Screen Lens is a clean recorder for your PC that opens fast and records MP4 videos and animated GIFs with ease."
+   }
   }
  },
  "sc-paper-trail": {
@@ -1447,6 +1595,11 @@
     "src": "assets/screenshots/PaperTrail-3.png",
     "alt": "SC PaperTrail screenshot 3",
     "label": "View 3"
+   },
+   {
+    "src": "assets/android/PaperTrail.png",
+    "alt": "PaperTrail on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -1523,6 +1676,19 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Snap a receipt, invoice or letter and SC PaperTrail turns it into a searchable PDF on your phone, pulls out the key details and keeps everything easy to find.",
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your files are processed on your phone. Nothing is uploaded."
+     },
+     null,
+     null
+    ]
+   }
   }
  },
  "archive-unpacker": {
@@ -1757,6 +1923,28 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Open ZIP, RAR and 7z files on your phone without uploading them to a website. Look inside first, extract just the files you need, and make your own ZIPs.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   },
+   "pc": {
+    "desc": "Older extraction tools nag you with trial pop-ups or look decades old. Archive Unpacker opens ZIP, RAR, 7z and TAR files on your PC with a clean, modern look and a quick view inside every archive."
+   }
   }
  },
  "sc-file-flow": {
@@ -1821,6 +2009,11 @@
     "src": "assets/screenshots/FileFlow-3.png",
     "alt": "SC FileFlow screenshot 3",
     "label": "View 3"
+   },
+   {
+    "src": "assets/android/FileFlow.png",
+    "alt": "FileFlow on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -1901,6 +2094,18 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your files are processed on your phone. Nothing is uploaded."
+     },
+     null,
+     null
+    ]
+   }
   }
  },
  "dup-scrub": {
@@ -2135,6 +2340,30 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "h1": "Find & Clean Duplicate Files on Your Phone.",
+    "desc": "Duplicate photos, videos and downloads quietly fill up your phone. Dup Scrub finds exact byte-for-byte copies with a three-stage scan, and removed files go to a recovery bin first, so a mistake can be undone.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   },
+   "pc": {
+    "h1": "Find & Clean Duplicate Files on Your PC.",
+    "desc": "Duplicate downloads, repeated photo backups and extra copies of big videos quietly eat your storage. Dup Scrub uses a careful three-stage check to find identical files without false matches."
+   }
   }
  },
  "usb-flasher": {
@@ -2369,6 +2598,25 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "desc": "Make a bootable Linux USB drive from your phone or tablet with USB-OTG. USB Flasher only lists external USB drives, never your phone's storage, asks you to confirm before anything is erased, and can check the drive after writing.",
+    "trust": [
+     {
+      "title": "100% Local & Private",
+      "text": "Your files never leave your phone. No cloud uploads, no third-party tracking."
+     },
+     {
+      "title": "No Bloat",
+      "text": "No adverts, no account and nothing left running when you are done."
+     },
+     {
+      "title": "Pay Once, PRO Included",
+      "text": "The Android version has every PRO feature. No subscription."
+     }
+    ]
+   }
   }
  },
  "sc-rom-disc-smith": {
@@ -2433,6 +2681,11 @@
     "src": "assets/screenshots/RomDiscSmith-3.png",
     "alt": "SC ROM & Disc Smith screenshot 3",
     "label": "View 3"
+   },
+   {
+    "src": "assets/android/RomDiscSmith.png",
+    "alt": "ROM & Disc Smith on Android",
+    "label": "Android"
    }
   ],
   "demo": "",
@@ -2509,6 +2762,18 @@
      "short": true
     }
    ]
+  },
+  "os_text": {
+   "android": {
+    "trust": [
+     {
+      "title": "Private by design",
+      "text": "Your files are processed on your phone. Nothing is uploaded."
+     },
+     null,
+     null
+    ]
+   }
   }
  }
 }
