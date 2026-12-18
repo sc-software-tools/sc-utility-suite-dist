@@ -143,12 +143,16 @@ def build(app, p):
     free_label = "Get it free from Microsoft Store" if not pay else "Get it from Microsoft Store"
     primary = f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener" data-goatcounter-click="store-{app["id"]}">{free_label}</a>' if store else ""
     if buy:
-        buy_lab = "Buy direct (licence key)" if pay else ("Buy Premium" if "Premium" in app["badge"] else "Buy a PRO key")
+        buy_lab = "Buy direct" if pay else ("Buy Premium" if "Premium" in app["badge"] else "Buy PRO")
+        buy_note = "Pay once, instant download" if pay else "Pay once, instant licence key"
+        price = p.get("gumroad_price", "")
+        # Gumroad's referrer report reads the page referrer, so these links keep it (no noreferrer).
+        buy_html = f'<span>{E(buy_lab)}{" <b>" + E(price) + "</b>" if price else ""}</span><small>{buy_note}</small>'
         if not store:
-            primary = f'<a class="btn btn--primary" href="{E(buy)}" target="_blank" rel="noopener" data-goatcounter-click="buy-{app["id"]}">{E(buy_lab)}</a>'
+            primary = f'<a class="btn btn--primary btn--buy" href="{E(buy)}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-{app["id"]}">{buy_html}</a>'
             second = ""
         else:
-            second = f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener" data-goatcounter-click="buy-{app["id"]}">{E(buy_lab)}</a>'
+            second = f'<a class="btn btn--buy" href="{E(buy)}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-{app["id"]}">{buy_html}</a>'
     else:
         second = ""
     primary = primary.replace('class="btn btn--primary"', 'class="btn btn--primary btn--lead"', 1)
@@ -204,7 +208,7 @@ def build(app, p):
                 li = "".join((f'<li data-t-android="{E(PLAN_ITEM_VARIANTS[x])}" data-t-pc="{E(PLAN_ITEM_VARIANTS[x])}">{E(x)}</li>' if x in PLAN_ITEM_VARIANTS else f"<li>{E(x)}</li>") for x in c["items"])
                 btn = (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Get it free</a>' if not c["pro"] else
                        (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Upgrade in the Store app</a>' if store else "") +
-                       (f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener">Buy a PRO key</a>' if buy else "") + and_btn)
+                       (f'<a class="btn btn--buy" href="{E(buy)}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-{app["id"]}">{buy_html}</a>' if buy else "") + and_btn)
                 cards += f'''<div class="p-plan{" p-plan--pro" if c["pro"] else ""}"><p class="p-plan__badge">{E(c["badge"].capitalize())}</p><h3>{E(c["title"])}</h3><p class="p-plan__desc">{E(c["desc"])}</p><ul>{li}</ul><div class="p-plan__ctas">{btn}</div></div>'''
             out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], pr["intro"])}{and_p}<div class="p-plans">{cards}</div></div></section>')
         else:
@@ -219,8 +223,9 @@ def build(app, p):
     out.append(f'<section class="section" id="more-apps"><div class="wrap">{section_head("More from SC Software", "Other apps you might like")}<div class="p-others">{others}<a class="p-other p-other--suite" href="index.html#suite"><img src="assets/icons/SCUtilitySuite.png?v=5" alt="" width="40" height="40" loading="lazy"><span><b>SC Utility Suite</b><small>Seven tools, one free app</small></span></a></div></div></section>')
     plats = ", ".join({"windows": "Windows", "linux": "Linux", "android": "Android"}[x] for x in app["platforms"])
     sticky_href = store or buy
+    sticky_buy = f'<a class="btn p-sticky__buy os-hide-android" href="{E(buy)}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1" data-goatcounter-click="buy-sticky-{app["id"]}">{E(buy_lab)}</a>' if buy and store else ""
     sticky_and = f'<a class="btn btn--primary os-only-android" href="{E(a["href"])}" target="_blank" rel="noopener" tabindex="-1">Get it</a>' if a else ""
-    sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary os-hide-android" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a>{sticky_and}</div>''' if sticky_href else ""
+    sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary os-hide-android" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a>{sticky_buy}{sticky_and}</div>''' if sticky_href else ""
     head = p["head"]
     android_attr = ' data-android="%s"' % E(p["android"]["href"]) if p.get("android") else ""
     plat_html = "".join('<span class="p-plat">%s</span>' % x for x in plats.split(", "))
@@ -233,7 +238,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=9">
+<link rel="stylesheet" href="assets/sc.css?v=10">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -295,7 +300,7 @@ def build(app, p):
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=3"></script>
+<script src="assets/sc.js?v=4"></script>
 </body>
 </html>
 '''

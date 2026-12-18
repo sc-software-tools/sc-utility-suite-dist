@@ -559,3 +559,14 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 [data-os="android"]:not(.os-ready) [data-t-android], [data-os="linux"]:not(.os-ready) [data-t-pc],
 [data-os="android"]:not(.os-ready) #p-shot, [data-os="linux"]:not(.os-ready) #p-shot { visibility: hidden; }
 [data-os="android"] .p-thumb[data-for="android"], [data-os="linux"] .p-thumb[data-for="linux"] { order: -1; }
+/* Buy direct (Gumroad): a strong second choice with the price and what you get */
+.btn--buy { flex-direction: column; gap: 3px; padding-block: 8px; line-height: 1.15; border-color: rgba(var(--app, 16, 185, 129), .65);
+  background: linear-gradient(160deg, rgba(var(--app, 16, 185, 129), .18), rgba(var(--app, 16, 185, 129), .06)), var(--surface-2); text-align: center; }
+.btn--buy b { font-weight: 800; }
+.btn--buy small { font-size: 12.5px; font-weight: 600; color: var(--text-2); }
+.btn--primary.btn--buy small { color: inherit; opacity: .85; }
+.dl-buttons { display: flex; flex-direction: column; gap: 8px; }
+.dl-buttons .btn { min-height: 44px; white-space: nowrap; }
+.p-sticky .p-sticky__buy { padding: 0 14px; }
+.os-hide-android { }
+[data-os="android"] .os-hide-android { display: none; }

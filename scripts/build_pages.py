@@ -35,7 +35,7 @@ def version(links):
     return ""
 
 
-def row(name, icon, rgb, badge, page, links, store, android=None):
+def row(name, icon, rgb, badge, page, links, store, android=None, buy=None):
     win = [h for h in links if re.search(r"\.(exe|zip)$", h, re.I)]
     lin = [h for h in links if re.search(r"\.(deb|gz|appimage)$", h, re.I) or "snapcraft.io" in h]
     a = lambda h: f'<a href="{E(h)}" target="_blank" rel="noopener" data-goatcounter-click="dl-{E(label(h))}">{E(label(h))}</a>'
@@ -45,8 +45,20 @@ def row(name, icon, rgb, badge, page, links, store, android=None):
     return f'''<div class="dl-row" style="--app: {rgb}">
   <a class="dl-app" href="{E(page)}"><img src="{E(icon)}?v=5" alt="" width="48" height="48"><span><b>{E(name)}</b><small>{E(badge)}{" &middot; v" + v if v else ""}</small></span></a>
   <div class="dl-links"><div class="dl-group dl-group--win"><span>Windows</span>{"".join(a(h) for h in win)}</div><div class="dl-group dl-group--linux"><span>Linux</span>{"".join(a(h) for h in lin)}</div>{andr}</div>
-  {store_btn}
+  <div class="dl-buttons">{store_btn}{buy or ""}</div>
 </div>'''
+
+
+def buy_btn(app, p):
+    """Gumroad button for Windows and Linux visitors. Keeps the page referrer so Gumroad credits this site."""
+    m = re.search(r'https://scsoftware\.gumroad\.com/l/[A-Za-z0-9_-]+', json.dumps(p))
+    if not m:
+        return ""
+    pay = app["model"] == "pay"
+    lab = "Buy direct" if pay else ("Buy Premium" if "Premium" in app["badge"] else "Buy PRO")
+    price = p.get("gumroad_price", "")
+    return (f'<a class="btn btn--buy dl-buy os-hide-android" href="{E(m.group(0))}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" '
+            f'data-goatcounter-click="buy-dl-{app["id"]}"><span>{E(lab)}{" <b>" + E(price) + "</b>" if price else ""}</span></a>')
 
 
 def store_of(ctas):
@@ -59,11 +71,12 @@ def store_of(ctas):
 
 def downloads():
     s = DATA["suite"]
-    rows = [row("SC Utility Suite", "assets/icons/SCUtilitySuite.png", "16, 185, 129", "Free + Pro (seven apps in one)", "index.html#suite", s["links"], s["store"])]
+    rows = [row("SC Utility Suite", "assets/icons/SCUtilitySuite.png", "16, 185, 129", "Free + Pro (seven apps in one)", "index.html#suite", s["links"], s["store"], None,
+                f'<a class="btn btn--buy dl-buy os-hide-android" href="{E(HOME["suite"]["pro_link"])}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-dl-suite"><span>Buy Suite PRO <b>{E(HOME["suite"]["pro_price"])}</b></span></a>')]
     for app in HOME["apps"]:
         p = PRODUCTS[app["id"]]
         links = [c["href"] for c in p["ctas"] if label(c["href"])]
-        rows.append(row(app["name"], app["icon"], app["rgb"], app["badge"], app["page"], links, store_of(p["ctas"]), p.get("android")))
+        rows.append(row(app["name"], app["icon"], app["rgb"], app["badge"], app["page"], links, store_of(p["ctas"]), p.get("android"), buy_btn(app, p)))
     extras = "".join(f'<li><a href="{E(h)}" target="_blank" rel="noopener">{E(t)}</a></li>' for t, h in DATA["extras"])
     body = page_hero("Downloads", "Every app, every way to get it",
                      "The Microsoft Store is the easiest way on Windows: one click, automatic updates and no warnings. Prefer a direct download? Every installer, portable ZIP and Linux package is below. On Android, every app is on itch.io.") + f'''
