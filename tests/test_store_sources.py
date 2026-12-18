@@ -123,5 +123,25 @@ class Amazon(unittest.TestCase):
         self.assertIn("token HTTP 401", d["error"])
 
 
+class GumroadUtm(unittest.TestCase):
+    def test_summary(self):
+        links = [
+            {"utm_source": "app", "utm_medium": "windows", "target_resource_type": "product_page", "target_resource_id": "p1", "total_clicks": 5, "unique_clicks": 4, "enabled": True},
+            {"utm_source": "app", "utm_medium": "linux", "target_resource_type": "product_page", "target_resource_id": "p1", "total_clicks": 2, "unique_clicks": 2, "enabled": True},
+            {"utm_source": "youtube", "utm_medium": "video", "target_resource_type": "product_page", "target_resource_id": "p2", "total_clicks": 9, "unique_clicks": 7, "enabled": True},
+        ]
+        products = [{"id": "p1", "name": "PDF Knife PRO"}, {"id": "p2", "name": "Suite PRO"}]
+        sales = [{"utm_source": "app", "utm_medium": "windows", "product_id": "p1", "quantity": 1}, {"utm_source": "", "product_id": "p2"}]
+        u = sss.gumroad_utm_summary(links, products, sales)
+        med = {m["medium"]: m for m in u["by_medium"]}
+        self.assertEqual(med["windows"], {"medium": "windows", "clicks": 5, "unique_clicks": 4, "sales": 1})
+        self.assertEqual(med["linux"]["sales"], 0)
+        self.assertNotIn("video", med)
+        prod = {p["id"]: p for p in u["by_product"]}
+        self.assertEqual(prod["p1"]["clicks"], 7)
+        self.assertEqual(prod["p1"]["app_sales"], 1)
+        self.assertEqual(prod["p2"]["name"], "Suite PRO")
+
+
 if __name__ == "__main__":
     unittest.main()
