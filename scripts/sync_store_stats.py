@@ -606,6 +606,58 @@ def fetch_snap_stats():
     return {"configured": True, "total_installs": total, "snaps": snaps, "os_breakdown": os_list, "countries": countries}
 
 
+def gumroad_utm_summary(links, products, sales):
+    """In-app buy links (utm_source=app, utm_medium=windows/linux) from Gumroad's UTM links: clicks per platform and
+    per product, set against the sales that carried the same tags. Gumroad's API has no product page views."""
+    names = {p.get("id"): p.get("name") for p in products if p.get("id")}
+    by_medium, by_product = {}, {}
+    for link in links:
+        if not link.get("enabled", True) and not link.get("total_clicks"):
+            continue
+        clicks, unique = int(link.get("total_clicks") or 0), int(link.get("unique_clicks") or 0)
+        pid = link.get("target_resource_id") if link.get("target_resource_type") == "product_page" else None
+        if pid:
+            e = by_product.setdefault(pid, {"id": pid, "name": names.get(pid) or link.get("title") or pid, "clicks": 0, "unique_clicks": 0, "app_sales": 0})
+            e["clicks"] += clicks; e["unique_clicks"] += unique
+        if (link.get("utm_source") or "").lower() == "app":
+            m = (link.get("utm_medium") or "other").lower()
+            e = by_medium.setdefault(m, {"medium": m, "clicks": 0, "unique_clicks": 0, "sales": 0})
+            e["clicks"] += clicks; e["unique_clicks"] += unique
+    for s in sales:
+        if (s.get("utm_source") or "").lower() != "app":
+            continue
+        m = (s.get("utm_medium") or "other").lower()
+        by_medium.setdefault(m, {"medium": m, "clicks": 0, "unique_clicks": 0, "sales": 0})["sales"] += int(s.get("quantity") or 1)
+        pid = s.get("product_id")
+        if pid in by_product:
+            by_product[pid]["app_sales"] += int(s.get("quantity") or 1)
+    return {"configured": True, "links": len(links), "by_medium": sorted(by_medium.values(), key=lambda x: -x["clicks"]),
+            "by_product": sorted(by_product.values(), key=lambda x: -x["clicks"])}
+
+
+def fetch_gumroad_utm(token, products, sales):
+    """UTM link clicks from GET /v2/utm_links (works with the normal access token). Keeps the last section on failure."""
+    prev = (previous_payload_section("gumroad") or {}).get("utm") or {"configured": False, "by_medium": [], "by_product": []}
+    try:
+        links, page_key = [], None
+        for _ in range(20):
+            params = {"access_token": token}
+            if page_key:
+                params["page_key"] = page_key
+            r = requests.get("https://api.gumroad.com/v2/utm_links", params=params, timeout=30)
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}")
+            body = r.json()
+            links += body.get("utm_links", [])
+            page_key = body.get("next_page_key")
+            if not page_key:
+                break
+        return gumroad_utm_summary(links, products, sales)
+    except Exception as e:
+        print(f"Gumroad UTM links unavailable: {_mask(e, token)[:200]}")
+        return prev
+
+
 def fetch_gumroad_stats():
     token = os.environ.get("GUMROAD_ACCESS_TOKEN")
     if not token:
@@ -650,6 +702,7 @@ def fetch_gumroad_stats():
                 total_cents += cents
                 prod_list.append({
                     "name": p.get("name"),
+                    "id": p.get("id"),
                     "sales": sales,
                     "revenue_usd": round(cents / 100.0, 2),
                     "price": p.get("formatted_price")
@@ -666,6 +719,7 @@ def fetch_gumroad_stats():
                         code = (s.get("country_iso2") or "").upper()
                         recent_sales.append({
                             "source": "Gumroad",
+                            "product_id": s.get("product_id") or "",
                             "app": s.get("product_name") or "SC Utility Suite PRO",
                             "date": (s.get("created_at") or "")[:10],
                             "market": code or "Web",
@@ -689,6 +743,7 @@ def fetch_gumroad_stats():
                 "total_sales": total_sales,
                 "total_revenue_usd": round(total_cents / 100.0, 2),
                 "products": prod_list,
+                "utm": fetch_gumroad_utm(token, prod_list, recent_sales),
                 "recent_sales": recent_sales
             }
         else:
