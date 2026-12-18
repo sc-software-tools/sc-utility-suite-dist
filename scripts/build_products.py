@@ -101,6 +101,35 @@ def watch_block(app, y):
             f'<p class="p-watch__note">The video loads from YouTube only when you press play.</p></div>{more_html}</div>')
 
 
+OS_KEYS = ("android", "pc")  # "pc" is shown to Linux visitors where the default text says Windows
+PLAN_ITEM_VARIANTS = {"Clean Windows 11 Fluent interface": "Clean, simple interface"}
+THUMB_OS = {"Windows 11": "windows", "Linux": "linux", "Android": "android"}
+# Runs right after the hero and trust row: swaps in the visitor's device wording (data-t-android / data-t-pc) and
+# leads the gallery with that device's screenshot. Until it runs those parts stay invisible, so nothing flashes.
+OS_SWAP = """<script>(function(){var d=document.documentElement,o=d.getAttribute("data-os"),k=o==="android"?"android":o==="linux"?"pc":"";
+if(k)[].forEach.call(document.querySelectorAll("[data-t-"+k+"]"),function(e){e.textContent=e.getAttribute("data-t-"+k);});
+var t=o&&document.querySelector('.p-thumb[data-for="'+o+'"]');
+if(t&&!t.classList.contains("on")){var s=document.getElementById("p-shot");s.src=t.getAttribute("data-src");s.alt=t.getAttribute("data-alt");
+[].forEach.call(document.querySelectorAll(".p-thumb.on"),function(x){x.classList.remove("on");});t.classList.add("on");}
+d.classList.add("os-ready");})();</script>"""
+
+
+def thumb_for(v):
+    return ' data-for="%s"' % THUMB_OS[v["label"]] if v["label"] in THUMB_OS else ""
+
+
+def tv(p, key, idx=None, field=None):
+    """data-t-android / data-t-pc attributes for a piece of text that has a device-specific version."""
+    out = ""
+    for o in OS_KEYS:
+        v = ((p.get("os_text") or {}).get(o) or {}).get(key)
+        if idx is not None:
+            v = v[idx][field] if v and v[idx] else None
+        if v:
+            out += f' data-t-{o}="{E(v)}"'
+    return out
+
+
 def section_head(eyebrow, title, intro="", hid=""):
     i = f"<p>{E(intro)}</p>" if intro else ""
     ida = ' id="%s"' % hid if hid else ""
@@ -133,11 +162,11 @@ def build(app, p):
     winget = f'<p class="p-winget desktop-only"><span>winget</span><code>{E(p["winget"])}</code><button type="button" class="p-copy" data-copy="{E(p["winget"])}">Copy</button></p>' if p["winget"] else ""
     views = p["views"] or [dict(src=app["shot"], alt=name, label="View 1")]
     thumbs = "".join(
-        f'<button type="button" class="p-thumb{" on" if i == 0 else ""}" data-src="{E(v["src"])}" data-alt="{E(v["alt"])}" aria-label="Show {E(v["label"])}"><img src="{E(v["src"])}" alt="" loading="lazy"><span>{E(v["label"])}</span></button>'
+        f'<button type="button" class="p-thumb{" on" if i == 0 else ""}"{thumb_for(v)} data-src="{E(v["src"])}" data-alt="{E(v["alt"])}" aria-label="Show {E(v["label"])}"><img src="{E(v["src"])}" alt="" loading="lazy"><span>{E(v["label"])}</span></button>'
         for i, v in enumerate(views))
     if p["demo"]:
         thumbs += f'<button type="button" class="p-thumb p-thumb--video" data-video="{E(p["demo"])}" aria-label="Play the demo"><span class="p-play" aria-hidden="true"></span><span>Demo</span></button>'
-    trust = "".join(f'<div class="value"><i aria-hidden="true">{E(x["icon"])}</i><b>{E(x["title"])}</b><p>{E(x["text"])}</p></div>' for x in p["trust"])
+    trust = "".join(f'<div class="value"><i aria-hidden="true">{E(x["icon"])}</i><b{tv(p, "trust", i, "title")}>{E(x["title"])}</b><p{tv(p, "trust", i, "text")}>{E(x["text"])}</p></div>' for i, x in enumerate(p["trust"]))
     out = []
     f = p["features"]
     if f and f["items"]:
@@ -172,7 +201,7 @@ def build(app, p):
         if pr["cards"]:
             cards = ""
             for c in pr["cards"]:
-                li = "".join(f"<li>{E(x)}</li>" for x in c["items"])
+                li = "".join((f'<li data-t-android="{E(PLAN_ITEM_VARIANTS[x])}" data-t-pc="{E(PLAN_ITEM_VARIANTS[x])}">{E(x)}</li>' if x in PLAN_ITEM_VARIANTS else f"<li>{E(x)}</li>") for x in c["items"])
                 btn = (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Get it free</a>' if not c["pro"] else
                        (f'<a class="btn btn--primary" href="{E(store)}" target="_blank" rel="noopener">Upgrade in the Store app</a>' if store else "") +
                        (f'<a class="btn" href="{E(buy)}" target="_blank" rel="noopener">Buy a PRO key</a>' if buy else "") + and_btn)
@@ -204,7 +233,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=8">
+<link rel="stylesheet" href="assets/sc.css?v=9">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -228,10 +257,10 @@ def build(app, p):
   <section class="p-hero" id="top" aria-labelledby="hero-title">
     <div class="wrap p-hero__grid">
       <div class="p-hero__copy">
-        <div class="p-id"><img src="{E(app["icon"])}?v=5" alt="" width="64" height="64"><div><p class="p-name">{E(name)}</p><p class="p-eyebrow">{E(p["eyebrow"].split(" · ")[0])}</p></div></div>
-        <h1 id="hero-title">{E(p["h1"])}</h1>
-        <p class="p-sub">{E(p["sub"])}</p>
-        <p class="lead">{E(p["desc"])}</p>
+        <div class="p-id"><img src="{E(app["icon"])}?v=5" alt="" width="64" height="64"><div><p class="p-name">{E(name)}</p><p class="p-eyebrow"{tv(p, "eyebrow")}>{E(p["eyebrow"].split(" · ")[0])}</p></div></div>
+        <h1 id="hero-title"{tv(p, "h1")}>{E(p["h1"])}</h1>
+        <p class="p-sub"{tv(p, "sub")}>{E(p["sub"])}</p>
+        <p class="lead"{tv(p, "desc")}>{E(p["desc"])}</p>
         <div class="p-get">
         <div class="hero-cta-group p-ctas" id="download">{linux_btn}{primary}{second}</div>
         <div class="p-badges"><span class="badge{" badge--pay" if pay else ""}">{E(app["badge"])}</span>{plat_html}</div>
@@ -250,6 +279,7 @@ def build(app, p):
   </section>
 
   <section class="section p-trust" aria-label="Why {E(name)}"><div class="wrap"><div class="values values--3">{trust}</div></div></section>
+  {OS_SWAP}
   {"".join(out)}
 </main>
 {sticky}
