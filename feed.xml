@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-13T19:35:54Z</updated>
+  <updated>2026-12-18T19:44:46Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.9</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.9"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.9</id>
+    <updated>2026-12-18T19:44:46Z</updated>
+    <summary>All seven apps and SC Utility Suite, for Windows (installer or portable ZIP) and Linux (.deb, portable .tar.gz or AppImage). Also on the Microsoft Store and the Snap Store.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.8</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.8"/>
@@ -209,12 +216,5 @@
     <id>https://apps.scsoftwarehq.com/#release-suite-v1.0.3</id>
     <updated>2026-11-13T20:49:45Z</updated>
     <summary>The suite bundle contains Media Trim 1.0.4 and version 1.0.3 of the other six applications.</summary>
-  </entry>
-  <entry>
-    <title>SC Utility Suite v1.0.2 - Upgrade dialog fixes and suite branding</title>
-    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.0.2"/>
-    <id>https://apps.scsoftwarehq.com/#release-suite-v1.0.2</id>
-    <updated>2026-11-13T17:07:30Z</updated>
-    <summary>Seven practical Windows utilities, with the shared PRO upgrade window repaired and a suite-branded all-in-one installer.</summary>
   </entry>
 </feed>
