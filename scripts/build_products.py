@@ -124,7 +124,7 @@ def tv(p, key, idx=None, field=None):
     for o in OS_KEYS:
         v = ((p.get("os_text") or {}).get(o) or {}).get(key)
         if idx is not None:
-            v = v[idx][field] if v and v[idx] else None
+            v = (v[idx][field] if field else v[idx]) if v and idx < len(v) and v[idx] else None
         if v:
             out += f' data-t-{o}="{E(v)}"'
     return out
@@ -158,7 +158,7 @@ def build(app, p):
     linux_href, linux_lab = (snap, "Get it from the Snap Store") if snap else (deb, "Download for Linux (.deb)")
     linux_btn = f'<a class="btn btn--primary os-only-linux" href="{E(linux_href)}" target="_blank" rel="noopener" data-goatcounter-click="linux-{app["id"]}">{linux_lab}</a>' if linux_href else ""
     DO = ' class="desktop-only"'
-    notes = "".join(f'<li{DO if "code-signed" in n else ""}>{E(n)}</li>' for n in p["notes"])
+    notes = "".join(f'<li{DO if "code-signed" in n else ""}{tv(p, "notes", i)}>{E(n)}</li>' for i, n in enumerate(p["notes"]))
     winget = f'<p class="p-winget desktop-only"><span>winget</span><code>{E(p["winget"])}</code><button type="button" class="p-copy" data-copy="{E(p["winget"])}">Copy</button></p>' if p["winget"] else ""
     views = p["views"] or [dict(src=app["shot"], alt=name, label="View 1")]
     thumbs = "".join(
@@ -209,7 +209,7 @@ def build(app, p):
             out.append(f'<section class="section" id="pricing"><div class="wrap">{section_head(pr["eyebrow"] or "Price", pr["title"], pr["intro"])}{and_p}<div class="p-plans">{cards}</div></div></section>')
         else:
             btns = primary + second + and_btn
-            out.append(f'''<section class="section" id="pricing"><div class="wrap"><div class="p-pay"><div><p class="eyebrow">{E(pr["eyebrow"] or "Price")}</p><h2>{E(pr["title"])}</h2><p>{pr["intro_html"]}</p>{and_p}</div><div class="p-pay__ctas">{btns}</div></div></div></section>''')
+            out.append(f'''<section class="section" id="pricing"><div class="wrap"><div class="p-pay"><div><p class="eyebrow">{E(pr["eyebrow"] or "Price")}</p><h2>{E(pr["title"])}</h2><p{tv(p, "pricing_intro")}>{pr["intro_html"]}</p>{and_p}</div><div class="p-pay__ctas">{btns}</div></div></div></section>''')
     if p["faq"]:
         faq = "".join(f'<details><summary>{E(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>' for q in p["faq"])
         out.append(f'<section class="section" id="faq"><div class="wrap">{section_head("Questions", "Good to know")}<div class="faq">{faq}</div></div></section>')

@@ -56,7 +56,7 @@ GUIDES = [
   intro="RAR and 7z are common for downloads and shared folders, but older Windows versions can't open them, and some tools nag you to buy a licence. Here's what works.",
   sections=[
    ("Windows 11: try File Explorer first", "Recent Windows 11 updates can extract RAR and 7z files from File Explorer: right-click the file and choose <strong>Extract All</strong>. If that option is missing (Windows 10 or older Windows 11), or the archive is password-protected or split into parts, use a dedicated tool."),
-   ("Linux: use your package manager or a desktop app", "Most desktops open ZIP and TAR out of the box. For RAR and 7z install <code>unrar</code> and <code>7zip</code> (or <code>p7zip</code>), or use Archive Unpacker from the Snap Store, a .deb or a .tar.gz."),
+   ("Linux: use your package manager or a desktop app", "Most desktops open ZIP and TAR out of the box. For RAR and 7z, get Archive Unpacker from the Snap Store, a .deb or a .tar.gz."),
    ("Watch out for unsafe archives", "A badly made or malicious archive can try to write files outside the folder you chose. Archive Unpacker checks every path and blocks this."),
   ],
   steps=[("Install Archive Unpacker", "Free from the Microsoft Store, the Snap Store, or as an installer or package from the Archive Unpacker page."),
@@ -73,7 +73,7 @@ GUIDES = [
   intro="To install Linux, reinstall Windows or run a rescue tool, you need the ISO image written to a USB stick, not just copied onto it. Here's how to do it safely.",
   sections=[
    ("Before you start", "You need the ISO file, a USB stick at least as big as the image (8 GB is usually enough), and a backup of anything on the stick: <strong>writing an image erases the whole drive</strong>."),
-   ("Choosing a tool", "Well-known free tools include Rufus (Windows) and balenaEtcher. USB Flasher focuses on safety: it lists only removable USB drives, never your system disks, and asks you to confirm the exact drive before erasing anything."),
+   ("Choosing a tool", "Pick a tool that cannot touch the wrong disk. USB Flasher focuses on safety: it lists only removable USB drives, never your system disks, and asks you to confirm the exact drive before erasing anything."),
    ("Windows installer ISOs", "Microsoft's own Media Creation Tool is the simplest way to make a Windows 10 or 11 installer, because Windows ISOs contain a file too large for some USB formats."),
   ],
   steps=[("Install USB Flasher", "Free for Windows (installer or portable) and Linux (Snap Store, .deb, .tar.gz) from the USB Flasher page."),
