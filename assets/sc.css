@@ -483,3 +483,23 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 @media (prefers-color-scheme: light) { body { --glow-k: .11; } }
 @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
 .hq::before { display: none; }
+
+/* Product pages: Android on itch.io (hero card) and the "Watch it" YouTube block (click to load) */
+.p-android { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: var(--sp-2); padding: 12px 14px; border-radius: var(--radius-sm); background: linear-gradient(140deg, rgba(var(--app), .12), transparent 70%), var(--surface); border: 1px solid var(--line); }
+.p-android__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: rgba(61, 220, 132, .14); color: #3ddc84; flex: 0 0 auto; }
+.p-android__text { display: grid; gap: 2px; flex: 1 1 200px; min-width: 0; }
+.p-android__text small { color: var(--text-2); font-size: 14px; }
+.p-android .btn { flex: 0 0 auto; }
+.is-phone .p-android { display: none; }
+.dl-group a.dl-itch { white-space: nowrap; }
+.p-watch__head { margin: var(--sp-3) 0 var(--sp-2); font-size: var(--fs-2); }
+.p-watch { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--sp-3); align-items: start; }
+.p-watch .video { display: grid; gap: 8px; min-width: 0; }
+.p-watch .video-frame { border: 1px solid var(--line-2); }
+.p-watch__note { margin: 0; color: var(--muted); font-size: 13px; }
+.p-watch__label { margin: 0 0 10px; font-weight: 800; }
+.p-watch__more ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.p-watch__more a { display: grid; gap: 2px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--text); font-weight: 600; font-size: 15px; line-height: 1.4; }
+.p-watch__more a:hover { border-color: rgba(var(--app), .6); }
+.p-watch__more small { color: rgb(var(--app)); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 960px) { .p-watch { grid-template-columns: minmax(0, 1fr); } }
