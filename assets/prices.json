@@ -1,0 +1,142 @@
+{
+ "updated": "2026-12-18T19:23:46Z",
+ "gumroad": {
+  "fhrpm": {
+   "price": "$19.99",
+   "cents": 1999,
+   "currency": "usd"
+  },
+  "sc-archive-unpacker": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-creator-forge": {
+   "price": "$14.99",
+   "cents": 1499,
+   "currency": "usd"
+  },
+  "sc-dup-scrub": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-file-flow": {
+   "price": "$19.99",
+   "cents": 1999,
+   "currency": "usd"
+  },
+  "sc-heic-studio": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-media-trim": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-paper-trail": {
+   "price": "$19.99",
+   "cents": 1999,
+   "currency": "usd"
+  },
+  "sc-pdf-knife": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-pulse-cut": {
+   "price": "$9.99",
+   "cents": 999,
+   "currency": "usd"
+  },
+  "sc-pulse-studio": {
+   "price": "$14.99",
+   "cents": 1499,
+   "currency": "usd"
+  },
+  "sc-rom-disc-smith": {
+   "price": "$6.99",
+   "cents": 699,
+   "currency": "usd"
+  },
+  "sc-screen-lens": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "sc-usb-flasher": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  }
+ },
+ "itch": {
+  "archive-unpacker-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "dup-scrub-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "heic-studio-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "media-trim-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "pdf-knife-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "pulse-studio-for-android": {
+   "price": "$14.99",
+   "cents": 1499,
+   "currency": "usd"
+  },
+  "sc-creator-forge-for-android": {
+   "price": "$14.99",
+   "cents": 1499,
+   "currency": "usd"
+  },
+  "sc-fileflow-for-android": {
+   "price": "$19.99",
+   "cents": 1999,
+   "currency": "usd"
+  },
+  "sc-papertrail-for-android": {
+   "price": "$19.99",
+   "cents": 1999,
+   "currency": "usd"
+  },
+  "sc-pulse-cut-premium-for-android": {
+   "price": "$9.99",
+   "cents": 999,
+   "currency": "usd"
+  },
+  "sc-rom-disc-smith-for-android": {
+   "price": "$6.99",
+   "cents": 699,
+   "currency": "usd"
+  },
+  "screen-lens-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  },
+  "usb-flasher-pro-for-android": {
+   "price": "$3.99",
+   "cents": 399,
+   "currency": "usd"
+  }
+ }
+}

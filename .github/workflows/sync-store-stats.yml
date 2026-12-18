@@ -53,11 +53,21 @@ jobs:
           AMAZON_CLIENT_SECRET: ${{ secrets.AMAZON_CLIENT_SECRET }}
         run: python scripts/sync_store_stats.py
 
+      # Public prices for the website (assets/prices.json, read by assets/sc.js). Prices only, nothing private.
+      # Rewritten only when a store price changes, so it is committed only then.
+      - name: Sync Public Prices
+        continue-on-error: true   # a price hiccup must never block the stats commit
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
+        run: python scripts/sync_prices.py
+
       - name: Commit and Push if Changed
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add ecosystem-data.enc.json   # stats.html is only a redirect now (the dashboard is scsoftwarehq.com/stats/)
+          git add assets/prices.json        # public store prices for the website; only changes when a price does
           git rm -q --cached --ignore-unmatch store-stats.json ecosystem-data.json
           git diff-index --quiet HEAD && exit 0
           git commit -q -m "Auto-sync Microsoft Store and Gumroad analytics"
