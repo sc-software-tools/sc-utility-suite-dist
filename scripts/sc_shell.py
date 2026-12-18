@@ -12,6 +12,18 @@ SITE = "https://apps.scsoftwarehq.com/"
 E = html.escape
 
 
+def price_span(store, key, fmt=" {p}"):
+    """Empty placeholder that sc.js fills from assets/prices.json (written from the stores, never typed by hand).
+    If the prices cannot be loaded it stays empty, so the text still reads correctly without a number."""
+    if not key:
+        return ""
+    return f'<span class="price" data-price-{store}="{E(key)}" data-price-format="{E(fmt)}"></span>'
+
+
+def slug_of(url):
+    return (url or "").rstrip("/").rsplit("/", 1)[-1]
+
+
 # Runs first in <head>: tags <html data-os="android|ios|mac|windows|linux"> so sc.css can lead with the right
 # download for the visitor's device before anything paints. No JS or an unknown device: no attribute, neutral page.
 OS_DETECT = """<script>(function(){var n=navigator,u=n.userAgent||"",p=((n.userAgentData&&n.userAgentData.platform)||"").toLowerCase(),o="";
@@ -47,7 +59,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{b}assets/sc.css?v=11">
+<link rel="stylesheet" href="{b}assets/sc.css?v=13">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {extra_head}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -84,7 +96,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
   </div>
 </footer>
 <script src="{b}mobile.js?v=4"></script>
-<script src="{b}assets/sc.js?v=4"></script>
+<script src="{b}assets/sc.js?v=6"></script>
 </body>
 </html>
 '''

@@ -9,7 +9,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sc_shell import OS_DETECT  # noqa: E402
+from sc_shell import OS_DETECT, price_span, slug_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = json.load(open(os.path.join(ROOT, "scripts", "home_data.json"), encoding="utf-8"))
@@ -82,7 +82,7 @@ def android_block(app, a):
     if not a:
         return ""
     return (f'<div class="p-android"><span class="p-android__icon">{ANDROID_SVG}</span><span class="p-android__text"><b><span class="os-v-neutral">On Android?</span><span class="os-v-android">Get it for Android</span><span class="os-v-desktop">Also on Android</span></b>'
-            f'<small>Get {android_what(a)} on itch.io for {E(a["price"])}. Pay once, keep it.</small></span>'
+            f'<small>Get {android_what(a)} on itch.io{price_span("itch", slug_of(a["href"]), " for {p}")}. Pay once, keep it.</small></span>'
             f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Get it for Android on itch.io</a></div>')
 
 
@@ -145,9 +145,8 @@ def build(app, p):
     if buy:
         buy_lab = "Buy direct" if pay else ("Buy Premium" if "Premium" in app["badge"] else "Buy PRO")
         buy_note = "Pay once, instant download" if pay else "Pay once, instant licence key"
-        price = p.get("gumroad_price", "")
         # Gumroad's referrer report reads the page referrer, so these links keep it (no noreferrer).
-        buy_html = f'<span>{E(buy_lab)}{" <b>" + E(price) + "</b>" if price else ""}</span><small>{buy_note}</small>'
+        buy_html = f'<span>{E(buy_lab)}{price_span("gumroad", slug_of(buy))}</span><small>{buy_note}</small>'
         if not store:
             primary = f'<a class="btn btn--primary btn--buy" href="{E(buy)}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-{app["id"]}">{buy_html}</a>'
             second = ""
@@ -205,9 +204,9 @@ def build(app, p):
         out.append(f'<section class="section" id="videos"><div class="wrap">{section_head("Watch it", f"See {name} in action", "Tap to play, or open any video on YouTube.")}{watch_block(app, p["youtube"])}</div></section>')
     pr = p["pricing"]
     a = p.get("android")
-    and_line = f'On Android, get {android_what(a)} on itch.io for {a["price"]}.' if a else ""
+    and_line = f'On Android, get {E(android_what(a))} on itch.io{price_span("itch", slug_of(a["href"]), " for {p}")}.' if a else ""
     and_btn = f'<a class="btn btn--android" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Android on itch.io</a>' if a else ""
-    and_p = f'<p class="p-and-line">{E(and_line)}</p>' if and_line else ""
+    and_p = f'<p class="p-and-line">{and_line}</p>' if and_line else ""
     if pr:
         if pr["cards"]:
             cards = ""
@@ -245,7 +244,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=11">
+<link rel="stylesheet" href="assets/sc.css?v=13">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -308,7 +307,7 @@ def build(app, p):
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=4"></script>
+<script src="assets/sc.js?v=6"></script>
 </body>
 </html>
 '''

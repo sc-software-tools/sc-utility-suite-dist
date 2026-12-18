@@ -11,7 +11,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sc_shell import shell, page_hero, HOME, ROOT, E  # noqa: E402
+from sc_shell import shell, page_hero, price_span, slug_of, HOME, ROOT, E  # noqa: E402
 
 PRODUCTS = json.load(open(os.path.join(ROOT, "scripts", "products_data.json"), encoding="utf-8"))
 DATA = json.load(open(os.path.join(ROOT, "scripts", "pages_data.json"), encoding="utf-8"))
@@ -40,7 +40,7 @@ def row(name, icon, rgb, badge, page, links, store, android=None, buy=None):
     lin = [h for h in links if re.search(r"\.(deb|gz|appimage)$", h, re.I) or "snapcraft.io" in h]
     a = lambda h: f'<a href="{E(h)}" target="_blank" rel="noopener" data-goatcounter-click="dl-{E(label(h))}">{E(label(h))}</a>'
     v = version(links)
-    andr = (f'<div class="dl-group dl-group--android"><span>Android</span><a class="dl-itch" href="{E(android["href"])}" target="_blank" rel="noopener" data-goatcounter-click="dl-itch">itch.io ({E(android["price"])})</a></div>' if android else "")
+    andr = (f'<div class="dl-group dl-group--android"><span>Android</span><a class="dl-itch" href="{E(android["href"])}" target="_blank" rel="noopener" data-goatcounter-click="dl-itch">itch.io{price_span("itch", slug_of(android["href"]), "({p})")}</a></div>' if android else "")
     store_btn = f'<a class="btn btn--primary dl-store" href="{E(store)}" target="_blank" rel="noopener">Microsoft Store</a>' if store else ""
     return f'''<div class="dl-row" style="--app: {rgb}">
   <a class="dl-app" href="{E(page)}"><img src="{E(icon)}?v=5" alt="" width="48" height="48"><span><b>{E(name)}</b><small>{E(badge)}{" &middot; v" + v if v else ""}</small></span></a>
@@ -56,9 +56,8 @@ def buy_btn(app, p):
         return ""
     pay = app["model"] == "pay"
     lab = "Buy direct" if pay else ("Buy Premium" if "Premium" in app["badge"] else "Buy PRO")
-    price = p.get("gumroad_price", "")
     return (f'<a class="btn btn--buy dl-buy os-hide-android" href="{E(m.group(0))}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" '
-            f'data-goatcounter-click="buy-dl-{app["id"]}"><span>{E(lab)}{" <b>" + E(price) + "</b>" if price else ""}</span></a>')
+            f'data-goatcounter-click="buy-dl-{app["id"]}"><span>{E(lab)}{price_span("gumroad", slug_of(m.group(0)))}</span></a>')
 
 
 def store_of(ctas):
@@ -72,7 +71,7 @@ def store_of(ctas):
 def downloads():
     s = DATA["suite"]
     rows = [row("SC Utility Suite", "assets/icons/SCUtilitySuite.png", "16, 185, 129", "Free + Pro (seven apps in one)", "index.html#suite", s["links"], s["store"], None,
-                f'<a class="btn btn--buy dl-buy os-hide-android" href="{E(HOME["suite"]["pro_link"])}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-dl-suite"><span>Buy Suite PRO <b>{E(HOME["suite"]["pro_price"])}</b></span></a>')]
+                f'<a class="btn btn--buy dl-buy os-hide-android" href="{E(HOME["suite"]["pro_link"])}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-dl-suite"><span>Buy Suite PRO{price_span("gumroad", slug_of(HOME["suite"]["pro_link"]))}</span></a>')]
     for app in HOME["apps"]:
         p = PRODUCTS[app["id"]]
         links = [c["href"] for c in p["ctas"] if label(c["href"])]

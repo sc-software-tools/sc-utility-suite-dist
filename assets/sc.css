@@ -573,3 +573,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .p-winget-note { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; max-width: 62ch; }
 .p-winget-note a { color: rgb(var(--app)); font-weight: 600; }
 [data-os="android"] .p-get > .p-winget-note { order: 2; }
+/* Store prices fade in once assets/prices.json has loaded (sc.js); empty until then, so nothing stale shows */
+.price { font-weight: 800; opacity: 0; transition: opacity .25s; }
+.price--on { opacity: 1; }
+.p-android__text .price, .p-and-line .price, .dl-itch .price { font-weight: inherit; }
+.dl-group a.dl-itch { gap: .3em; }

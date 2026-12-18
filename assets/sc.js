@@ -108,3 +108,25 @@
   }, { rootMargin: '-20% 0px -70% 0px' });
   hs.forEach(function (h) { io.observe(h); });
 })();
+
+/* Prices come from the stores, never typed into the site: the store sync writes assets/prices.json and this fills
+   each <span class="price" data-price-gumroad|itch="key">. If the file or a price is missing the span stays empty,
+   so a button reads "Buy PRO" rather than showing an old number. */
+(function () {
+  var spans = document.querySelectorAll('.price[data-price-gumroad], .price[data-price-itch]');
+  if (!spans.length || !window.fetch) return;
+  var root = (document.querySelector('script[src*="assets/sc.js"]') || {}).src || '';
+  var url = root.replace(/assets\/sc\.js.*$/, 'assets/prices.json') + '?h=' + Math.floor(Date.now() / 3600000);
+  fetch(url, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d) return;
+    spans.forEach(function (s) {
+      var store = s.hasAttribute('data-price-gumroad') ? 'gumroad' : 'itch';
+      var e = (d[store] || {})[s.getAttribute('data-price-' + store)];
+      if (!e || !e.price) return;
+      /* Exactly what the store charges, with its currency spelled out ("$3.99 USD"); never converted or estimated. */
+      var label = e.price + (e.currency ? ' ' + String(e.currency).toUpperCase() : '');
+      s.textContent = (s.getAttribute('data-price-format') || ' {p}').replace('{p}', label);
+      s.classList.add('price--on');
+    });
+  }).catch(function () {});
+})();

@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sc_shell import OS_DETECT  # noqa: E402
+from sc_shell import OS_DETECT, price_span, slug_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "scripts", "home_data.json"), encoding="utf-8"))
@@ -87,7 +87,7 @@ page = f'''<!DOCTYPE html>
 <meta property="og:description" content="{n_apps} offline apps for photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=11">
+<link rel="stylesheet" href="assets/sc.css?v=13">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {DATA["head_extra"]}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -151,7 +151,7 @@ page = f'''<!DOCTYPE html>
           <p>{E(suite["pro"])}</p>
           <div class="suite-ctas">
             <a class="btn btn--primary" href="{E(suite["store"])}" target="_blank" rel="noopener" data-goatcounter-click="store-suite">Get it from Microsoft Store</a>
-            <a class="btn btn--buy" href="{E(suite["pro_link"])}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-suite-pro"><span>Buy Suite PRO <b>{E(suite["pro_price"])}</b></span><small>Pay once, instant licence key</small></a>
+            <a class="btn btn--buy" href="{E(suite["pro_link"])}" target="_blank" rel="noopener" referrerpolicy="strict-origin-when-cross-origin" data-goatcounter-click="buy-suite-pro"><span>Buy Suite PRO{price_span("gumroad", slug_of(suite["pro_link"]))}</span><small>Pay once, instant licence key</small></a>
           </div>
           <p class="suite-more"><a href="downloads.html">Other downloads: Windows installer, portable ZIP and Linux</a></p>
         </div>
@@ -209,7 +209,7 @@ page = f'''<!DOCTYPE html>
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=4"></script>
+<script src="assets/sc.js?v=6"></script>
 </body>
 </html>
 '''
