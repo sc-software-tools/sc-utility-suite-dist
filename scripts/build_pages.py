@@ -40,11 +40,11 @@ def row(name, icon, rgb, badge, page, links, store, android=None):
     lin = [h for h in links if re.search(r"\.(deb|gz|appimage)$", h, re.I) or "snapcraft.io" in h]
     a = lambda h: f'<a href="{E(h)}" target="_blank" rel="noopener" data-goatcounter-click="dl-{E(label(h))}">{E(label(h))}</a>'
     v = version(links)
-    andr = (f'<div class="dl-group"><span>Android</span><a class="dl-itch" href="{E(android["href"])}" target="_blank" rel="noopener" data-goatcounter-click="dl-itch">itch.io ({E(android["price"])})</a></div>' if android else "")
+    andr = (f'<div class="dl-group dl-group--android"><span>Android</span><a class="dl-itch" href="{E(android["href"])}" target="_blank" rel="noopener" data-goatcounter-click="dl-itch">itch.io ({E(android["price"])})</a></div>' if android else "")
     store_btn = f'<a class="btn btn--primary dl-store" href="{E(store)}" target="_blank" rel="noopener">Microsoft Store</a>' if store else ""
     return f'''<div class="dl-row" style="--app: {rgb}">
   <a class="dl-app" href="{E(page)}"><img src="{E(icon)}?v=5" alt="" width="48" height="48"><span><b>{E(name)}</b><small>{E(badge)}{" &middot; v" + v if v else ""}</small></span></a>
-  <div class="dl-links"><div class="dl-group"><span>Windows</span>{"".join(a(h) for h in win)}</div><div class="dl-group"><span>Linux</span>{"".join(a(h) for h in lin)}</div>{andr}</div>
+  <div class="dl-links"><div class="dl-group dl-group--win"><span>Windows</span>{"".join(a(h) for h in win)}</div><div class="dl-group dl-group--linux"><span>Linux</span>{"".join(a(h) for h in lin)}</div>{andr}</div>
   {store_btn}
 </div>'''
 

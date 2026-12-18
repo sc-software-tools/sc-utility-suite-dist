@@ -490,7 +490,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .p-android__text { display: grid; gap: 2px; flex: 1 1 200px; min-width: 0; }
 .p-android__text small { color: var(--text-2); font-size: 14px; }
 .p-android .btn { flex: 0 0 auto; }
-.is-phone .p-android { display: none; }
 .dl-group a.dl-itch { white-space: nowrap; }
 .p-watch__head { margin: var(--sp-3) 0 var(--sp-2); font-size: var(--fs-2); }
 .p-watch { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--sp-3); align-items: start; }
@@ -503,3 +502,56 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .p-watch__more a:hover { border-color: rgba(var(--app), .6); }
 .p-watch__more small { color: rgb(var(--app)); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 @media (max-width: 960px) { .p-watch { grid-template-columns: minmax(0, 1fr); } }
+
+/* Device-aware layout. A tiny script in <head> sets <html data-os="android|ios|mac|windows|linux">.
+   No attribute (no JS or unknown device): everything shows in the neutral order. */
+.p-get { display: flex; flex-direction: column; }
+.p-get > .p-badges, .p-get > .p-android, .p-get > .p-files, .p-get > .send-to-pc { margin-top: var(--sp-2); }
+.p-get > .p-winget { margin-top: 12px; }
+.os-only-android, .os-only-linux, .os-v-android, .os-v-desktop { display: none; }
+.p-also { margin: var(--sp-3) 0 0; color: var(--muted); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+/* A demoted primary button looks like a normal one */
+[data-os="android"] .btn--lead, [data-os="linux"] .p-ctas .btn--lead,
+[data-os="android"] .p-plan__ctas .btn--primary:not(.btn--android), [data-os="android"] .p-pay__ctas .btn--primary:not(.btn--android) {
+  background: var(--surface-2); border-color: var(--line-2); color: var(--text); }
+.btn--android { order: 9; }
+/* Android: the itch.io version leads, Windows and Linux follow under a quiet label */
+[data-os="android"] .os-only-android { display: inline-flex; }
+[data-os="android"] p.os-only-android { display: block; }
+[data-os="android"] .os-hide-android { display: none; }
+[data-os="android"] .os-v-neutral { display: none; }
+[data-os="android"] .os-v-android { display: inline; }
+[data-os="android"] .p-get > .p-android { order: -2; margin-top: 0; padding: 16px; border-color: rgba(var(--app), .5); }
+[data-os="android"] .p-get > .p-badges { order: -1; }
+[data-os="android"] .p-android .btn, [data-os="android"] .btn--android { background: linear-gradient(135deg, var(--brand), #14b8a6); border-color: transparent; color: var(--brand-ink); }
+[data-os="android"] .p-android .btn { flex: 1 1 100%; }
+[data-os="android"] .btn--android { order: -1; }
+[data-os="android"] .p-ctas { margin-top: 10px; }
+/* Linux: Snap Store (or .deb) leads, the Linux files come first */
+[data-os="linux"] .os-only-linux { display: inline-flex; }
+[data-os="linux"] .p-files__row--linux, [data-os="linux"] .dl-group--linux { order: -1; }
+[data-os="android"] .dl-group--android { order: -1; }
+.p-files, .dl-links { display: flex; flex-direction: column; }
+.p-files { gap: 8px; }
+.dl-links { gap: 6px; }
+/* Windows, Linux and Mac: Android is one quiet line */
+[data-os="windows"] .os-v-neutral, [data-os="linux"] .os-v-neutral, [data-os="mac"] .os-v-neutral { display: none; }
+[data-os="windows"] .os-v-desktop, [data-os="linux"] .os-v-desktop, [data-os="mac"] .os-v-desktop { display: inline; }
+[data-os="windows"] .p-get > .p-android, [data-os="linux"] .p-get > .p-android, [data-os="mac"] .p-get > .p-android { order: 5; padding: 0; background: none; border: 0; gap: 4px 10px; }
+[data-os="windows"] .p-android__icon, [data-os="linux"] .p-android__icon, [data-os="mac"] .p-android__icon { width: 28px; height: 28px; border-radius: 8px; }
+[data-os="windows"] .p-android__icon svg, [data-os="linux"] .p-android__icon svg, [data-os="mac"] .p-android__icon svg { width: 18px; height: 18px; }
+[data-os="windows"] .p-android__text, [data-os="linux"] .p-android__text, [data-os="mac"] .p-android__text { flex: 0 1 auto; display: block; color: var(--muted); font-size: 14px; }
+[data-os="windows"] .p-android__text b, [data-os="linux"] .p-android__text b, [data-os="mac"] .p-android__text b { font-size: 14px; color: var(--text-2); }
+[data-os="windows"] .p-android__text b::after, [data-os="linux"] .p-android__text b::after, [data-os="mac"] .p-android__text b::after { content: ": "; }
+[data-os="windows"] .p-android .btn, [data-os="linux"] .p-android .btn, [data-os="mac"] .p-android .btn { min-height: 32px; padding: 0; background: none; border: 0; color: rgb(var(--app)); font-size: 14px; text-decoration: underline; box-shadow: none; transform: none; }
+/* iPhone and iPad: no app to install there, so no Android push. The platform badges still say what runs where. */
+[data-os="ios"] .p-android, [data-os="ios"] .btn--android, [data-os="ios"] .p-and-line, [data-os="ios"] .dl-group--android { display: none !important; }
+/* Downloads page on phones: the Android link stays; the desktop files are covered by the "send the link" card */
+.is-phone .dl-links { display: flex; }
+.is-phone .dl-group--win, .is-phone .dl-group--linux { display: none; }
+[data-os="ios"] .dl-links { display: none; }
+.p-and-line { margin: calc(-1 * var(--sp-1)) 0 var(--sp-2); color: var(--text-2); max-width: 70ch; }
+[data-os="android"] .p-get > .p-ctas { order: 1; }
+[data-os="android"] .p-get > .p-files, [data-os="android"] .p-get > .send-to-pc, [data-os="android"] .p-get > .p-winget { order: 2; }
+[data-os="android"] .dl-store { background: var(--surface-2) !important; color: var(--text) !important; border: 1px solid var(--line-2); min-height: 40px; }
+[data-os="android"] .dl-group--android a { background: linear-gradient(135deg, var(--brand), #14b8a6); border-color: transparent; color: var(--brand-ink); min-height: 44px; }
