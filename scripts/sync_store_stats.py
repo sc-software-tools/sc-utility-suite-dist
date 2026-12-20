@@ -192,6 +192,14 @@ def failure_totals(failures):
     return crashes, hangs
 
 
+def failure_recent(failures, days=30):
+    """Crashes and hangs in the last `days` days (keys are "YYYY-MM-DD|crash" / "YYYY-MM-DD|hang"). The all-time total
+    only ever grows, so it stays alarming after a fix ships; the stats page rates stability on this window instead."""
+    cutoff = (datetime.utcnow().date() - timedelta(days=days)).isoformat()
+    recent = {k: v for k, v in failures.items() if k.split("|", 1)[0] >= cutoff}
+    return failure_totals(recent)
+
+
 def fetch_play_stats():
     """Google Play (Android apps and games): crash and ANR rates when Google has enough users to publish them, and the
     individual error reports (errorIssues) for every app. Key: PLAY_REPORTING_KEY (service account JSON). Added 13 Dec 2026."""
@@ -871,7 +879,9 @@ def main():
             "inapp_purchases": inapp_count,
             "inapp_revenue_usd": round(inapp_rev, 2),
             "crashes": crash_count,
-            "hangs": hang_count
+            "hangs": hang_count,
+            "crashes_30d": failure_recent(ledger[app_id]["failures"])[0],
+            "hangs_30d": failure_recent(ledger[app_id]["failures"])[1]
         })
         
     # Paid apps: a sale is a paid acquisition (purchasePriceUSDAmount > 0); free/promotional ones are owner tests.
@@ -910,7 +920,9 @@ def main():
         paid_apps.append({"name": app_name, "store_id": app_id, "snap": ids["snap"], "gumroad_product": ids["gumroad"],
                           "store_sales": sold, "store_revenue_usd": round(revenue, 2),
                           "store_installs": sum(ledger[app_id]["installs"].values()),
-                          "crashes": p_crash, "hangs": p_hang})
+                          "crashes": p_crash, "hangs": p_hang,
+                          "crashes_30d": failure_recent(ledger[app_id]["failures"])[0],
+                          "hangs_30d": failure_recent(ledger[app_id]["failures"])[1]})
 
     markets_formatted = []
     for code, cnt in sorted(market_counts.items(), key=lambda x: x[1], reverse=True):
