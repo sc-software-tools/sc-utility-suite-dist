@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-18T19:44:46Z</updated>
+  <updated>2026-12-20T10:16:16Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.10</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.10"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.10</id>
+    <updated>2026-12-20T10:16:16Z</updated>
+    <summary>Media Trim and Screen Lens now work with files in shared and network folders, a Dup Scrub crash fix, and tidier Linux packages.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.9</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.9"/>
