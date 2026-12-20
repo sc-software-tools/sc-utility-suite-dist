@@ -13,11 +13,11 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.3/PulseCut_Setup_v1.1.3.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.4/PulseCut_Setup_v1.1.4.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.3/PulseCut_v1.1.3_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.4/PulseCut_v1.1.4_Portable.zip"
    },
    {
     "label": "Linux (Snap Store)",
@@ -25,11 +25,11 @@
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.3/sc-pulse-cut_1.1.3_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.4/sc-pulse-cut_1.1.4_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.3/PulseCut-1.1.3-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.1.4/PulseCut-1.1.4-linux-x64.tar.gz"
    }
   ],
   "notes": [
@@ -959,23 +959,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PulseStudio_Setup_v1.2.9.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PulseStudio_Setup_v1.2.10.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PulseStudio_v1.2.9_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PulseStudio_v1.2.10_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/sc-pulse-studio_1.2.9_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/sc-pulse-studio_1.2.10_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PulseStudio-1.2.9-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PulseStudio-1.2.10-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PulseStudio-1.2.9-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PulseStudio-1.2.10-linux-x64.tar.gz"
    }
   ],
   "notes": [
@@ -1136,23 +1136,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/CreatorForge_Setup_v1.2.9.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/CreatorForge_Setup_v1.2.10.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/CreatorForge_v1.2.9_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/CreatorForge_v1.2.10_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/sc-creator-forge_1.2.9_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/sc-creator-forge_1.2.10_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/CreatorForge-1.2.9-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/CreatorForge-1.2.10-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/CreatorForge-1.2.9-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/CreatorForge-1.2.10-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
@@ -1560,23 +1560,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PaperTrail_Setup_v1.2.9.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PaperTrail_Setup_v1.2.10.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PaperTrail_v1.2.9_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PaperTrail_v1.2.10_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/sc-paper-trail_1.2.9_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/sc-paper-trail_1.2.10_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PaperTrail-1.2.9-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PaperTrail-1.2.10-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/PaperTrail-1.2.9-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PaperTrail-1.2.10-linux-x64.tar.gz"
    }
   ],
   "notes": [
@@ -1974,23 +1974,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/FileFlow_Setup_v1.2.9.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/FileFlow_Setup_v1.2.10.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/FileFlow_v1.2.9_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/FileFlow_v1.2.10_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/sc-file-flow_1.2.9_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/sc-file-flow_1.2.10_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/FileFlow-1.2.9-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/FileFlow-1.2.10-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/FileFlow-1.2.9-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/FileFlow-1.2.10-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
@@ -2649,23 +2649,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/RomDiscSmith_Setup_v1.2.9.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/RomDiscSmith_Setup_v1.2.10.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/RomDiscSmith_v1.2.9_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/RomDiscSmith_v1.2.10_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/sc-rom-disc-smith_1.2.9_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/sc-rom-disc-smith_1.2.10_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/RomDiscSmith-1.2.9-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/RomDiscSmith-1.2.10-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.9/RomDiscSmith-1.2.9-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/RomDiscSmith-1.2.10-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
