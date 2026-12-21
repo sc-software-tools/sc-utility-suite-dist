@@ -780,8 +780,16 @@ def main():
     old_ledger = previous_payload_section("store_ledger") or {}
     ledger = {}
     # Store sales older than the 90-day window are carried over from the last payload so revenue never shrinks.
-    old_store_sales = [s for s in (previous_payload_section("sales_history") or [])
-                       if s.get("source") == "Microsoft Store" and (s.get("date") or "9")[:10] < start_date]
+    prev_ms_sales = [s for s in (previous_payload_section("sales_history") or []) if s.get("source") == "Microsoft Store"]
+    old_store_sales = [s for s in prev_ms_sales if (s.get("date") or "9")[:10] < start_date]
+
+    def keep_last_good(app_id):
+        """A failed Store API call (429 after retries, 5xx, timeout) must not read as 'no sales': carry this app's
+        in-window sales from the last good payload instead (21 Dec 2026: a failed HEIC Studio call dropped a real
+        $4.42 sale from the stats page)."""
+        for s in prev_ms_sales:
+            if s.get("product_id") == app_id and (s.get("date") or "9")[:10] >= start_date and s not in old_store_sales:
+                old_store_sales.append(s)
     
     for app_name, app_id in APPS.items():
         time.sleep(1.2)
@@ -800,6 +808,9 @@ def main():
         # Only completed purchases (qty > 0) count toward revenue!
         inapp_url = f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/inappacquisitions?applicationId={app_id}&startDate={start_date}&endDate={end_date}"
         inapp_data = call_api(inapp_url, headers)
+        if "error" in inapp_data:
+            print(f"  {app_name}: add-on sales API failed ({inapp_data['error']}), keeping the last good sales")
+            keep_last_good(app_id)
         inapp_records = inapp_data.get("Value", [])
         inapp_count = 0
         inapp_rev = 0.0
@@ -889,7 +900,11 @@ def main():
     for app_name, ids in PAID_APPS.items():
         app_id = ids["store"]
         time.sleep(1.2)
-        acq = call_api(f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/acquisitions?applicationId={app_id}&startDate={start_date}&endDate={end_date}", headers).get("Value", [])
+        acq_resp = call_api(f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/acquisitions?applicationId={app_id}&startDate={start_date}&endDate={end_date}", headers)
+        if "error" in acq_resp:
+            print(f"  {app_name}: paid-app sales API failed ({acq_resp['error']}), keeping the last good sales")
+            keep_last_good(app_id)
+        acq = acq_resp.get("Value", [])
         sold, revenue = 0, 0.0
         for s in old_store_sales:
             if s.get("product_id") == app_id:
