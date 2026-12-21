@@ -976,6 +976,10 @@
    {
     "label": "Linux (.tar.gz)",
     "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.10/PulseStudio-1.2.10-linux-x64.tar.gz"
+   },
+   {
+    "label": "Snap Store",
+    "href": "https://snapcraft.io/sc-pulse-studio"
    }
   ],
   "notes": [
