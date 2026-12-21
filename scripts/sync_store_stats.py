@@ -812,8 +812,17 @@ def fetch_gumroad_stats():
         return keep_last(e)
 
 def main():
-    token = get_msstore_token()
-    headers = {"Authorization": f"Bearer {token}"}
+    # A failed Microsoft login must not stop the whole run: skip only the Microsoft Store parts, keep their last
+    # published figures, and let every other source (Gumroad, Snap, itch, Amazon, Play, GitHub, ...) still update.
+    ms_error = ""
+    try:
+        token = get_msstore_token()
+    except Exception as e:
+        token = None
+        ms_error = str(e)[:300]
+        print(f"WARNING: Microsoft Store login failed ({ms_error}). Skipping the Microsoft Store this run and keeping "
+              "its last published figures; all other sources still update.")
+    headers = {"Authorization": f"Bearer {token}"} if token else {}
     
     end_date = datetime.utcnow().strftime("%Y-%m-%d")
     start_date = (datetime.utcnow() - timedelta(days=90)).strftime("%Y-%m-%d")
@@ -843,7 +852,7 @@ def main():
             if s.get("product_id") == app_id and (s.get("date") or "9")[:10] >= start_date and s not in old_store_sales:
                 old_store_sales.append(s)
     
-    for app_name, app_id in APPS.items():
+    for app_name, app_id in (APPS.items() if token else []):
         time.sleep(1.2)
         # Acquisitions
         acq_url = f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/acquisitions?applicationId={app_id}&startDate={start_date}&endDate={end_date}"
@@ -949,7 +958,7 @@ def main():
         
     # Paid apps: a sale is a paid acquisition (purchasePriceUSDAmount > 0); free/promotional ones are owner tests.
     paid_apps = []
-    for app_name, ids in PAID_APPS.items():
+    for app_name, ids in (PAID_APPS.items() if token else []):
         app_id = ids["store"]
         time.sleep(1.2)
         acq_resp = call_api(f"https://manage.devcenter.microsoft.com/v1.0/my/analytics/acquisitions?applicationId={app_id}&startDate={start_date}&endDate={end_date}", headers)
@@ -1007,6 +1016,25 @@ def main():
             "percent": round((cnt / total_installs * 100), 1) if total_installs > 0 else 0
         })
         
+    summary = {
+        "total_acquisitions": total_acquisitions,
+        "total_installs": total_installs,
+        "total_crashes": total_crashes,
+        "total_crash_events": sum(a.get("crashes", 0) for a in apps_data) + sum(a.get("crashes", 0) for a in paid_apps),
+        "total_hangs": sum(a.get("hangs", 0) for a in apps_data) + sum(a.get("hangs", 0) for a in paid_apps),
+        "total_inapp_purchases": total_inapp,
+        "total_inapp_revenue_usd": round(total_inapp_revenue, 2),
+        "apps_tracked": len(APPS)
+    }
+    if not token:   # keep the last good Microsoft Store figures rather than publishing zeros
+        apps_data = previous_payload_section("apps") or []
+        paid_apps = previous_payload_section("paid_apps") or []
+        markets_formatted = previous_payload_section("markets") or []
+        os_formatted = previous_payload_section("os_breakdown") or []
+        summary = previous_payload_section("summary") or summary
+        store_sales = list(prev_ms_sales)
+        ledger = dict(old_ledger)
+
     gumroad_data = fetch_gumroad_stats()
     combined_sales = sorted(
         store_sales + gumroad_data.get("recent_sales", []),
@@ -1017,16 +1045,7 @@ def main():
     output_payload = {
         "last_updated": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC"),
         "date_range": f"all time to {end_date}",
-        "summary": {
-            "total_acquisitions": total_acquisitions,
-            "total_installs": total_installs,
-            "total_crashes": total_crashes,
-            "total_crash_events": sum(a.get("crashes", 0) for a in apps_data) + sum(a.get("crashes", 0) for a in paid_apps),
-            "total_hangs": sum(a.get("hangs", 0) for a in apps_data) + sum(a.get("hangs", 0) for a in paid_apps),
-            "total_inapp_purchases": total_inapp,
-            "total_inapp_revenue_usd": round(total_inapp_revenue, 2),
-            "apps_tracked": len(APPS)
-        },
+        "summary": summary,
         "apps": apps_data,
         "sales_history": combined_sales,
         "markets": markets_formatted,
@@ -1042,6 +1061,8 @@ def main():
         "amazon": fetch_amazon(),
         "store_ledger": ledger
     }
+    if ms_error:
+        output_payload["microsoft_error"] = ms_error
     
     script_dir = os.path.dirname(os.path.abspath(__file__))
     root_dir = os.path.abspath(os.path.join(script_dir, ".."))
@@ -1059,7 +1080,10 @@ def main():
 
     # The dashboard (scsoftwarehq.com/stats/) reads ecosystem-data.enc.json directly; nothing is embedded in a page any more.
     print("Store analytics synced to ecosystem-data.enc.json (encrypted)")
-    print(f"Acquisitions: {total_acquisitions}, Installs: {total_installs}, InApp: {total_inapp} (excluded {promo_redemptions} promotional-code redemptions)")
+    if token:
+        print(f"Acquisitions: {total_acquisitions}, Installs: {total_installs}, InApp: {total_inapp} (excluded {promo_redemptions} promotional-code redemptions)")
+    else:
+        print("Microsoft Store figures were NOT refreshed this run (login failed); the last published ones were kept.")
 
 if __name__ == "__main__":
     main()

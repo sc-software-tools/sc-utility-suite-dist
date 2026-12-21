@@ -179,3 +179,46 @@ class GumroadCurrency(unittest.TestCase):
         eur = [s for s in d["recent_sales"] if s["currency_code"] == "EUR"][0]
         self.assertEqual((eur["revenue_usd"], eur["amount"]), (0.0, 4.99))
         self.assertEqual(sum(s["revenue_usd"] for s in d["recent_sales"]), 7.98)
+
+
+class MicrosoftLoginFailure(unittest.TestCase):
+    """A failed Microsoft Store login skips only the Microsoft parts (last good figures kept); the rest still update."""
+    PREV = {
+        "summary": {"total_installs": 50, "total_inapp_purchases": 3, "total_inapp_revenue_usd": 13.26},
+        "apps": [{"name": "HEIC Studio", "inapp_purchases": 3, "inapp_revenue_usd": 13.26}],
+        "paid_apps": [{"name": "Pulse Studio", "store_sales": 1, "store_revenue_usd": 14.99}],
+        "markets": [{"code": "US", "country": "United States", "count": 40}],
+        "os_breakdown": [{"os": "Windows 11", "count": 50, "percent": 100.0}],
+        "store_ledger": {"X": {"installs": {"2026-12-01|US|Windows 11": 50}}},
+        "sales_history": [{"source": "Microsoft Store", "product_id": "X", "date": "2026-12-01", "quantity": 1, "revenue_usd": 4.42},
+                          {"source": "Gumroad", "date": "2026-12-01", "revenue_usd": 3.99}],
+    }
+
+    def test_other_sources_still_update(self):
+        sss._PREVIOUS = self.PREV
+        captured = {}
+        fresh_gumroad = {"configured": True, "total_sales": 9, "total_revenue_usd": 99.0, "recent_sales": [{"source": "Gumroad", "date": "2026-12-20", "revenue_usd": 5.0}]}
+        patches = [mock.patch.object(sss, "get_msstore_token", side_effect=RuntimeError("Authentication failed (HTTP 401)")),
+                   mock.patch.object(sss, "call_api", side_effect=AssertionError("no Microsoft calls after a failed login")),
+                   mock.patch.object(sss, "fetch_gumroad_stats", return_value=fresh_gumroad)]
+        for name in ("fetch_snap_stats", "fetch_github_downloads", "fetch_play_stats", "fetch_chocolatey", "fetch_cloudflare", "fetch_itch", "fetch_amazon"):
+            patches.append(mock.patch.object(sss, name, return_value={"fresh": name}))
+        patches += [mock.patch.object(sss.stats_crypto, "encrypt", side_effect=lambda payload, pw: captured.update(payload) or {}),
+                    mock.patch.object(sss.json, "dump"), mock.patch("builtins.open", mock.mock_open()),
+                    mock.patch.object(sss.os, "remove"), mock.patch.dict(os.environ, {"STATS_PASSPHRASE": "p"})]
+        for p in patches:
+            p.start()
+        try:
+            sss.main()
+        finally:
+            for p in patches:
+                p.stop()
+        for key in ("summary", "apps", "paid_apps", "markets", "os_breakdown", "store_ledger"):
+            self.assertEqual(captured[key], self.PREV[key], key)
+        self.assertEqual(captured["gumroad"], fresh_gumroad)
+        self.assertEqual(captured["snap"], {"fresh": "fetch_snap_stats"})
+        self.assertEqual(captured["amazon"], {"fresh": "fetch_amazon"})
+        self.assertIn("401", captured["microsoft_error"])
+        ms = [s for s in captured["sales_history"] if s["source"] == "Microsoft Store"]
+        self.assertEqual(ms, [self.PREV["sales_history"][0]])
+        self.assertEqual([s["revenue_usd"] for s in captured["sales_history"] if s["source"] == "Gumroad"], [5.0])
