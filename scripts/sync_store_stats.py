@@ -677,6 +677,19 @@ def fetch_gumroad_utm(token, products, sales):
         return prev
 
 
+def gumroad_other_currency(sales):
+    """Non-USD Gumroad sales as {currency code: cents}, from each sale's own price and currency (no conversion).
+    Refunds and chargebacks are left out, as they are from the sales list."""
+    out = {}
+    for s in sales or []:
+        if s.get("refunded") or s.get("chargedback"):
+            continue
+        cur = (s.get("currency") or "usd").upper()
+        if cur != "USD":
+            out[cur] = out.get(cur, 0) + int(s.get("price") or 0)
+    return out
+
+
 def fetch_gumroad_stats():
     token = os.environ.get("GUMROAD_ACCESS_TOKEN")
     if not token:
@@ -726,7 +739,11 @@ def fetch_gumroad_stats():
             prod_list = []
             for p in products:
                 sales = p.get("sales_count", 0)
-                cents = p.get("sales_usd_cents", 0)
+                # sales_usd_cents is Gumroad's own conversion for a product priced in another currency. Owner rule:
+                # no converted prices, so only USD-priced products count towards the USD total; the others are
+                # listed in their own currency (other_currency_cents, from the sales list below).
+                is_usd = (p.get("currency") or "usd").upper() == "USD"
+                cents = p.get("sales_usd_cents", 0) if is_usd else 0
                 total_sales += sales
                 total_cents += cents
                 prod_list.append({
@@ -734,19 +751,25 @@ def fetch_gumroad_stats():
                     "id": p.get("id"),
                     "sales": sales,
                     "revenue_usd": round(cents / 100.0, 2),
+                    "currency": (p.get("currency") or "usd").upper(),
                     "price": p.get("formatted_price")
                 })
 
             recent_sales = []
+            other_cents = dict(prev.get("other_currency_cents") or {})
             try:
-                sales, s_status = gumroad_pages("sales", "sales", limit=5)
+                sales, s_status = gumroad_pages("sales", "sales")
                 if s_status != 200:
                     raise RuntimeError(f"sales HTTP {s_status}")
+                other_cents = gumroad_other_currency(sales)
                 if sales:
                     for s in sales[:50]:
                         if s.get("refunded") or s.get("chargedback"):
                             continue
                         price_cents = s.get("price", 0)
+                        # price is in the sale's own currency. Only a USD sale has an exact USD figure; any other
+                        # currency stays out of the USD total and is kept as its own amount (never converted).
+                        cur = (s.get("currency") or "usd").upper()
                         code = (s.get("country_iso2") or "").upper()
                         recent_sales.append({
                             "source": "Gumroad",
@@ -756,8 +779,11 @@ def fetch_gumroad_stats():
                             "market": code or "Web",
                             "country": s.get("country") or COUNTRY_MAP.get(code, code or "Direct Web"),
                             "quantity": int(s.get("quantity") or 1),
-                            "revenue_usd": round(price_cents / 100.0, 2),
+                            "revenue_usd": round(price_cents / 100.0, 2) if cur == "USD" else 0.0,
                             "currency": (s.get("currency_symbol") or "$"),
+                            "currency_code": cur,
+                            "amount": round(price_cents / 100.0, 2),
+                            "formatted_price": s.get("formatted_display_price") or "",
                             # Where the buyer came from: in-app buy links carry utm_source=app, utm_medium=<os>,
                             # utm_campaign=<app permalink> (or suite-/cross- prefixed); no tag means web/Discover.
                             "utm_source": s.get("utm_source") or "",
@@ -775,6 +801,8 @@ def fetch_gumroad_stats():
                 "total_sales": total_sales,
                 "total_revenue_usd": round(total_cents / 100.0, 2),
                 "products": prod_list,
+                # Money in other currencies, in cents per currency code: shown in the stats notes, never in the USD total.
+                "other_currency_cents": other_cents,
                 "utm": fetch_gumroad_utm(token, prod_list, recent_sales),
                 "recent_sales": recent_sales
             }

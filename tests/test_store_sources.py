@@ -145,3 +145,37 @@ class GumroadUtm(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GumroadCurrency(unittest.TestCase):
+    """A sale in another currency is never converted: it stays out of the USD total and is listed in its own currency."""
+    PRODUCTS = {"products": [
+        {"name": "HEIC Studio PRO", "id": "a", "published": True, "currency": "usd", "sales_count": 2, "sales_usd_cents": 798, "formatted_price": "$3.99"},
+        {"name": "Euro thing", "id": "b", "published": True, "currency": "eur", "sales_count": 1, "sales_usd_cents": 543, "formatted_price": "\u20ac4.99"},
+    ]}
+    SALES = {"sales": [
+        {"price": 399, "currency": "usd", "currency_symbol": "$", "product_name": "HEIC Studio PRO", "created_at": "2026-12-01T00:00:00Z"},
+        {"price": 399, "currency": "usd", "currency_symbol": "$", "product_name": "HEIC Studio PRO", "created_at": "2026-12-02T00:00:00Z"},
+        {"price": 499, "currency": "eur", "currency_symbol": "\u20ac", "formatted_display_price": "\u20ac4.99", "product_name": "Euro thing", "created_at": "2026-12-03T00:00:00Z"},
+        {"price": 999, "currency": "gbp", "currency_symbol": "\u00a3", "product_name": "Euro thing", "refunded": True, "created_at": "2026-12-04T00:00:00Z"},
+    ]}
+
+    def setUp(self):
+        sss._PREVIOUS = {}
+
+    def fake_get(self, url, params=None, timeout=None):
+        if url.endswith("/products"):
+            return Resp(body=self.PRODUCTS)
+        if url.endswith("/sales"):
+            return Resp(body=self.SALES)
+        return Resp(status=404, body={})
+
+    def test_non_usd_kept_out_of_total(self):
+        with mock.patch.dict(os.environ, {"GUMROAD_ACCESS_TOKEN": "t"}), mock.patch.object(sss.requests, "get", side_effect=self.fake_get):
+            d = sss.fetch_gumroad_stats()
+        self.assertEqual(d["total_sales"], 3)
+        self.assertEqual(d["total_revenue_usd"], 7.98)          # the EUR product's converted 543 is not added
+        self.assertEqual(d["other_currency_cents"], {"EUR": 499})   # refunded GBP sale left out
+        eur = [s for s in d["recent_sales"] if s["currency_code"] == "EUR"][0]
+        self.assertEqual((eur["revenue_usd"], eur["amount"]), (0.0, 4.99))
+        self.assertEqual(sum(s["revenue_usd"] for s in d["recent_sales"]), 7.98)
