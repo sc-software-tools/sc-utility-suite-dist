@@ -97,7 +97,7 @@ def call_api(url, headers, max_retries=6, base_delay=5.0):
             resp = requests.get(url, headers=headers, timeout=30)
             if resp.status_code == 200:
                 return resp.json()
-            elif resp.status_code == 429:
+            elif resp.status_code == 429 or resp.status_code >= 500:   # throttled or a passing server fault: try again
                 time.sleep(base_delay * (attempt + 1))
             elif resp.status_code == 404:
                 return {"Value": []}
@@ -213,6 +213,9 @@ def fetch_play_stats():
         s = AuthorizedSession(creds)
         base = "https://playdeveloperreporting.googleapis.com/v1beta1/"
         apps = s.get(base + "apps:search?pageSize=100", timeout=30).json().get("apps", [])
+        if not apps:
+            raise RuntimeError("apps:search returned no apps")
+        prev_rows = {r.get("package"): r for r in (previous_payload_section("play") or {}).get("apps", [])}
         end = datetime.utcnow() - timedelta(days=2)
         start = end - timedelta(days=28)
         span = {"startTime": {"year": start.year, "month": start.month, "day": start.day}, "endTime": {"year": end.year, "month": end.month, "day": end.day}}
@@ -239,7 +242,8 @@ def fetch_play_stats():
                     row["issues"].append({"type": i.get("type"), "reports": n, "cause": (i.get("cause") or "")[:160], "location": (i.get("location") or "")[:120],
                                           "version": (i.get("lastAppVersion") or {}).get("versionCode")})
             except Exception:
-                pass
+                old = prev_rows.get(row["package"]) or {}
+                row.update({k: old.get(k, row[k]) for k in ("crashes", "anrs", "issues")})
             out.append(row)
             time.sleep(0.3)
         return {"configured": True, "apps": out, "as_of": end.strftime("%Y-%m-%d")}
@@ -261,18 +265,23 @@ def fetch_chocolatey():
     """Chocolatey community feed (public, no key): downloads summed over every approved version of each package."""
     import re as _re
     out, total = [], 0
+    prev = {p.get("id"): p for p in (previous_payload_section("chocolatey") or {}).get("packages", [])}
     for pid, name in CHOCO_PACKAGES.items():
+        ok = False
         try:
             r = requests.get("https://community.chocolatey.org/api/v2/FindPackagesById()", params={"id": f"'{pid}'"},
                              headers={"Accept": "application/atom+xml"}, timeout=30)
             if r.status_code != 200:
-                continue
+                raise RuntimeError(f"HTTP {r.status_code}")
             versions = _re.findall(r"<d:Version>([^<]+)</d:Version>", r.text)
             counts = [int(x) for x in _re.findall(r'<d:VersionDownloadCount m:type="Edm.Int32">(\d+)<', r.text)]
             n = sum(counts); total += n
             out.append({"id": pid, "name": name, "downloads": n, "latest": max(versions, key=lambda v: [int(x) if x.isdigit() else 0 for x in v.split(".")]) if versions else None})
+            ok = True
         except Exception:
             pass
+        if not ok and pid in prev:   # a failed call is not zero downloads: keep this package's last published figure
+            out.append(prev[pid]); total += int(prev[pid].get("downloads") or 0)
     if not out:
         return previous_payload_section("chocolatey") or {"packages": [], "total": 0}
     return {"packages": out, "total": total}
@@ -481,7 +490,9 @@ def fetch_amazon():
             if ym in recent or months.get(ym, {}).get("status") != "ok":
                 r = requests.get(f"https://developer.amazon.com/api/appstore/download/report/sales/{y:04d}/{m:02d}",
                                  headers={"Authorization": f"Bearer {token}"}, timeout=60, allow_redirects=False)
-                if r.status_code == 404 or (r.status_code == 400 and "not found" in r.text.lower()):
+                if (r.status_code == 404 or (r.status_code == 400 and "not found" in r.text.lower())) and months.get(ym, {}).get("status") == "ok":
+                    errors.append(f"{ym} report missing after it was read; keeping it")   # a report cannot un-exist
+                elif r.status_code == 404 or (r.status_code == 400 and "not found" in r.text.lower()):
                     months[ym] = {"status": "none", "apps": {}}   # no report for this month (yet): zero, not an error
                 elif r.status_code in (200, 301, 302, 303, 307) and _amazon_report_url(r):
                     d = requests.get(_amazon_report_url(r), timeout=120)   # pre-signed S3 link: no auth header
@@ -674,9 +685,19 @@ def fetch_gumroad_stats():
             with open(local_key, "r", encoding="utf-8") as f:
                 token = f.read().strip()
                 
+    empty = {"configured": False, "total_sales": 0, "total_revenue_usd": 0.0, "products": [], "recent_sales": []}
+    prev = previous_payload_section("gumroad") or {}
+
+    def keep_last(reason):
+        """A failed Gumroad call must not read as 'no sales' (same fault as the Store one fixed on 21 Dec 2026)."""
+        print(f"Gumroad unavailable: {_mask(reason, token)[:200]}; keeping the last published numbers.")
+        out = dict(prev or empty)
+        out["error"] = _mask(reason, token)[:300]
+        return out
+
     if not token:
-        return {"configured": False, "total_sales": 0, "total_revenue_usd": 0.0, "products": [], "recent_sales": []}
-        
+        return prev or empty
+
     try:
         def gumroad_pages(endpoint, key, limit=20):
             # Gumroad pages its lists (10 products / 10 sales per page); follow next_page_key.
@@ -697,7 +718,7 @@ def fetch_gumroad_stats():
             return items, status
 
         all_products, status = gumroad_pages("products", "products")
-        if status == 200 or all_products:
+        if status == 200:   # a page that failed part-way would undercount, so only a complete answer is used
             # Drafts (unreleased apps) are not on sale; leave them off the stats page.
             products = [p for p in all_products if p.get("published") and not p.get("deleted")]
             total_sales = 0
@@ -718,7 +739,9 @@ def fetch_gumroad_stats():
 
             recent_sales = []
             try:
-                sales, _ = gumroad_pages("sales", "sales", limit=5)
+                sales, s_status = gumroad_pages("sales", "sales", limit=5)
+                if s_status != 200:
+                    raise RuntimeError(f"sales HTTP {s_status}")
                 if sales:
                     for s in sales[:50]:
                         if s.get("refunded") or s.get("chargedback"):
@@ -743,8 +766,9 @@ def fetch_gumroad_stats():
                             "referrer": s.get("referrer") or "",
                             "discover": bool(s.get("discover_fee_charged"))
                         })
-            except Exception:
-                pass
+            except Exception as e:
+                print(f"Gumroad sales list unavailable: {_mask(e, token)[:200]}; keeping the last published sales list.")
+                recent_sales = list(prev.get("recent_sales") or [])
 
             return {
                 "configured": True,
@@ -755,9 +779,9 @@ def fetch_gumroad_stats():
                 "recent_sales": recent_sales
             }
         else:
-            return {"configured": False, "error": f"HTTP {status}", "total_sales": 0, "total_revenue_usd": 0.0, "products": [], "recent_sales": []}
+            return keep_last(f"products HTTP {status}")
     except Exception as e:
-        return {"configured": False, "error": str(e), "total_sales": 0, "total_revenue_usd": 0.0, "products": [], "recent_sales": []}
+        return keep_last(e)
 
 def main():
     token = get_msstore_token()
