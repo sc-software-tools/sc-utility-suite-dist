@@ -551,33 +551,97 @@ def fetch_amazon():
         return out
 
 
+# Update feeds (where installed copies fetch update-manifest.json; see AppUpdater.cs and ExpansionUpdates.cs):
+# the free utilities and the Suite read releases/latest (always a suite-v* release); the paid apps read the fixed
+# expansion-latest tag and Pulse Cut reads pulsecut-latest. One manifest per feed, so there is no per-app split.
+UPDATE_FEEDS = [
+    ("suite", "Free utilities and SC Utility Suite", lambda tag: tag.startswith("suite-v")),
+    ("expansion", "Paid apps (Creator Forge, FileFlow, PaperTrail, ROM & Disc Smith, Pulse Studio)", lambda tag: tag == "expansion-latest"),
+    ("pulsecut", "Pulse Cut", lambda tag: tag == "pulsecut-latest"),
+]
+
+
+def update_checks(raw_releases, previous):
+    """Update checks per feed, from the download count of each feed's update-manifest.json. A release's count resets
+    when a new release (or a refreshed fixed tag) replaces the asset, so every run stores each asset's count by asset id
+    and books the growth since the last run to today's date. That ledger gives an exact last-7-days figure once it has
+    7 days of history; until then the page shows the figure since tracking started."""
+    previous = previous or {}
+    seen_before = dict(previous.get("assets") or {})
+    daily = dict(previous.get("daily") or {})
+    started = previous.get("started")
+    seeding = not started            # first run: record where each count stands, book nothing
+    today = datetime.utcnow().strftime("%Y-%m-%d")
+    assets_now, feeds = {}, []
+    for key, label, match in UPDATE_FEEDS:
+        current = None
+        for r in raw_releases:
+            tag = r.get("tag_name", "")
+            if not match(tag):
+                continue
+            for a in r.get("assets", []):
+                if a.get("name") != "update-manifest.json":
+                    continue
+                aid, n = str(a.get("id")), int(a.get("download_count") or 0)
+                assets_now[aid] = n
+                if not seeding:
+                    grew = n - seen_before[aid] if aid in seen_before else n   # a new asset: all its checks are new
+                    if grew > 0:
+                        daily[today + "|" + key] = daily.get(today + "|" + key, 0) + grew
+                # The asset installed copies fetch right now: the newest suite-v* release, or the fixed tag's asset.
+                if current is None or (a.get("created_at") or "") > current["since"]:
+                    current = {"tag": tag, "since": a.get("created_at") or "", "count": n}
+        feeds.append({"feed": key, "label": label, "current": current})
+    if seeding:
+        started = today
+    cutoff = (datetime.utcnow() - timedelta(days=60)).strftime("%Y-%m-%d")
+    daily = {k: v for k, v in daily.items() if k[:10] >= cutoff}
+    week_start = (datetime.utcnow() - timedelta(days=6)).strftime("%Y-%m-%d")   # today and the 6 days before it
+    full_week = started <= (datetime.utcnow() - timedelta(days=7)).strftime("%Y-%m-%d")
+    for f in feeds:
+        f["since_tracking"] = sum(v for k, v in daily.items() if k.endswith("|" + f["feed"]))
+        f["last_7_days"] = sum(v for k, v in daily.items() if k.endswith("|" + f["feed"]) and k[:10] >= week_start) if full_week else None
+    return {"started": started, "assets": assets_now, "daily": daily, "feeds": feeds,
+            "check_interval_hours": 12}
+
+
 def fetch_github_downloads():
     """Download counts for every release asset (server-side, with the workflow's GITHUB_TOKEN, so visitors' browsers
-    never hit GitHub's 60-requests-per-hour anonymous limit). Keeps the last published numbers if GitHub fails."""
+    never hit GitHub's 60-requests-per-hour anonymous limit), plus update checks per feed. Keeps the last published
+    numbers if GitHub fails."""
     headers = {"Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
     try:
-        resp = requests.get("https://api.github.com/repos/sc-software-tools/sc-utility-suite-dist/releases?per_page=100", headers=headers, timeout=30)
-        resp.raise_for_status()
+        raw = []
+        for page in range(1, 6):
+            resp = requests.get(f"https://api.github.com/repos/sc-software-tools/sc-utility-suite-dist/releases?per_page=100&page={page}", headers=headers, timeout=30)
+            resp.raise_for_status()
+            batch = resp.json()
+            raw += batch
+            if len(batch) < 100:
+                break
         releases = [{"tag_name": r.get("tag_name", ""), "published_at": r.get("published_at", ""),
                      "assets": [{"name": a.get("name", ""), "download_count": a.get("download_count", 0)} for a in r.get("assets", [])]}
-                    for r in resp.json()]
-        return {"releases": releases, "fetched": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")}
+                    for r in raw]
+        checks = update_checks(raw, (previous_payload_section("github") or {}).get("update_checks"))
+        return {"releases": releases, "update_checks": checks, "fetched": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")}
     except Exception as exc:
         print(f"GitHub downloads: {exc}; keeping the last published numbers.")
         return previous_payload_section("github") or {"releases": []}
 
 
 def fetch_snap_stats():
-    """Active Snap Store installs per snap (latest day of installed_base_by_operating_system) via `snapcraft metrics`.
+    """Snap Store figures per snap via `snapcraft metrics`: weekly active devices (newest week of
+    weekly_installed_base_by_operating_system, the figure the Snapcraft dashboard shows) and, as a secondary figure,
+    installed devices on the newest single day (installed_base_by_operating_system).
     Needs SNAPCRAFT_STORE_CREDENTIALS (a metrics-only exported login). Without it the last published numbers are kept."""
     import shutil
     import subprocess
     if not os.environ.get("SNAPCRAFT_STORE_CREDENTIALS") or not shutil.which("snapcraft"):
         print("Snap Store: no credentials or snapcraft on this runner; keeping the last published snap numbers.")
         return previous_payload_section("snap") or {"configured": False, "total_installs": 0, "snaps": [], "os_breakdown": []}
-    snaps, os_totals, country_totals, total = [], {}, {}, 0
+    snaps, os_totals, country_totals, total, weekly_total = [], {}, {}, 0, 0
     previous = {s["snap"]: s for s in (previous_payload_section("snap") or {}).get("snaps", [])}
     failures = 0
     for app, snap in SNAPS.items():
@@ -600,7 +664,7 @@ def fetch_snap_stats():
         if not data.get("series") and snap in previous:
             failures += 1
             kept = previous[snap]
-            snaps.append(kept); total += kept.get("installs", 0)
+            snaps.append(kept); total += kept.get("installs", 0); weekly_total += kept.get("weekly_active", 0)
             continue
         installs = 0
         buckets = data.get("buckets") or []
@@ -612,7 +676,28 @@ def fetch_snap_stats():
             latest = (values[day] if 0 <= day < len(values) else 0) or 0
             installs += latest
             os_totals[series.get("name", "?")] = os_totals.get(series.get("name", "?"), 0) + latest
-        snaps.append({"name": app, "snap": snap, "installs": installs, "as_of": buckets[day] if 0 <= day < len(buckets) else ""})
+        entry = {"name": app, "snap": snap, "installs": installs, "as_of": buckets[day] if 0 <= day < len(buckets) else ""}
+        # Weekly active devices: Snap's 7-day figure, newest week published. A failed call keeps the last good figure.
+        try:
+            wstart = (datetime.utcnow() - timedelta(days=14)).strftime("%Y-%m-%d")
+            wout = subprocess.run(["snapcraft", "metrics", snap, "--name", "weekly_installed_base_by_operating_system", "--start", wstart, "--format", "json"],
+                                  capture_output=True, text=True, timeout=180)
+            wdata = json.loads(wout.stdout) if wout.returncode == 0 else {}
+        except (subprocess.SubprocessError, ValueError):
+            wdata = {}
+        wb = wdata.get("buckets") or []
+        wday = next((k for k in range(len(wb) - 1, -1, -1)
+                     if any(k < len(sr.get("values") or []) and (sr.get("values") or [])[k] is not None for sr in wdata.get("series", []))), -1)
+        if wday >= 0:
+            entry["weekly_active"] = sum(((sr.get("values") or [])[wday] if wday < len(sr.get("values") or []) else 0) or 0 for sr in wdata.get("series", []))
+            entry["weekly_as_of"] = wb[wday]
+        elif snap in previous and "weekly_active" in previous[snap]:
+            print(f"Snap Store: no weekly figures for {snap}; keeping the last good one.")
+            entry["weekly_active"] = previous[snap]["weekly_active"]; entry["weekly_as_of"] = previous[snap].get("weekly_as_of", "")
+        elif "series" in wdata:
+            entry["weekly_active"] = 0      # Snap answered with no devices: a real zero
+        weekly_total += entry.get("weekly_active", 0)
+        snaps.append(entry)
         # Same newest day, split by country (Snap's installed_base_by_country); feeds the Audience countries panel.
         try:
             cout = subprocess.run(["snapcraft", "metrics", snap, "--name", "installed_base_by_country", "--start", start, "--format", "json"],
@@ -636,7 +721,7 @@ def fetch_snap_stats():
     if not os_list: os_list = (previous_payload_section("snap") or {}).get("os_breakdown", [])
     countries = [{"code": k, "count": v} for k, v in sorted(country_totals.items(), key=lambda x: x[1], reverse=True)]
     if not countries: countries = (previous_payload_section("snap") or {}).get("countries", [])
-    return {"configured": True, "total_installs": total, "snaps": snaps, "os_breakdown": os_list, "countries": countries}
+    return {"configured": True, "total_installs": total, "total_weekly_active": weekly_total, "snaps": snaps, "os_breakdown": os_list, "countries": countries}
 
 
 def gumroad_utm_summary(links, products, sales):
