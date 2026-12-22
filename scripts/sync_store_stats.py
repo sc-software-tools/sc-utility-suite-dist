@@ -394,7 +394,21 @@ def fetch_itch():
                           "app": match_app(g.get("title"), g.get("url")), "published": bool(g.get("published")),
                           "purchases": int(g.get("purchases_count") or 0), "downloads": int(g.get("downloads_count") or 0),
                           "views": int(g.get("views_count") or 0), "earnings": cents})
-        return {"configured": True, "games": games,
+        # itch's API gives per-game totals, not individual sales. Record a dated sale whenever a game's purchase
+        # count rises between syncs (sync runs every ~30 min, so the date is the day it happened), so the stats
+        # page's sales list can show itch sales next to Microsoft Store and Gumroad.
+        prev = previous_payload_section("itch") or {}
+        prev_games = {g.get("id"): g for g in prev.get("games") or []}
+        sales = list(prev.get("sales") or [])
+        today = datetime.utcnow().strftime("%Y-%m-%d")
+        for g in games:
+            old = prev_games.get(g["id"]) if "sales" in prev else None
+            new_units = g["purchases"] - (old or {}).get("purchases", 0)
+            if new_units > 0:
+                usd_delta = g["earnings"].get("USD", 0) - ((old or {}).get("earnings") or {}).get("USD", 0)
+                sales.append({"source": "itch.io", "app": g["app"] or g["title"], "title": g["title"], "date": today,
+                              "quantity": new_units, "revenue_usd": round(max(usd_delta, 0) / 100.0, 2)})
+        return {"configured": True, "games": games, "sales": sales,
                 "total_purchases": sum(g["purchases"] for g in games), "total_downloads": sum(g["downloads"] for g in games),
                 "total_views": sum(g["views"] for g in games), "earnings": earn, "revenue_usd": round(earn.get("USD", 0) / 100.0, 2),
                 "fetched": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")}
