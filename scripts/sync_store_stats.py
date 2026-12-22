@@ -323,6 +323,137 @@ def fetch_cloudflare():
         return prev
 
 
+# Referrer host -> friendly source name. Checked in order; a rule matches the host itself or any subdomain of it.
+REFERRER_SOURCES = [
+    ("Google", ("google.", "googleusercontent.com")),
+    ("Bing", ("bing.com",)),
+    ("DuckDuckGo", ("duckduckgo.com",)),
+    ("YouTube", ("youtube.com", "youtu.be")),
+    ("Bluesky", ("bsky.app", "bsky.social")),
+    ("Mastodon", ("mastodon", "fosstodon", "mstdn.", "mas.to", "hachyderm.io", "infosec.exchange", "techhub.social",
+                  "masto.ai", "social.vivaldi.net", "toot.")),
+    ("Pinterest", ("pinterest.", "pin.it")),
+    ("TikTok", ("tiktok.com",)),
+    ("X", ("t.co", "x.com", "twitter.com")),
+    ("Facebook", ("facebook.com", "fb.com", "fb.me")),
+    ("Instagram", ("instagram.com",)),
+    ("itch.io", ("itch.io",)),
+    ("Snapcraft", ("snapcraft.io",)),
+    ("GitHub", ("github.com",)),
+    ("Microsoft Store", ("apps.microsoft.com", "microsoft.com")),
+    ("Reddit", ("reddit.com", "redd.it")),
+    ("Yahoo", ("yahoo.",)),
+    ("Ecosia", ("ecosia.org",)),
+    ("Brave Search", ("search.brave.com",)),
+    ("Yandex", ("yandex.",)),
+    ("LinkedIn", ("linkedin.com", "lnkd.in")),
+]
+INTERNAL_HOSTS = ("scsoftwarehq.com", "sc-software-tools.github.io")
+
+
+def referrer_source(host, own_hosts=()):
+    """Friendly name for a referring host: "Direct" when there is none, "SC sites" for our own sites, else the
+    matching REFERRER_SOURCES name, else the bare host without "www."."""
+    h = (host or "").strip().lower().rstrip(".")
+    if h.startswith("www."):
+        h = h[4:]
+    if not h:
+        return "Direct"
+    if h in own_hosts or any(h == d or h.endswith("." + d) for d in INTERNAL_HOSTS):
+        return "SC sites"
+    for name, keys in REFERRER_SOURCES:
+        for k in keys:
+            if k.endswith("."):          # "google." style: any TLD, any subdomain
+                if h.startswith(k) or ("." + k) in h:
+                    return name
+            elif "." not in k:           # bare word such as "mastodon": any host containing it
+                if k in h:
+                    return name
+            elif h == k or h.endswith("." + k):
+                return name
+    return h
+
+
+def fetch_cloudflare_referrers():
+    """Visits by referring site across all SC sites, last 30 days (Cloudflare Web Analytics, RUM dataset).
+    A visit is a page view whose referrer is not the same host, so this is "where people arrived from"."""
+    section = "referrers"
+    token = os.environ.get("CLOUDFLARE_ANALYTICS_TOKEN", "").replace(chr(0xFEFF), "").strip()
+    if not token:
+        return previous_payload_section(section) or {"configured": False}
+
+    def keep_last(reason):
+        prev = dict(previous_payload_section(section) or {"configured": False})
+        prev["error"] = str(reason)[:300]
+        return prev
+
+    end = datetime.utcnow().date(); start = end - timedelta(days=29)
+    url = "https://api.cloudflare.com/client/v4/graphql"
+    headers = {"Authorization": f"Bearer {token}"}
+    q = """query($acct: String!, $start: Date!, $end: Date!) { viewer { accounts(filter: {accountTag: $acct}) {
+      rumPageloadEventsAdaptiveGroups(filter: {date_geq: $start, date_leq: $end}, limit: 10000) {
+        count sum { visits } dimensions { refererHost requestHost } } } } }"""
+    try:
+        r = requests.post(url, headers=headers, timeout=60,
+                          json={"query": q, "variables": {"acct": CLOUDFLARE_ACCOUNT, "start": str(start), "end": str(end)}})
+        d = r.json()
+        if d.get("errors"):
+            return keep_last(d["errors"])
+        rows = d["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]
+    except Exception as e:
+        return keep_last(e)
+
+    own = {(row["dimensions"].get("requestHost") or "").lower() for row in rows} - {""}
+    sources = {}
+    for row in rows:
+        host = (row["dimensions"].get("refererHost") or "").lower()
+        v = int((row.get("sum") or {}).get("visits") or 0)
+        name = referrer_source(host, own)
+        e = sources.setdefault(name, {"source": name, "visits": 0, "page_views": 0, "hosts": {}})
+        e["visits"] += v; e["page_views"] += int(row.get("count") or 0)
+        if host:
+            e["hosts"][host] = e["hosts"].get(host, 0) + v
+    internal = sources.pop("SC sites", {"visits": 0, "page_views": 0, "hosts": {}})
+    ranked = sorted((s for s in sources.values() if s["visits"] > 0), key=lambda s: (-s["visits"], s["source"]))
+    for s in ranked:
+        s["hosts"] = [h for h, _ in sorted(s["hosts"].items(), key=lambda kv: -kv[1])[:5]]
+    top, rest = ranked[:15], ranked[15:]
+    out = {"configured": True, "from": str(start), "to": str(end), "sources": top,
+           "other": {"visits": sum(s["visits"] for s in rest), "sources": len(rest)},
+           "internal": {"visits": internal["visits"], "page_views": internal["page_views"]},
+           "total": sum(s["visits"] for s in ranked)}
+
+    # Can ?ref=<platform> be counted? Only if the RUM dataset exposes the query string as a dimension.
+    try:
+        iq = '{ __type(name: "AccountRumPageloadEventsAdaptiveGroupsDimensions") { fields { name } } }'
+        t = (requests.post(url, headers=headers, json={"query": iq}, timeout=30).json().get("data") or {}).get("__type") or {}
+        dims = sorted(f["name"] for f in (t.get("fields") or []))
+        out["dimensions"] = dims
+        qdims = [n for n in dims if "query" in n.lower()]
+        out["ref_countable"] = bool(qdims) if dims else None
+        if qdims:
+            tq = """query($acct: String!, $start: Date!, $end: Date!) { viewer { accounts(filter: {accountTag: $acct}) {
+              rumPageloadEventsAdaptiveGroups(filter: {date_geq: $start, date_leq: $end}, limit: 10000) {
+                sum { visits } dimensions { %s } } } } }""" % qdims[0]
+            rr = requests.post(url, headers=headers, timeout=60,
+                               json={"query": tq, "variables": {"acct": CLOUDFLARE_ACCOUNT, "start": str(start), "end": str(end)}}).json()
+            from urllib.parse import parse_qs
+            tagged = {}
+            for row in rr["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]:
+                refs = parse_qs((row["dimensions"].get(qdims[0]) or "").lstrip("?")).get("ref") or []
+                if refs:
+                    k = refs[0].strip().lower()[:40] or "(empty)"
+                    tagged[k] = tagged.get(k, 0) + int((row.get("sum") or {}).get("visits") or 0)
+            out["tagged"] = [{"ref": k, "visits": v} for k, v in sorted(tagged.items(), key=lambda kv: -kv[1])]
+    except Exception as e:
+        out["ref_check_error"] = str(e)[:200]
+        prev = previous_payload_section(section) or {}
+        for k in ("dimensions", "ref_countable", "tagged"):
+            if k in prev:
+                out[k] = prev[k]
+    return out
+
+
 def _norm(text):
     """Lower-case letters and digits only, with "&" / "and" dropped, so "SC ROM & Disc Smith for Android",
     "sc-rom-disc-smith" and "com.scsoftware.romdiscsmith" all compare equal on "romdiscsmith"."""
@@ -1156,6 +1287,7 @@ def main():
         "play": fetch_play_stats(),
         "chocolatey": fetch_chocolatey(),
         "cloudflare": fetch_cloudflare(),
+        "referrers": fetch_cloudflare_referrers(),
         "itch": fetch_itch(),
         "amazon": fetch_amazon(),
         "store_ledger": ledger
