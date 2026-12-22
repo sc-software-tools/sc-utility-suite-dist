@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-20T18:06:01Z</updated>
+  <updated>2026-12-22T13:09:28Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.12</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.12"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.12</id>
+    <updated>2026-12-22T13:09:28Z</updated>
+    <summary>Screen Lens on Linux: recording now works after choosing a save folder.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.11</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.11"/>
