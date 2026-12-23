@@ -87,6 +87,28 @@ def android_block(app, a):
             f'<a class="btn" href="{E(a["href"])}" target="_blank" rel="noopener" data-goatcounter-click="itch-{app["id"]}">Get it for Android on itch.io</a></div>')
 
 
+# Android apps in the Google Play closed test (scsoftwarehq.com/testers/). Android visitors get the tester group and
+# this app's opt-in; desktop visitors get one quiet line under the downloads; iPhone and iPad get nothing (sc.css).
+TESTER_PKG = {"sc-pulse-cut": "pulsecut", "heic-studio": "heicstudio", "pdf-knife": "pdfknife", "media-trim": "mediatrim",
+              "sc-pulse-studio": "pulsestudio", "sc-creator-forge": "creatorforge", "screen-lens": "screenlens",
+              "sc-paper-trail": "papertrail", "archive-unpacker": "archiveunpacker", "sc-file-flow": "fileflow",
+              "dup-scrub": "dupscrub", "usb-flasher": "usbflasher", "sc-rom-disc-smith": "romdiscsmith"}
+
+
+def tester_blocks(app, name):
+    pkg = TESTER_PKG.get(app["id"])
+    if not pkg:
+        return "", ""
+    gc = f'data-goatcounter-click="testers-{app["id"]}'
+    and_ = (f'<aside class="tester-cta is-and" aria-label="Test {E(name)} on Android"><p class="tester-cta__and"><span><b>Try {E(name)} early on Google Play.</b> '
+            f'Join the tester group first, then become a tester. <a href="https://scsoftwarehq.com/testers/">How it works</a></span>'
+            f'<span class="tester-cta__btns"><a class="tester-cta__btn tester-cta__btn--ghost" href="https://groups.google.com/g/sc-software-testers" target="_blank" rel="noopener" {gc}-group">1. Join the group</a>'
+            f'<a class="tester-cta__btn" href="https://play.google.com/apps/testing/com.scsoftware.{pkg}" target="_blank" rel="noopener" {gc}-optin">2. Become a tester</a></span></p></aside>')
+    pc = (f'<aside class="tester-cta is-pc" aria-label="Android testers"><p class="tester-cta__pc">Got an Android phone? '
+          f'<a href="https://scsoftwarehq.com/testers/" {gc}-pc">Help us test our apps</a></p></aside>')
+    return and_, pc
+
+
 def yt_url(v):
     return ("https://youtube.com/shorts/" if v["short"] else "https://www.youtube.com/watch?v=") + v["id"]
 
@@ -239,6 +261,7 @@ def build(app, p):
     sticky = f'''<div class="p-sticky" aria-hidden="true"><img src="{E(app["icon"])}?v=5" alt="" width="40" height="40"><span><b>{E(name)}</b><small>{E(app["badge"])} &middot; {plats}</small></span><a class="btn btn--primary os-hide-android" href="{E(sticky_href)}" target="_blank" rel="noopener" tabindex="-1">Get it</a>{sticky_buy}{sticky_and}</div>''' if sticky_href else ""
     head = p["head"]
     android_attr = ' data-android="%s"' % E(p["android"]["href"]) if p.get("android") else ""
+    t_and, t_pc = tester_blocks(app, name)
     plat_html = "".join('<span class="p-plat">%s</span>' % x for x in plats.split(", "))
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -249,7 +272,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=13">
+<link rel="stylesheet" href="assets/sc.css?v=14">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -277,6 +300,7 @@ def build(app, p):
         <h1 id="hero-title"{tv(p, "h1")}>{E(p["h1"])}</h1>
         <p class="p-sub"{tv(p, "sub")}>{E(p["sub"])}</p>
         <p class="lead"{tv(p, "desc")}>{E(p["desc"])}</p>
+        {t_and}
         <div class="p-get">
         <div class="hero-cta-group p-ctas" id="download">{linux_btn}{primary}{second}</div>
         <div class="p-badges"><span class="badge{" badge--pay" if pay else ""}">{E(app["badge"])}</span>{plat_html}</div>
@@ -287,6 +311,7 @@ def build(app, p):
         {winget_note}
         </div>
         <ul class="p-notes">{notes}</ul>
+        {t_pc}
       </div>
       <div class="p-gallery">
         <div class="p-stage"><img id="p-shot" src="{E(views[0]["src"])}" alt="{E(views[0]["alt"])}" fetchpriority="high"><video id="p-demo" muted loop playsinline controls hidden></video></div>

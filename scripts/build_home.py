@@ -87,7 +87,7 @@ page = f'''<!DOCTYPE html>
 <meta property="og:description" content="{n_apps} offline apps for photos, video, music, PDFs, files, receipts, drives and retro games. Your files stay on your device.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=13">
+<link rel="stylesheet" href="assets/sc.css?v=14">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {DATA["head_extra"]}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -123,6 +123,7 @@ page = f'''<!DOCTYPE html>
           <a class="btn btn--ghost" href="#suite">Get the free Utility Suite</a>
         </div>
         <ul class="trust"><li>Works offline</li><li>No account needed</li><li>Free versions that never expire</li><li>Pay once, no subscription</li></ul>
+        <aside class="tester-cta" aria-label="Android testers"><p class="tester-cta__and"><span><b>Try our apps early.</b> Get our Android apps on Google Play before they go public.</span><span class="tester-cta__btns"><a class="tester-cta__btn" href="https://scsoftwarehq.com/testers/" data-goatcounter-click="testers-home">Become an Android tester</a></span></p><p class="tester-cta__pc">Got an Android phone? <a href="https://scsoftwarehq.com/testers/" data-goatcounter-click="testers-home-pc">Help us test our apps</a></p></aside>
       </div>
       <div class="stage" aria-hidden="true">
         {orbits}

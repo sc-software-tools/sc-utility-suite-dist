@@ -59,7 +59,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{b}assets/sc.css?v=13">
+<link rel="stylesheet" href="{b}assets/sc.css?v=14">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {extra_head}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
