@@ -286,6 +286,40 @@ PLAY_TEST_PURCHASES = [
 ]
 
 
+# Closed-test apps on the Command Center's Testers panel (owner, 23 Dec 2026). Google Play asks for 12 or more
+# testers for 14 days in a row before a new personal account can apply for production access.
+TESTER_PACKAGES = ["com.scsoftware." + p for p in (
+    "assistant", "usbflasher", "heicstudio", "archiveunpacker", "mediatrim", "screenlens", "dupscrub", "pdfknife",
+    "romdiscsmith", "fileflow", "creatorforge", "papertrail", "pulsestudio", "pulsecut")]
+TESTER_MIN, TESTER_DAYS, TESTER_SERIES_DAYS = 12, 14, 30
+
+
+def tester_progress(daily):
+    """Per closed-test app: the last 30 days of Active Device Installs and the run of days with 12 or more, ending on the
+    newest day Play has reported. A package with no report gets data=False: nothing is guessed."""
+    out = []
+    for pkg in TESTER_PACKAGES:
+        d = daily.get(pkg) or {}
+        if not d:
+            out.append({"package": pkg, "data": False})
+            continue
+        latest = datetime.strptime(max(d), "%Y-%m-%d").date()
+        streak, day = 0, latest
+        while d.get(day.isoformat(), -1) >= TESTER_MIN:
+            streak += 1
+            day -= timedelta(days=1)
+        series = []
+        for i in range(TESTER_SERIES_DAYS - 1, -1, -1):
+            k = (latest - timedelta(days=i)).isoformat()
+            series.append([k, d.get(k)])
+        needed = max(0, TESTER_DAYS - streak)
+        out.append({"package": pkg, "data": True, "latest_date": latest.isoformat(), "active": d[latest.isoformat()],
+                    "streak": streak, "days_needed": needed,
+                    "apply_date": (latest + timedelta(days=needed if streak else TESTER_DAYS)).isoformat(),
+                    "series": series})
+    return {"min_testers": TESTER_MIN, "days_required": TESTER_DAYS, "apps": out}
+
+
 def fetch_play_reports():
     """Installs (sum of Daily User Installs, latest Active Device Installs) and charged in-app orders per package.
     Finished months are kept in a ledger; only the current and previous month and any missing month are read again."""
@@ -325,18 +359,26 @@ def fetch_play_reports():
 
         now = datetime.utcnow()
         recent = {now.strftime("%Y%m"), (now.replace(day=1) - timedelta(days=1)).strftime("%Y%m")}
+        # The testers' daily series needs up to three months (30 days back from a report that lags into last month).
+        daily_months = recent | {((now.replace(day=1) - timedelta(days=1)).replace(day=1) - timedelta(days=1)).strftime("%Y%m")}
         inst = dict(prev.get("install_months") or {})    # "pkg|YYYYMM" -> {"installs", "active", "date"}
+        daily = {}                                        # tester pkg -> {"YYYY-MM-DD": Active Device Installs}
         for name in list_objects("stats/installs/"):
             if not name.endswith("_overview.csv"):
                 continue
             pkg, ym = name[len("stats/installs/installs_"):].rsplit("_", 2)[0:2]
             key = f"{pkg}|{ym}"
-            if key in inst and ym not in recent:
+            want_daily = pkg in TESTER_PACKAGES and ym in daily_months
+            if key in inst and ym not in recent and not want_daily:
                 continue
             rows = list(csv.DictReader(io.StringIO(_csv_text(read(name)))))
             if rows:
                 inst[key] = {"installs": sum(int(r.get("Daily User Installs") or 0) for r in rows),
                              "active": int(rows[-1].get("Active Device Installs") or 0), "date": rows[-1].get("Date", "")}
+            if want_daily:
+                for r in rows:
+                    if r.get("Date") and (r.get("Active Device Installs") or "").strip() != "":
+                        daily.setdefault(pkg, {})[r["Date"]] = int(r["Active Device Installs"])
         sales_months = dict(prev.get("sales_months") or {})   # "YYYYMM" -> {pkg: {"orders", "money": {cur: amount}}}
         for name in list_objects("sales/"):
             ym = name.rsplit("_", 1)[-1].split(".")[0]
@@ -378,7 +420,7 @@ def fetch_play_reports():
             for cur, amt in a["money"].items():
                 money[cur] = round(money.get(cur, 0) + amt, 2)
         return {"configured": True, "apps": sorted(apps.values(), key=lambda a: a["package"]), "install_months": inst,
-                "sales_months": sales_months, "total_orders": sum(a["orders"] for a in apps.values()), "money": money,
+                "sales_months": sales_months, "testers": tester_progress(daily), "total_orders": sum(a["orders"] for a in apps.values()), "money": money,
                 "revenue_usd": money.get("USD", 0), "fetched": now.strftime("%Y-%m-%d %H:%M:%S UTC")}
     except Exception as e:
         print(f"Play Console reports unavailable: {str(e)[:200]}; keeping the last published numbers.")
