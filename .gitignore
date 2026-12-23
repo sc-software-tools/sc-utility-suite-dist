@@ -1,0 +1,4 @@
+
+# Dashboard data lives in the private stats Worker, never in this public repo
+ecosystem-data*.json
+store-stats.json

@@ -2,6 +2,7 @@
 Run: python -m unittest discover -s tests"""
 
 import io
+import json
 import os
 import sys
 import unittest
@@ -203,9 +204,11 @@ class MicrosoftLoginFailure(unittest.TestCase):
                    mock.patch.object(sss, "fetch_gumroad_stats", return_value=fresh_gumroad)]
         for name in ("fetch_snap_stats", "fetch_github_downloads", "fetch_play_stats", "fetch_chocolatey", "fetch_cloudflare", "fetch_itch", "fetch_amazon"):
             patches.append(mock.patch.object(sss, name, return_value={"fresh": name}))
-        patches += [mock.patch.object(sss.stats_crypto, "encrypt", side_effect=lambda payload, pw: captured.update(payload) or {}),
-                    mock.patch.object(sss.json, "dump"), mock.patch("builtins.open", mock.mock_open()),
-                    mock.patch.object(sss.os, "remove"), mock.patch.dict(os.environ, {"STATS_PASSPHRASE": "p"})]
+        def fake_put(url, data=None, **kw):   # the upload to the stats Worker
+            captured.update(json.loads(data.decode("utf-8")))
+            return mock.Mock(raise_for_status=lambda: None)
+        patches += [mock.patch.object(sss.requests, "put", side_effect=fake_put),
+                    mock.patch.dict(os.environ, {"STATS_UPLOAD_TOKEN": "t"})]
         for p in patches:
             p.start()
         try:

@@ -31,7 +31,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install Dependencies
-        run: pip install requests cryptography google-auth
+        run: pip install requests google-auth
 
       - name: Install snapcraft (Snap Store metrics)
         if: ${{ env.HAS_SNAP_LOGIN == 'true' }}
@@ -45,7 +45,7 @@ jobs:
           MSSTORE_CLIENT_ID: ${{ secrets.MSSTORE_CLIENT_ID }}
           MSSTORE_CLIENT_SECRET: ${{ secrets.MSSTORE_CLIENT_SECRET }}
           GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
-          STATS_PASSPHRASE: ${{ secrets.STATS_PASSPHRASE }}
+          STATS_UPLOAD_TOKEN: ${{ secrets.STATS_UPLOAD_TOKEN }}   # the data goes to the private stats Worker, never to this repo
           PLAY_REPORTING_KEY: ${{ secrets.PLAY_REPORTING_KEY }}
           CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
           ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
@@ -66,11 +66,11 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add ecosystem-data.enc.json   # stats.html is only a redirect now (the dashboard is scsoftwarehq.com/stats/)
           git add assets/prices.json        # public store prices for the website; only changes when a price does
-          git rm -q --cached --ignore-unmatch store-stats.json ecosystem-data.json
+          # The dashboard data lives in the private stats Worker (Sign in with Google); it is never committed here.
+          git rm -q --cached --ignore-unmatch store-stats.json ecosystem-data.json ecosystem-data.enc.json
           git diff-index --quiet HEAD && exit 0
-          git commit -q -m "Auto-sync Microsoft Store and Gumroad analytics"
+          git commit -q -m "Auto-sync public store prices"
           # These files are regenerated whole each run, so this run's copy always wins over anything pushed meanwhile
           # (in a rebase, "theirs" is the commit being replayed: ours). Retry if another push lands in between.
           for attempt in 1 2 3 4 5; do

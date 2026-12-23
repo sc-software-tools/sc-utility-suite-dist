@@ -1,8 +1,10 @@
 """
 Syncs Microsoft Store and Gumroad Analytics for SC Utility Suite
 (plus Snap, GitHub, Google Play vitals, Chocolatey, Cloudflare, itch.io and the Amazon Appstore)
-Outputs ecosystem-data.enc.json (encrypted) for the GitHub Pages Command Center dashboard.
-The site is public, so the data is only published encrypted (see stats_crypto.py; key from STATS_PASSPHRASE).
+Uploads the dashboard data to the private SC stats Worker (sc-stats, Cloudflare KV), which serves it only to a
+signed-in session (Sign in with Google). Nothing is written to this public repository any more.
+The previous upload is read back from the same Worker so a source that fails this run keeps its last good figures.
+Needs STATS_UPLOAD_TOKEN (GitHub Actions secret; the same value is the Worker's UPLOAD_TOKEN secret).
 """
 
 import os
@@ -11,7 +13,9 @@ import json
 import time
 from datetime import datetime, timedelta
 import requests
-import stats_crypto
+
+# The private stats Worker (repo sc-software-tools/sc-stats-worker). PUT stores the data, GET returns the last copy.
+STATS_API = os.environ.get("STATS_API_URL", "https://sc-stats.sc-developer.workers.dev/api/payload")
 
 APPS = {
     "Archive Unpacker": "9NXS3LDTBRX8",
@@ -135,23 +139,34 @@ SNAPS = {
 _PREVIOUS = None
 
 
+def _stats_headers():
+    token = os.environ.get("STATS_UPLOAD_TOKEN", "").strip()
+    if not token:
+        sys.exit("STATS_UPLOAD_TOKEN is not set: cannot read or store the dashboard data")
+    return {"Authorization": "Bearer " + token}
+
+
 def previous_payload():
-    """The last published data: the encrypted file, or the old plaintext file once while migrating."""
+    """The last uploaded data, read back from the stats Worker. A failed read stops the run, so a network
+    hiccup can never replace good figures with empty ones."""
     global _PREVIOUS
     if _PREVIOUS is not None:
         return _PREVIOUS
-    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-    _PREVIOUS = {}
-    try:
-        with open(os.path.join(root, "ecosystem-data.enc.json"), encoding="utf-8") as f:
-            _PREVIOUS = stats_crypto.decrypt(json.load(f), os.environ["STATS_PASSPHRASE"])
-    except (OSError, ValueError, KeyError):
+    headers = _stats_headers()
+    for attempt in range(4):
         try:
-            with open(os.path.join(root, "ecosystem-data.json"), encoding="utf-8") as f:
-                _PREVIOUS = json.load(f)
-        except (OSError, ValueError):
-            pass
-    return _PREVIOUS
+            res = requests.get(STATS_API, headers=headers, timeout=30)
+            if res.status_code == 404:
+                print("No previous dashboard data stored yet; starting fresh.")
+                _PREVIOUS = {}
+                return _PREVIOUS
+            res.raise_for_status()
+            _PREVIOUS = res.json()
+            return _PREVIOUS
+        except (requests.RequestException, ValueError) as e:
+            print(f"Reading the previous dashboard data failed (attempt {attempt + 1}): {e}")
+            time.sleep(5 * (attempt + 1))
+    sys.exit("Could not read the previous dashboard data from the stats Worker; not publishing.")
 
 
 def previous_payload_section(name):
@@ -1418,22 +1433,19 @@ def main():
     if ms_error:
         output_payload["microsoft_error"] = ms_error
     
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    root_dir = os.path.abspath(os.path.join(script_dir, ".."))
-    passphrase = os.environ.get("STATS_PASSPHRASE", "")
-    if not passphrase:
-        sys.exit("STATS_PASSPHRASE is not set: refusing to publish dashboard data unencrypted")
-    blob = stats_crypto.encrypt(output_payload, passphrase)
-    with open(os.path.join(root_dir, "ecosystem-data.enc.json"), "w", encoding="utf-8") as f:
-        json.dump(blob, f)
-    for fname in ("store-stats.json", "ecosystem-data.json"):   # the old plaintext copies are never published again
+    body = json.dumps(output_payload, separators=(",", ":"))
+    for attempt in range(4):
         try:
-            os.remove(os.path.join(root_dir, fname))
-        except OSError:
-            pass
-
-    # The dashboard (scsoftwarehq.com/stats/) reads ecosystem-data.enc.json directly; nothing is embedded in a page any more.
-    print("Store analytics synced to ecosystem-data.enc.json (encrypted)")
+            res = requests.put(STATS_API, data=body.encode("utf-8"), timeout=60,
+                               headers={**_stats_headers(), "Content-Type": "application/json"})
+            res.raise_for_status()
+            break
+        except requests.RequestException as e:
+            print(f"Uploading the dashboard data failed (attempt {attempt + 1}): {e}")
+            time.sleep(5 * (attempt + 1))
+    else:
+        sys.exit("Could not upload the dashboard data to the stats Worker.")
+    print(f"Store analytics uploaded to the stats Worker ({len(body)} bytes)")
     if token:
         print(f"Acquisitions: {total_acquisitions}, Installs: {total_installs}, InApp: {total_inapp} (excluded {promo_redemptions} promotional-code redemptions)")
     else:
