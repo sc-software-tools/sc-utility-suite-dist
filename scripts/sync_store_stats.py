@@ -264,6 +264,13 @@ def _csv_text(raw):
     return raw.decode("utf-8-sig", "replace")
 
 
+# Owner's own test purchases, left out of every sales figure (owner, 23 Dec 2026):
+# (YYYYMM, package, orders, currency, amount). The ledger keeps them; only the totals skip them.
+PLAY_TEST_PURCHASES = [
+    ("202603", "com.pizzafries.game", 1, "GBP", 1.99),  # Remove Ads test purchase, March 2026
+]
+
+
 def fetch_play_reports():
     """Installs (sum of Daily User Installs, latest Active Device Installs) and charged in-app orders per package.
     Finished months are kept in a ledger; only the current and previous month and any missing month are read again."""
@@ -338,8 +345,15 @@ def fetch_play_reports():
             a["installs"] += v["installs"]
             if v["date"] >= a["active_date"]:
                 a["active"], a["active_date"] = v["active"], v["date"]
-        for month in sales_months.values():
+        for ym, month in sales_months.items():
             for pkg, v in month.items():
+                for t_ym, t_pkg, t_orders, t_cur, t_amt in PLAY_TEST_PURCHASES:
+                    if (ym, pkg) == (t_ym, t_pkg):
+                        v = {"orders": max(0, v["orders"] - t_orders),
+                             "money": {c: round(a - (t_amt if c == t_cur else 0), 2) for c, a in v["money"].items()}}
+                        v["money"] = {c: a for c, a in v["money"].items() if a > 0}
+                if not v["orders"]:
+                    continue
                 a = apps.setdefault(pkg, {"package": pkg, "installs": 0, "active": 0, "active_date": "", "orders": 0, "money": {}})
                 a["orders"] += v["orders"]
                 for cur, amt in v["money"].items():
