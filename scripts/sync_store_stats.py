@@ -252,6 +252,112 @@ def fetch_play_stats():
         return previous_payload_section("play") or {"configured": False, "apps": []}
 
 
+# Play Console bulk reports (Cloud Storage bucket shown on Play Console > Download reports). The PLAY_REPORTING_KEY
+# service account can read it. Added 23 Dec 2026: monthly install stats per package and monthly sales reports
+# (in-app purchases). Ad income (AdMob) is not in these reports.
+PLAY_REPORTS_BUCKET = os.environ.get("PLAY_REPORTS_BUCKET", "pubsite_prod_7572107868080050638")
+
+
+def _csv_text(raw):
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        return raw.decode("utf-16")
+    return raw.decode("utf-8-sig", "replace")
+
+
+def fetch_play_reports():
+    """Installs (sum of Daily User Installs, latest Active Device Installs) and charged in-app orders per package.
+    Finished months are kept in a ledger; only the current and previous month and any missing month are read again."""
+    import csv
+    import io
+    import urllib.parse
+    import zipfile
+    raw = os.environ.get("PLAY_REPORTING_KEY", "")
+    prev = previous_payload_section("play_reports") or {}
+    if not raw:
+        return prev or {"configured": False, "apps": []}
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import AuthorizedSession
+        creds = service_account.Credentials.from_service_account_info(json.loads(raw), scopes=["https://www.googleapis.com/auth/devstorage.read_only"])
+        s = AuthorizedSession(creds)
+        base = f"https://storage.googleapis.com/storage/v1/b/{PLAY_REPORTS_BUCKET}/o"
+
+        def list_objects(prefix):
+            names, page = [], None
+            while True:
+                params = {"prefix": prefix}
+                if page:
+                    params["pageToken"] = page
+                r = s.get(base, params=params, timeout=30)
+                r.raise_for_status()
+                j = r.json()
+                names += [o["name"] for o in j.get("items", [])]
+                page = j.get("nextPageToken")
+                if not page:
+                    return names
+
+        def read(name):
+            r = s.get(f"{base}/{urllib.parse.quote(name, safe='')}", params={"alt": "media"}, timeout=60)
+            r.raise_for_status()
+            return r.content
+
+        now = datetime.utcnow()
+        recent = {now.strftime("%Y%m"), (now.replace(day=1) - timedelta(days=1)).strftime("%Y%m")}
+        inst = dict(prev.get("install_months") or {})    # "pkg|YYYYMM" -> {"installs", "active", "date"}
+        for name in list_objects("stats/installs/"):
+            if not name.endswith("_overview.csv"):
+                continue
+            pkg, ym = name[len("stats/installs/installs_"):].rsplit("_", 2)[0:2]
+            key = f"{pkg}|{ym}"
+            if key in inst and ym not in recent:
+                continue
+            rows = list(csv.DictReader(io.StringIO(_csv_text(read(name)))))
+            if rows:
+                inst[key] = {"installs": sum(int(r.get("Daily User Installs") or 0) for r in rows),
+                             "active": int(rows[-1].get("Active Device Installs") or 0), "date": rows[-1].get("Date", "")}
+        sales_months = dict(prev.get("sales_months") or {})   # "YYYYMM" -> {pkg: {"orders", "money": {cur: amount}}}
+        for name in list_objects("sales/"):
+            ym = name.rsplit("_", 1)[-1].split(".")[0]
+            if ym in sales_months and ym not in recent:
+                continue
+            month = {}
+            with zipfile.ZipFile(io.BytesIO(read(name))) as z:
+                for n in z.namelist():
+                    for r in csv.DictReader(io.StringIO(z.read(n).decode("utf-8-sig", "replace"))):
+                        if (r.get("Financial Status") or "").strip().lower() != "charged":
+                            continue
+                        e = month.setdefault(r.get("Package ID", "?"), {"orders": 0, "money": {}})
+                        e["orders"] += 1
+                        cur = (r.get("Currency of Sale") or "USD").upper()
+                        e["money"][cur] = round(e["money"].get(cur, 0) + _money(r.get("Item Price")), 2)
+            sales_months[ym] = month
+        apps = {}
+        for key, v in sorted(inst.items()):
+            pkg = key.split("|")[0]
+            a = apps.setdefault(pkg, {"package": pkg, "installs": 0, "active": 0, "active_date": "", "orders": 0, "money": {}})
+            a["installs"] += v["installs"]
+            if v["date"] >= a["active_date"]:
+                a["active"], a["active_date"] = v["active"], v["date"]
+        for month in sales_months.values():
+            for pkg, v in month.items():
+                a = apps.setdefault(pkg, {"package": pkg, "installs": 0, "active": 0, "active_date": "", "orders": 0, "money": {}})
+                a["orders"] += v["orders"]
+                for cur, amt in v["money"].items():
+                    a["money"][cur] = round(a["money"].get(cur, 0) + amt, 2)
+        money = {}
+        for a in apps.values():
+            for cur, amt in a["money"].items():
+                money[cur] = round(money.get(cur, 0) + amt, 2)
+        return {"configured": True, "apps": sorted(apps.values(), key=lambda a: a["package"]), "install_months": inst,
+                "sales_months": sales_months, "total_orders": sum(a["orders"] for a in apps.values()), "money": money,
+                "revenue_usd": money.get("USD", 0), "fetched": now.strftime("%Y-%m-%d %H:%M:%S UTC")}
+    except Exception as e:
+        print(f"Play Console reports unavailable: {str(e)[:200]}; keeping the last published numbers.")
+        out = dict(prev or {"configured": False, "apps": []})
+        out["error"] = str(e)[:200]
+        return out
+
+
 CHOCO_PACKAGES = {  # Chocolatey community package id -> app name (added 13 Dec 2026)
     "sc-heic-studio": "HEIC Studio", "sc-pdf-knife": "PDF Knife", "sc-archive-unpacker": "Archive Unpacker",
     "sc-media-trim": "Media Trim", "sc-dup-scrub": "Dup Scrub", "sc-screen-lens": "Screen Lens",
@@ -667,7 +773,9 @@ def fetch_amazon():
         for e in apps.values():
             for cur, v in e["sales"].items():
                 sales[cur] = round(sales.get(cur, 0) + v, 2)
-        out = {"configured": True, "live": any(v.get("status") == "ok" for v in months.values()), "apps": sorted(apps.values(), key=lambda a: -a["units"]),
+        has_report = any(v.get("status") == "ok" for v in months.values())
+        # "live" is kept for old pages; it only ever meant "a sales report exists". Store status lives on the stats page.
+        out = {"configured": True, "live": has_report, "reports_available": has_report, "apps": sorted(apps.values(), key=lambda a: -a["units"]),
                "months": months, "total_units": sum(a["units"] for a in apps.values()), "sales": sales, "revenue_usd": round(sales.get("USD", 0), 2),
                "fetched": now.strftime("%Y-%m-%d %H:%M:%S UTC")}
         if errors:
@@ -1285,6 +1393,7 @@ def main():
         "snap": fetch_snap_stats(),
         "github": fetch_github_downloads(),
         "play": fetch_play_stats(),
+        "play_reports": fetch_play_reports(),
         "chocolatey": fetch_chocolatey(),
         "cloudflare": fetch_cloudflare(),
         "referrers": fetch_cloudflare_referrers(),
