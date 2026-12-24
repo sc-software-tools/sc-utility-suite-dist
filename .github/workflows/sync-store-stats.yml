@@ -31,7 +31,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install Dependencies
-        run: pip install --require-hashes --only-binary=:all: -r scripts/requirements-stats.txt
+        run: "pip install --require-hashes --only-binary=:all: -r scripts/requirements-stats.txt"
 
       - name: Install snapcraft (Snap Store metrics)
         if: ${{ env.HAS_SNAP_LOGIN == 'true' }}
