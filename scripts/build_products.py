@@ -275,6 +275,7 @@ def build(app, p):
 {head}
 <link rel="stylesheet" href="assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
+<script data-goatcounter="https://sc-software.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
 {HOME["family_bar"]}
