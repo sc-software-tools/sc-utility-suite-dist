@@ -9,7 +9,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sc_shell import OS_DETECT, price_span, slug_of  # noqa: E402
+from sc_shell import OS_DETECT, SECURITY_META, price_span, slug_of  # noqa: E402
 from guides_data import GUIDES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -267,6 +267,7 @@ def build(app, p):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{SECURITY_META}
 {OS_DETECT}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">

@@ -38,6 +38,28 @@ if(o)document.documentElement.setAttribute("data-os",o);
 var d=document.documentElement;if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){d.classList.add("pop");setTimeout(function(){if(!d.classList.contains("pop-on"))d.classList.remove("pop");},4000);}})();</script>"""
 
 
+# Browser security settings for every page (shell(), build_home.py and build_products.py all put these right after
+# <meta charset>). GitHub Pages cannot send HTTP headers, so they go in as meta tags. The policy lists every outside
+# address the pages load from: Cloudflare Web Analytics, GoatCounter (script from gc.zgo.at, counts sent to
+# sc-software.goatcounter.com) and YouTube for the click-to-play videos. gc.zgo.at has no scheme because the pages
+# load it as //gc.zgo.at (https on the live site). If a page starts loading from somewhere new, add that address
+# here or the browser will block it.
+CSP = "; ".join([
+    "default-src 'self'",
+    "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com gc.zgo.at",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: https://sc-software.goatcounter.com",
+    "connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://sc-software.goatcounter.com",
+    "frame-src https://www.youtube-nocookie.com",
+    "font-src 'self' data:",
+    "media-src 'self'",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+])
+SECURITY_META = (f'<meta name="referrer" content="strict-origin-when-cross-origin">\n'
+                 f'<meta http-equiv="Content-Security-Policy" content="{CSP}">')
+
 def shell(title, desc, path, body, base="", extra_head="", robots="index, follow", og_type="website", og_image="assets/previews/ArchiveUnpacker.png", body_class="page"):
     url = SITE + path
     b = base
@@ -45,6 +67,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{SECURITY_META}
 {OS_DETECT}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title>
