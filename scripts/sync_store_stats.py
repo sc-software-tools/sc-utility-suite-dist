@@ -1489,7 +1489,7 @@ def main():
         sys.exit("Could not upload the dashboard data to the stats Worker.")
     print(f"Store analytics uploaded to the stats Worker ({len(body)} bytes)")
     if token:
-        print(f"Acquisitions: {total_acquisitions}, Installs: {total_installs}, InApp: {total_inapp} (excluded {promo_redemptions} promotional-code redemptions)")
+        print("Microsoft Store figures refreshed (totals are kept out of this public log).")
     else:
         print("Microsoft Store figures were NOT refreshed this run (login failed); the last published ones were kept.")
 
