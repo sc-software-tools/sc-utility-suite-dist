@@ -8,7 +8,8 @@ else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o
 else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
 else if(/windows/.test(p)||/Windows/.test(u))o="windows";
 else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
-if(o)document.documentElement.setAttribute("data-os",o);})();</script>
+if(o)document.documentElement.setAttribute("data-os",o);
+var d=document.documentElement;if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){d.classList.add("pop");setTimeout(function(){if(!d.classList.contains("pop-on"))d.classList.remove("pop");},4000);}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to Batch Convert iPhone Photos to JPG | SC Software</title>
 <meta name="description" content="Turn a whole folder of iPhone HEIC photos into JPG in one go on Windows, Linux or Android, keeping the date taken and dropping the GPS location if you want.">
@@ -25,7 +26,7 @@ if(o)document.documentElement.setAttribute("data-os",o);})();</script>
 <meta property="og:description" content="Turn a whole folder of iPhone HEIC photos into JPG in one go on Windows, Linux or Android, keeping the date taken and dropping the GPS location if you want.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/screenshots/HeicStudio.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=14">
+<link rel="stylesheet" href="assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 <style>
 .g-answer{margin:0 0 var(--sp-2);padding:var(--sp-2);border-radius:var(--radius);border:1px solid rgba(var(--app),.45);background:linear-gradient(140deg,rgba(var(--app),.14),transparent 75%),var(--surface);color:var(--text);line-height:1.7}
@@ -109,6 +110,6 @@ if(o)document.documentElement.setAttribute("data-os",o);})();</script>
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=6"></script>
+<script src="assets/sc.js?v=7"></script>
 </body>
 </html>

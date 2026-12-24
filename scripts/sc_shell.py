@@ -26,13 +26,16 @@ def slug_of(url):
 
 # Runs first in <head>: tags <html data-os="android|ios|mac|windows|linux"> so sc.css can lead with the right
 # download for the visitor's device before anything paints. No JS or an unknown device: no attribute, neutral page.
+# It also sets <html class="pop"> when motion is welcome, so cards wait unseen for their pop-in from the first paint;
+# if sc.js has not taken over (class "pop-on") within 4 seconds the class goes and everything simply shows.
 OS_DETECT = """<script>(function(){var n=navigator,u=n.userAgent||"",p=((n.userAgentData&&n.userAgentData.platform)||"").toLowerCase(),o="";
 if(/android/.test(p)||/Android/i.test(u))o="android";
 else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o="ios";
 else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
 else if(/windows/.test(p)||/Windows/.test(u))o="windows";
 else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
-if(o)document.documentElement.setAttribute("data-os",o);})();</script>"""
+if(o)document.documentElement.setAttribute("data-os",o);
+var d=document.documentElement;if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){d.classList.add("pop");setTimeout(function(){if(!d.classList.contains("pop-on"))d.classList.remove("pop");},4000);}})();</script>"""
 
 
 def shell(title, desc, path, body, base="", extra_head="", robots="index, follow", og_type="website", og_image="assets/previews/ArchiveUnpacker.png", body_class="page"):
@@ -59,7 +62,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{b}assets/sc.css?v=14">
+<link rel="stylesheet" href="{b}assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 {extra_head}
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "d86223512b7c4da28629d92f74abe2d7"}}'></script>
@@ -96,7 +99,7 @@ def shell(title, desc, path, body, base="", extra_head="", robots="index, follow
   </div>
 </footer>
 <script src="{b}mobile.js?v=4"></script>
-<script src="{b}assets/sc.js?v=6"></script>
+<script src="{b}assets/sc.js?v=7"></script>
 </body>
 </html>
 '''

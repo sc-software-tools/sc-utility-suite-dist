@@ -130,3 +130,116 @@
     });
   }).catch(function () {});
 })();
+
+/* Living background on every page: three soft colour blobs drifting behind everything, and an "anti-gravity field"
+   of small dashes in the apps' colours that scatter away from the pointer or finger and ease back home. With no input
+   for a few seconds an invisible point wanders through the field, so phones and idle screens still ripple.
+   One canvas, one requestAnimationFrame loop, stopped while the tab is hidden. Reduced motion: one still frame. */
+(function () {
+  var b = document.body; if (!b || document.querySelector('.field')) return;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var au = document.createElement('div'); au.className = 'aurora'; au.setAttribute('aria-hidden', 'true');
+  au.innerHTML = '<span></span><span></span><span></span>';
+  var cv = document.createElement('canvas'); cv.className = 'field'; cv.setAttribute('aria-hidden', 'true');
+  b.insertBefore(cv, b.firstChild); b.insertBefore(au, cv);
+  document.documentElement.classList.add('has-field');
+  var cx = cv.getContext('2d'); if (!cx) return;
+  /* Emerald and teal lead (the apps site's own colours), with the app icon colours mixed in. A product page adds
+     its own app colour too. */
+  var cols = ['#10b981', '#14b8a6', '#34d399', '#22d3ee', '#10b981', '#38bdf8', '#14b8a6', '#8b5cf6', '#f59e0b', '#f43f5e', '#fb923c', '#06b6d4'];
+  var app = (getComputedStyle(b).getPropertyValue('--app') || '').trim();
+  if (b.classList.contains('product') && /^\d+\s*,\s*\d+\s*,\s*\d+$/.test(app)) { var ac = 'rgb(' + app + ')'; cols.push(ac, ac, ac, ac); }
+  var dpr = Math.min(window.devicePixelRatio || 1, 2), W = 0, H = 0, pts = [], groups = [], mx = -9999, my = -9999, t = 0, last = -1e9, raf = 0;
+  var darkQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+  function build() {
+    W = innerWidth; H = innerHeight; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.min(260, Math.max(40, Math.round(W * H / 7000))); pts = []; groups = cols.map(function () { return []; });
+    for (var i = 0; i < n; i++) {
+      var hx = Math.random() * W, hy = Math.random() * H, p = { hx: hx, hy: hy, x: hx, y: hy, vx: 0, vy: 0, ph: Math.random() * 6.28, len: 3 + Math.random() * 4, a: Math.random() * 6.28 };
+      pts.push(p); groups[i % cols.length].push(p);
+    }
+  }
+  function frame() {
+    raf = 0; t += 0.004;
+    if (!still && performance.now() - last > 3000) {
+      var k = performance.now() / 9000;
+      mx = W * (0.5 + 0.42 * Math.sin(k * 1.3)); my = H * (0.5 + 0.4 * Math.sin(k * 0.9 + 1.1));
+    }
+    cx.clearRect(0, 0, W, H);
+    cx.globalAlpha = darkQ && darkQ.matches ? 0.7 : 0.5; cx.lineCap = 'round'; cx.lineWidth = 2;
+    var R = 150, R2 = R * R;
+    for (var g = 0; g < groups.length; g++) {
+      var list = groups[g]; if (!list.length) continue;
+      cx.strokeStyle = cols[g]; cx.beginPath();
+      for (var i = 0; i < list.length; i++) {
+        var p = list[i];
+        var hx = p.hx + Math.sin(t + p.ph) * 14, hy = p.hy + Math.cos(t * 0.8 + p.ph) * 14;
+        var dx = p.x - mx, dy = p.y - my, d2 = dx * dx + dy * dy;
+        if (d2 < R2) { var d = Math.sqrt(d2) || 1, f = (1 - d / R) * 2.4; p.vx += dx / d * f; p.vy += dy / d * f; }
+        p.vx += (hx - p.x) * 0.012; p.vy += (hy - p.y) * 0.012;
+        p.vx *= 0.88; p.vy *= 0.88; p.x += p.vx; p.y += p.vy;
+        var sp = Math.sqrt(p.vx * p.vx + p.vy * p.vy); if (sp > 0.05) p.a += (Math.atan2(p.vy, p.vx) - p.a) * 0.15;
+        var L = p.len + Math.min(sp * 2, 8), ca = Math.cos(p.a) * L / 2, sa = Math.sin(p.a) * L / 2;
+        cx.moveTo(p.x - ca, p.y - sa); cx.lineTo(p.x + ca, p.y + sa);
+      }
+      cx.stroke();
+    }
+    if (!still && !document.hidden) raf = requestAnimationFrame(frame);
+  }
+  function at(x, y) { mx = x; my = y; last = performance.now(); }
+  var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { build(); if (still) frame(); }, 120); });
+  if (!still) {
+    addEventListener('pointermove', function (e) { at(e.clientX, e.clientY); }, { passive: true });
+    addEventListener('pointerdown', function (e) { at(e.clientX, e.clientY); }, { passive: true });
+    addEventListener('touchmove', function (e) { var q = e.touches[0]; if (q) at(q.clientX, q.clientY); }, { passive: true });
+    document.addEventListener('pointerleave', function () { last = -1e9; });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && !raf) raf = requestAnimationFrame(frame); });
+  }
+  build(); frame();
+})();
+
+/* Pop: cards and tiles spring in as they come into view (staggered), lean towards the pointer, catch a sweep of light
+   on hover, and the app icons hop. Nothing is hidden unless this script runs, and reduced motion skips it all. */
+(function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still || !('IntersectionObserver' in window)) return;
+  var SEL = '.app-card, .values .value, .p-feature, .p-steps li, .p-plan, .p-pay, .p-other, .help-card, .help-block, .dl-row, .suite, .dl, .faq details, .video, .p-watch, .p-theater, .doc-cta';
+  var els = [].slice.call(document.querySelectorAll(SEL));
+  if (!els.length) return;
+  document.documentElement.classList.add('pop', 'pop-on');
+  els.forEach(function (el) { el.classList.add('pop-item'); });
+  var io = new IntersectionObserver(function (es) {
+    var n = 0;
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.style.setProperty('--d', Math.min(n++, 8));
+      e.target.classList.add('is-in'); io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
+  els.forEach(function (el) { io.observe(el); });
+
+  /* Filter chips: the cards that stay pop in again, in order */
+  document.querySelectorAll('.chip[data-filter]').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var n = 0;
+      document.querySelectorAll('.app-card').forEach(function (card) {
+        if (card.hidden) return;
+        card.classList.remove('is-in'); void card.offsetWidth;
+        card.style.setProperty('--d', Math.min(n++, 8)); card.classList.add('is-in');
+      });
+    });
+  });
+
+  /* Tilt towards the pointer (mouse and trackpad only) */
+  if (!(window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches)) return;
+  document.querySelectorAll('.app-card, .p-feature, .p-plan, .help-card, .values .value, .p-stage').forEach(function (c) {
+    c.classList.add('tilt');
+    var big = c.classList.contains('app-card--wide') || c.classList.contains('p-stage') ? 6 : 10;
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      c.style.setProperty('--ry', (x * big).toFixed(2) + 'deg'); c.style.setProperty('--rx', (-y * big).toFixed(2) + 'deg');
+    });
+    c.addEventListener('pointerleave', function () { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
+  });
+})();

@@ -8,7 +8,8 @@ else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o
 else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
 else if(/windows/.test(p)||/Windows/.test(u))o="windows";
 else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
-if(o)document.documentElement.setAttribute("data-os",o);})();</script>
+if(o)document.documentElement.setAttribute("data-os",o);
+var d=document.documentElement;if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){d.classList.add("pop");setTimeout(function(){if(!d.classList.contains("pop-on"))d.classList.remove("pop");},4000);}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy policy | SC Software apps</title>
 <meta name="description" content="How SC Software apps handle your data: files stay on your device, no advertising or tracking, and the few times the apps go online.">
@@ -25,7 +26,7 @@ if(o)document.documentElement.setAttribute("data-os",o);})();</script>
 <meta property="og:description" content="How SC Software apps handle your data: files stay on your device, no advertising or tracking, and the few times the apps go online.">
 <meta property="og:image" content="https://apps.scsoftwarehq.com/assets/previews/ArchiveUnpacker.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/sc.css?v=14">
+<link rel="stylesheet" href="assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
@@ -156,6 +157,6 @@ if(o)document.documentElement.setAttribute("data-os",o);})();</script>
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=6"></script>
+<script src="assets/sc.js?v=7"></script>
 </body>
 </html>

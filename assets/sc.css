@@ -606,3 +606,126 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 @media (max-width: 560px) {
   .tester-cta__btns, .tester-cta a.tester-cta__btn { width: 100%; }
 }
+
+/* ==== Living background and pop (Dec 2026). sc.js adds the .aurora blobs and the .field canvas to every page and
+   tags <html class="has-field">; the head script tags <html class="pop"> when motion is welcome. ==== */
+.has-field body::before { display: none; }
+.aurora { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+.aurora span { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; filter: blur(80px); opacity: .2; animation: au-drift 40s ease-in-out infinite alternate; }
+.aurora span:nth-child(1) { background: #10b981; left: -20vmax; top: -22vmax; }
+.aurora span:nth-child(2) { background: #06b6d4; right: -25vmax; top: 8vmax; animation-duration: 52s; animation-direction: alternate-reverse; }
+.aurora span:nth-child(3) { background: #8b5cf6; left: 22vmax; bottom: -32vmax; animation-duration: 46s; opacity: .16; }
+.product .aurora span:nth-child(2) { background: rgb(var(--app)); }
+@keyframes au-drift { 50% { transform: translate3d(-4vmax, 6vmax, 0) scale(.92); } to { transform: translate3d(7vmax, 3vmax, 0) scale(1.12); } }
+@media (prefers-color-scheme: light) { .aurora span { opacity: .14; } .aurora span:nth-child(3) { opacity: .1; } }
+.field { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .aurora span { animation: none; } }
+
+/* Cards sit on the moving background: a touch see-through so the field shows at the edges, text stays on solid colour. */
+.has-field { --glass: color-mix(in srgb, var(--surface) 90%, transparent); }
+.has-field .app-card { background: linear-gradient(160deg, rgba(var(--app), .14), transparent 46%), var(--glass); }
+.has-field .values .value, .has-field .faq details, .has-field .dl, .has-field .p-plan:not(.p-plan--pro), .has-field .p-steps li, .has-field .p-other:not(.p-other--suite), .has-field .help-block { background: var(--glass); }
+.has-field .p-feature { background: linear-gradient(160deg, rgba(var(--app), .1), transparent 50%), var(--glass); }
+.has-field .dl-row { background: linear-gradient(90deg, rgba(var(--app), .12), transparent 40%), var(--glass); }
+
+/* Glow and lift on hover, with a sweep of light across the card */
+.app-card, .values .value, .p-feature, .p-plan, .help-card { position: relative; overflow: hidden; }
+.app-card::before, .values .value::before, .p-feature::before, .p-plan::before, .help-card::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.13) 50%, transparent 65%); transform: translateX(-120%); }
+@media (prefers-color-scheme: light) { .app-card::before, .values .value::before, .p-feature::before, .p-plan::before, .help-card::before { background: linear-gradient(115deg, transparent 35%, rgba(var(--app, 16, 185, 129), .12) 50%, transparent 65%); } }
+.app-card:hover::before, .values .value:hover::before, .p-feature:hover::before, .p-plan:hover::before, .help-card:hover::before { transform: translateX(120%); transition: transform .9s ease; }
+.app-card:hover { border-color: rgba(var(--app), .75); box-shadow: 0 26px 60px rgba(var(--app), .26), 0 0 0 1px rgba(var(--app), .35); }
+.app-card::after { transition: opacity .3s, transform .5s; }
+.app-card:hover::after { transform: scale(1.35); }
+.values .value, .p-feature, .p-plan, .help-card, .help-block, .p-steps li { transition: transform .25s ease-out, border-color .3s, box-shadow .3s; }
+.values .value:hover, .p-feature:hover, .p-steps li:hover, .help-block:hover { border-color: rgba(var(--app, 16, 185, 129), .55); box-shadow: 0 20px 50px rgba(var(--app, 16, 185, 129), .18); }
+.p-plan:hover, .help-card:hover { border-color: rgba(var(--app, 16, 185, 129), .75); box-shadow: 0 24px 60px rgba(var(--app, 16, 185, 129), .24); }
+.p-other:hover { box-shadow: 0 14px 34px rgba(var(--app), .2); }
+
+/* Tilt towards the pointer (class added by sc.js on mouse and trackpad devices) */
+.pop .tilt { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px)); transition: transform .25s ease-out, border-color .3s, box-shadow .3s; }
+.pop .tilt:hover { --ty: -6px; }
+.pop .p-stage.tilt:hover { --ty: 0px; }
+
+/* Icons: each one bobs on its own beat and hops when its card is hovered */
+@keyframes icon-bob { 50% { transform: translateY(-4px) rotate(-2deg); } }
+@keyframes icon-hop { 30% { transform: translateY(-9px) scale(1.14) rotate(-8deg); } 60% { transform: translateY(-3px) scale(1.06) rotate(6deg); } 100% { transform: none; } }
+.app-top img, .values .value i, .p-id img, .suite-icons img, .help-card i { animation: icon-bob 4.6s ease-in-out infinite; }
+.app-card:nth-child(3n+2) .app-top img, .values .value:nth-child(2) i, .suite-icons img:nth-child(3n+2) { animation-duration: 5.3s; animation-delay: -1.7s; }
+.app-card:nth-child(3n) .app-top img, .values .value:nth-child(3) i, .suite-icons img:nth-child(3n) { animation-duration: 3.9s; animation-delay: -.9s; }
+.app-card:nth-child(4n+1) .app-top img, .values .value:nth-child(4) i, .suite-icons img:nth-child(4n+1), .help-card:nth-child(2) i { animation-delay: -2.6s; }
+.app-card:nth-child(5n+3) .app-top img, .suite-icons img:nth-child(5n+3) { animation-duration: 6.1s; }
+.app-card:hover .app-top img, .values .value:hover i, .p-other:hover img, .help-card:hover i, .p-id:hover img { animation: icon-hop .6s ease both; }
+.suite-icons img:hover { animation: icon-hop .6s ease both; }
+
+/* Animated colour in headlines and labels */
+@keyframes hue-run { to { background-position: 200% 0; } }
+.hero h1 em { background: linear-gradient(90deg, var(--brand), #22d3ee, var(--brand-2), #22d3ee, var(--brand)); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; animation: hue-run 9s linear infinite; }
+.section-head .eyebrow, .page-hero .eyebrow, .suite .eyebrow { background: linear-gradient(90deg, var(--brand), #22d3ee, #38bdf8, #22d3ee, var(--brand)); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: hue-run 7s linear infinite; width: fit-content; }
+.product .section-head .eyebrow { background-image: linear-gradient(90deg, rgb(var(--app)), #22d3ee, rgb(var(--app))); }
+.p-sub { background: linear-gradient(90deg, rgb(var(--app)), color-mix(in srgb, rgb(var(--app)) 55%, #22d3ee), rgb(var(--app))); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: hue-run 8s linear infinite; }
+@media (prefers-color-scheme: light) {
+  .section-head .eyebrow, .page-hero .eyebrow, .suite .eyebrow { background-image: linear-gradient(90deg, var(--brand), #0891b2, var(--brand-2), #0891b2, var(--brand)); }
+  .p-sub { background-image: linear-gradient(90deg, rgb(var(--app)), color-mix(in srgb, rgb(var(--app)) 70%, #0e7490), rgb(var(--app))); filter: saturate(1.2) brightness(.8); }
+}
+
+/* Pop in: page headings spring in on load, cards and tiles as they scroll into view, a few at a time */
+@keyframes pop-in { from { opacity: 0; transform: translateY(26px) scale(.9); } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(18px); } }
+.pop :is(.app-card, .values .value, .p-feature, .p-steps li, .p-plan, .p-pay, .p-other, .help-card, .help-block, .dl-row, .suite, .dl, .faq details, .video, .p-watch, .p-theater, .doc-cta):not(.is-in) { opacity: 0; }
+.pop .pop-item.is-in { animation: pop-in .75s cubic-bezier(.2, .9, .3, 1.25) backwards; animation-delay: calc(var(--d, 0) * 75ms); }
+.pop :is(.hero-grid > div:first-child, .p-hero__copy, .page-hero .wrap) > * { animation: rise-in .7s cubic-bezier(.2, .8, .3, 1.15) backwards; }
+.pop :is(.hero-grid > div:first-child, .p-hero__copy, .page-hero .wrap) > :nth-child(2) { animation-delay: 80ms; }
+.pop :is(.hero-grid > div:first-child, .p-hero__copy, .page-hero .wrap) > :nth-child(3) { animation-delay: 160ms; }
+.pop :is(.hero-grid > div:first-child, .p-hero__copy, .page-hero .wrap) > :nth-child(4) { animation-delay: 240ms; }
+.pop :is(.hero-grid > div:first-child, .p-hero__copy, .page-hero .wrap) > :nth-child(n+5) { animation-delay: 320ms; }
+.pop .stage, .pop .p-gallery { animation: pop-in .9s cubic-bezier(.2, .9, .3, 1.2) 150ms backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .app-top img, .values .value i, .p-id img, .suite-icons img, .help-card i, .hero h1 em, .section-head .eyebrow, .page-hero .eyebrow, .suite .eyebrow, .p-sub { animation: none !important; }
+  .app-card::before, .values .value::before, .p-feature::before, .p-plan::before, .help-card::before { display: none; }
+}
+
+/* Wide screens (big monitors and ultrawides): use the width so cards get shorter and more of the catalogue shows
+   on the first screen, instead of a narrow 1200px column in the middle. */
+@media (min-width: 1600px) {
+  .wrap { --wrap: min(1760px, 80vw); }
+  .catalogue { grid-template-columns: repeat(4, 1fr); }
+  .app-card--wide-md { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-rows: auto auto 1fr auto auto; column-gap: var(--sp-2); }
+  .app-card--wide-md > :not(.app-shot) { grid-column: 1; }
+  .app-card--wide-md .app-shot { display: block; grid-column: 2; grid-row: 1 / -1; align-self: center; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left;
+    border-radius: 14px; border: 1px solid var(--line-2); box-shadow: 0 16px 36px rgba(0,0,0,.28); transition: transform .3s; }
+  .app-card--wide-md:hover .app-shot { transform: scale(1.02) rotate(-.4deg); }
+  .hero h1 { max-width: 20ch; }
+  .lead { max-width: 70ch; }
+  .reel { grid-auto-columns: minmax(260px, calc((100% - 3 * var(--sp-2)) / 4)); }
+  .values--3 { grid-template-columns: repeat(3, 1fr); }
+}
+/* Wide and short windows (laptops, ultrawides): the hero scales with the window height so the catalogue starts on
+   the first screen. */
+@media (min-width: 1100px) and (max-height: 1100px) {
+  .hero { padding-block: clamp(20px, 4vh, 72px) clamp(16px, 3vh, 48px); }
+  .hero h1 { font-size: clamp(2.2rem, min(1.4rem + 3.4vw, 7vh), 4.2rem); }
+  .hero .lead { margin-block: clamp(10px, 2vh, 20px) clamp(14px, 2.6vh, 36px); }
+  .hero .trust { margin-top: clamp(12px, 2.4vh, 36px); }
+  .stage { max-width: min(560px, 64vh); }
+  #applications { padding-top: clamp(20px, 3vh, 56px); }
+  #applications .section-head { margin-bottom: clamp(12px, 2vh, 28px); }
+  #applications .chips { margin-bottom: clamp(14px, 2.2vh, 32px); }
+}
+/* Ultrawide: the filter chips sit beside the heading rather than under it */
+@media (min-width: 1600px) {
+  #applications > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--sp-3); align-items: end; }
+  #applications .section-head, #applications .chips { grid-column: auto; }
+  #applications .chips { justify-content: flex-end; margin-bottom: clamp(12px, 2vh, 28px); }
+  #applications .catalogue { grid-column: 1 / -1; }
+}
+/* Ultrawide and short: a wider, landscape hero picture and a one-screen hero, so the first row of apps is in view. */
+@media (min-width: 1600px) and (max-height: 1100px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--sp-4); }
+  .stage { width: min(680px, 66vh); max-width: none; aspect-ratio: 16 / 10; }
+  .stage-shot { inset: 12% 5% 8% 7%; }
+  .hero h1 { max-width: 24ch; font-size: clamp(2.2rem, min(1.4rem + 3.4vw, 6.4vh), 4.2rem); }
+  .hero .lead { max-width: 84ch; }
+  #applications .section-head p { margin-top: 4px; max-width: 90ch; }
+}

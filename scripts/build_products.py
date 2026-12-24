@@ -272,7 +272,7 @@ def build(app, p):
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
 {head}
-<link rel="stylesheet" href="assets/sc.css?v=14">
+<link rel="stylesheet" href="assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: {app["rgb"]}"{android_attr}>
@@ -337,7 +337,7 @@ def build(app, p):
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=6"></script>
+<script src="assets/sc.js?v=7"></script>
 </body>
 </html>
 '''

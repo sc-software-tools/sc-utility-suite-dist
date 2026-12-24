@@ -8,7 +8,8 @@ else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1))o
 else if(/mac/.test(p)||/Macintosh|Mac OS X/.test(u))o="mac";
 else if(/windows/.test(p)||/Windows/.test(u))o="windows";
 else if(/linux|chrome os|chromeos/.test(p)||/Linux|X11|CrOS/.test(u))o="linux";
-if(o)document.documentElement.setAttribute("data-os",o);})();</script>
+if(o)document.documentElement.setAttribute("data-os",o);
+var d=document.documentElement;if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){d.classList.add("pop");setTimeout(function(){if(!d.classList.contains("pop-on"))d.classList.remove("pop");},4000);}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07090f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
@@ -31,7 +32,7 @@ if(o)document.documentElement.setAttribute("data-os",o);})();</script>
   <link rel="apple-touch-icon" href="assets/icons/CreatorForge.png?v=5">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SC Creator Forge", "operatingSystem": "Windows 10, Windows 11, Linux", "applicationCategory": "MultimediaApplication", "description": "Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.", "softwareVersion": "1.2.10", "screenshot": "https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png", "author": {"@type": "Organization", "name": "SC Software", "url": "https://apps.scsoftwarehq.com/"}}</script>
   <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d86223512b7c4da28629d92f74abe2d7"}'></script>
-<link rel="stylesheet" href="assets/sc.css?v=14">
+<link rel="stylesheet" href="assets/sc.css?v=15">
 <link rel="alternate" type="application/atom+xml" title="SC Software app releases" href="https://apps.scsoftwarehq.com/feed.xml">
 </head>
 <body class="product" style="--app: 245, 177, 61" data-android="https://scsoftware.itch.io/sc-creator-forge-for-android">
@@ -102,6 +103,6 @@ d.classList.add("os-ready");})();</script>
   </div>
 </footer>
 <script src="mobile.js?v=4"></script>
-<script src="assets/sc.js?v=6"></script>
+<script src="assets/sc.js?v=7"></script>
 </body>
 </html>
