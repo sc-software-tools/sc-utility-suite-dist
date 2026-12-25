@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-22T13:15:39Z</updated>
+  <updated>2026-12-25T20:33:30Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Pulse Cut 1.1.7</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.1.7"/>
+    <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.1.7</id>
+    <updated>2026-12-25T20:33:30Z</updated>
+    <summary>SC Pulse Cut 1.1.7 for Windows and Linux: a free video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube, with no watermark. Premium (4K and 60 fps export, unlimited layers, every style) unlocks with a licence from https://scsoftware.gumroad.com/l/sc-pulse-cut.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.12</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.12"/>
@@ -209,12 +216,5 @@
     <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.3</id>
     <updated>2026-11-22T11:36:03Z</updated>
     <summary>All seven apps and SC Utility Suite, for Windows (installer or portable ZIP) and Linux (.deb, portable .tar.gz or AppImage). Also on the Microsoft Store and the Snap Store.</summary>
-  </entry>
-  <entry>
-    <title>SC Utility Suite 1.2.2</title>
-    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.2"/>
-    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.2</id>
-    <updated>2026-11-21T17:27:50Z</updated>
-    <summary>All seven apps and SC Utility Suite, for Windows (installer or portable ZIP) and Linux (.deb or portable .tar.gz). Also on the Microsoft Store and the Snap Store.</summary>
   </entry>
 </feed>
