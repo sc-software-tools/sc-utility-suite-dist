@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /stats.html
+Disallow: /media/play/
 Allow: /
 
 Sitemap: https://apps.scsoftwarehq.com/sitemap.xml
