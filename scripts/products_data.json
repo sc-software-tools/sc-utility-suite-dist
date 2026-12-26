@@ -13,11 +13,11 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.1/PulseCut_Setup_v1.2.1.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.2/PulseCut_Setup_v1.2.2.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.1/PulseCut_v1.2.1_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.2/PulseCut_v1.2.2_Portable.zip"
    },
    {
     "label": "Linux (Snap Store)",
@@ -25,11 +25,11 @@
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.1/sc-pulse-cut_1.2.1_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.2/sc-pulse-cut_1.2.2_amd64.deb"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.1/PulseCut-1.2.1-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/pulsecut-v1.2.2/PulseCut-1.2.2-linux-x64.tar.gz"
    }
   ],
   "notes": [

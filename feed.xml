@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-26T05:24:00Z</updated>
+  <updated>2026-12-26T11:19:05Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Pulse Cut 1.2.2</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.2.2"/>
+    <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.2.2</id>
+    <updated>2026-12-26T11:19:05Z</updated>
+    <summary>SC Pulse Cut 1.2.2 for Windows and Linux: a free video editor for TikTok, YouTube Shorts, Instagram Reels and YouTube, with no watermark. Premium (4K and 60 fps export, unlimited layers, every style) unlocks with a licence from https://scsoftware.gumroad.com/l/sc-pulse-cut.</summary>
+  </entry>
   <entry>
     <title>SC Pulse Cut 1.2.1</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.2.1"/>
@@ -209,12 +216,5 @@
     <id>https://apps.scsoftwarehq.com/#release-expansion-v1.2.2</id>
     <updated>2026-11-22T18:36:52Z</updated>
     <summary>SC Creator Forge, SC FileFlow, SC PaperTrail and SC ROM &amp; Disc Smith 1.2.2 for Windows and Linux.</summary>
-  </entry>
-  <entry>
-    <title>SC Creator Forge, FileFlow, PaperTrail and ROM &amp; Disc Smith 1.2.1</title>
-    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.1"/>
-    <id>https://apps.scsoftwarehq.com/#release-expansion-v1.2.1</id>
-    <updated>2026-11-22T17:27:15Z</updated>
-    <summary>SC Creator Forge, SC FileFlow, SC PaperTrail and SC ROM &amp; Disc Smith 1.2.1 for Windows and Linux.</summary>
   </entry>
 </feed>
