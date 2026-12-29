@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-29T19:43:04Z</updated>
+  <updated>2026-12-29T22:40:00Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.15</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.15"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.15</id>
+    <updated>2026-12-29T22:40:00Z</updated>
+    <summary>USB Flasher fixes found by the crash reports: USB drives show up again on older Linux versions, and when an image is bigger than the drive or an ISO needs a different write mode, the app now says so plainly before anything is erased.</summary>
+  </entry>
   <entry>
     <title>SC Software paid desktop apps 1.2.12</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.12"/>
