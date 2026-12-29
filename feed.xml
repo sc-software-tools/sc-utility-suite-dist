@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-26T11:19:05Z</updated>
+  <updated>2026-12-29T14:51:32Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.13</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.13"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.13</id>
+    <updated>2026-12-29T14:51:32Z</updated>
+    <summary>If something goes wrong, the apps can send an anonymous crash report so the problem gets fixed quickly. You can turn this off in Settings. USB Flasher is more reliable on the newest Windows versions.</summary>
+  </entry>
   <entry>
     <title>SC Pulse Cut 1.2.2</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.2.2"/>
