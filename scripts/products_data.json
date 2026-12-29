@@ -943,7 +943,7 @@
  },
  "sc-pulse-studio": {
   "page": "pulse-studio.html",
-  "head": "<title>Pulse Studio: Your next song, in minutes | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"keywords\" content=\"offline music studio, beat maker, loops, drum machine, piano roll, step sequencer, midi\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"Pulse Studio\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\", \"softwareVersion\": \"1.2.11\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>Pulse Studio: Your next song, in minutes | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"keywords\" content=\"offline music studio, beat maker, loops, drum machine, piano roll, step sequencer, midi\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/pulse-studio.html\">\n  <meta property=\"og:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"Pulse Studio: Your next song, in minutes | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PulseStudio.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"Pulse Studio\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Build a full song in minutes from 390 loops in 17 styles, then make it yours with pads, piano roll, mixer and effects.\", \"softwareVersion\": \"1.2.12\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PulseStudio.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Music production · Pulse Studio",
   "h1": "Your next song, in minutes.",
   "sub": "Make music from ready-made loops, live pads and your own ideas",
@@ -959,23 +959,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PulseStudio_Setup_v1.2.11.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PulseStudio_Setup_v1.2.12.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PulseStudio_v1.2.11_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PulseStudio_v1.2.12_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/sc-pulse-studio_1.2.11_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/sc-pulse-studio_1.2.12_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PulseStudio-1.2.11-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PulseStudio-1.2.12-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PulseStudio-1.2.11-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PulseStudio-1.2.12-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
@@ -1124,7 +1124,7 @@
  },
  "sc-creator-forge": {
   "page": "creator-forge.html",
-  "head": "<title>SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"keywords\" content=\"youtube thumbnail maker, social media image sizes, shorts video\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC Creator Forge\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\", \"softwareVersion\": \"1.2.11\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"keywords\" content=\"youtube thumbnail maker, social media image sizes, shorts video\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/creator-forge.html\">\n  <meta property=\"og:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC Creator Forge: Every size you need, in one batch | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/CreatorForge.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC Creator Forge\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"MultimediaApplication\", \"description\": \"Turn videos, photos and audio into thumbnails, social artwork, MP4s and clean audio in one batch, on your PC.\", \"softwareVersion\": \"1.2.12\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/CreatorForge.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Creators · SC Creator Forge",
   "h1": "Every size you need, in one batch.",
   "sub": "Thumbnails, social artwork, MP4s and clean audio in one batch",
@@ -1140,23 +1140,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/CreatorForge_Setup_v1.2.11.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/CreatorForge_Setup_v1.2.12.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/CreatorForge_v1.2.11_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/CreatorForge_v1.2.12_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/sc-creator-forge_1.2.11_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/sc-creator-forge_1.2.12_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/CreatorForge-1.2.11-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/CreatorForge-1.2.12-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/CreatorForge-1.2.11-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/CreatorForge-1.2.12-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
@@ -1548,7 +1548,7 @@
  },
  "sc-paper-trail": {
   "page": "receipt-organizer.html",
-  "head": "<title>SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"keywords\" content=\"receipt organiser, searchable pdf, scan invoices offline\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC PaperTrail\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"BusinessApplication\", \"description\": \"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\", \"softwareVersion\": \"1.2.11\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"keywords\" content=\"receipt organiser, searchable pdf, scan invoices offline\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/receipt-organizer.html\">\n  <meta property=\"og:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC PaperTrail: Find any receipt in seconds | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/PaperTrail.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC PaperTrail\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"BusinessApplication\", \"description\": \"Turn scanned receipts, invoices and letters into searchable PDFs, pick out the important details and find any document fast.\", \"softwareVersion\": \"1.2.12\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/PaperTrail.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Paperwork · SC PaperTrail",
   "h1": "Find any receipt in seconds.",
   "sub": "Searchable PDFs of your receipts, invoices and letters",
@@ -1564,23 +1564,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PaperTrail_Setup_v1.2.11.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PaperTrail_Setup_v1.2.12.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PaperTrail_v1.2.11_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PaperTrail_v1.2.12_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/sc-paper-trail_1.2.11_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/sc-paper-trail_1.2.12_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PaperTrail-1.2.11-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PaperTrail-1.2.12-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/PaperTrail-1.2.11-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/PaperTrail-1.2.12-linux-x64.tar.gz"
    }
   ],
   "notes": [
@@ -1962,7 +1962,7 @@
  },
  "sc-file-flow": {
   "page": "file-organizer.html",
-  "head": "<title>SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"keywords\" content=\"file organiser, tidy downloads folder, sort files automatically\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/FileFlow.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/FileFlow.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC FileFlow\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\", \"softwareVersion\": \"1.2.11\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"keywords\" content=\"file organiser, tidy downloads folder, sort files automatically\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/file-organizer.html\">\n  <meta property=\"og:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC FileFlow: Tidy folders with your own rules | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/FileFlow.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/FileFlow.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC FileFlow\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Tidy messy folders with your own rules. Preview every move first, undo any batch, and recover safely after a crash.\", \"softwareVersion\": \"1.2.12\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/FileFlow.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Files · SC FileFlow",
   "h1": "Tidy folders with your own rules.",
   "sub": "Sort folders with your own rules, with preview, undo and recovery",
@@ -1978,23 +1978,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/FileFlow_Setup_v1.2.11.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/FileFlow_Setup_v1.2.12.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/FileFlow_v1.2.11_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/FileFlow_v1.2.12_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/sc-file-flow_1.2.11_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/sc-file-flow_1.2.12_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/FileFlow-1.2.11-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/FileFlow-1.2.12-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/FileFlow-1.2.11-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/FileFlow-1.2.12-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
@@ -2637,7 +2637,7 @@
  },
  "sc-rom-disc-smith": {
   "page": "chd-converter.html",
-  "head": "<title>SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"keywords\" content=\"chd converter, iso to chd, bin cue to chd, verify chd\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC ROM & Disc Smith\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\", \"softwareVersion\": \"1.2.11\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
+  "head": "<title>SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux</title>\n  <meta name=\"description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"keywords\" content=\"chd converter, iso to chd, bin cue to chd, verify chd\">\n  <meta name=\"robots\" content=\"index, follow, max-image-preview:large\">\n  <meta name=\"author\" content=\"SC Software\">\n  <link rel=\"canonical\" href=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:url\" content=\"https://apps.scsoftwarehq.com/chd-converter.html\">\n  <meta property=\"og:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta property=\"og:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta property=\"og:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"SC ROM &amp; Disc Smith: Shrink disc images. Prove they&#x27;re intact | Windows &amp; Linux\">\n  <meta name=\"twitter:description\" content=\"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\">\n  <meta name=\"twitter:image\" content=\"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\">\n  <link rel=\"icon\" type=\"image/png\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <link rel=\"apple-touch-icon\" href=\"assets/icons/RomDiscSmith.png?v=5\">\n  <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SC ROM & Disc Smith\", \"operatingSystem\": \"Windows 10, Windows 11, Linux\", \"applicationCategory\": \"UtilitiesApplication\", \"description\": \"Shrink your emulator game disc images to compact CHD files, check every byte, and convert them back when you need to.\", \"softwareVersion\": \"1.2.12\", \"screenshot\": \"https://apps.scsoftwarehq.com/assets/screenshots/RomDiscSmith.png\", \"author\": {\"@type\": \"Organization\", \"name\": \"SC Software\", \"url\": \"https://apps.scsoftwarehq.com/\"}}</script>\n  <!-- Cloudflare Web Analytics: cookieless, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"d86223512b7c4da28629d92f74abe2d7\"}'></script>",
   "eyebrow": "Retro gaming · SC ROM & Disc Smith",
   "h1": "Shrink disc images. Prove they're intact.",
   "sub": "Shrink game disc images to CHD, check them and convert them back",
@@ -2653,23 +2653,23 @@
    },
    {
     "label": "Windows installer (.exe)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/RomDiscSmith_Setup_v1.2.11.exe"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/RomDiscSmith_Setup_v1.2.12.exe"
    },
    {
     "label": "Windows portable (.zip)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/RomDiscSmith_v1.2.11_Portable.zip"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/RomDiscSmith_v1.2.12_Portable.zip"
    },
    {
     "label": "Linux (.deb)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/sc-rom-disc-smith_1.2.11_amd64.deb"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/sc-rom-disc-smith_1.2.12_amd64.deb"
    },
    {
     "label": "Linux (AppImage)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/RomDiscSmith-1.2.11-x86_64.AppImage"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/RomDiscSmith-1.2.12-x86_64.AppImage"
    },
    {
     "label": "Linux (.tar.gz)",
-    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.11/RomDiscSmith-1.2.11-linux-x64.tar.gz"
+    "href": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/expansion-v1.2.12/RomDiscSmith-1.2.12-linux-x64.tar.gz"
    },
    {
     "label": "Snap Store",
