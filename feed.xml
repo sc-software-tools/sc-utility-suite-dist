@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-30T20:10:16Z</updated>
+  <updated>2026-12-30T21:30:00Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.17</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.17"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.17</id>
+    <updated>2026-12-30T21:30:00Z</updated>
+    <summary>Better crash reports: when something goes wrong, the anonymous report says which part of the app was in use, whether it closed, and which Windows or Linux version it was. Nothing personal is sent, and reports can be turned off in Settings.</summary>
+  </entry>
   <entry>
     <title>SC Software paid desktop apps 1.2.13</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.13"/>
