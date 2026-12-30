@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-29T22:40:00Z</updated>
+  <updated>2026-12-30T10:29:57Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.16</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.16"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.16</id>
+    <updated>2026-12-30T10:29:57Z</updated>
+    <summary>USB Flasher: Windows 10 and Windows 11 installer ISOs now make a bootable USB drive in "ISO files" mode, on Windows and on Linux, including ISOs with a Windows image bigger than 4 GB. Images that can't be used get a plain message instead of a crash report.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.15</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.15"/>
