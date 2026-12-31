@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2026-12-31T12:00:00Z</updated>
+  <updated>2026-12-31T18:00:00Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.19</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.19"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.19</id>
+    <updated>2026-12-31T18:00:00Z</updated>
+    <summary>USB Flasher now ejects the drive itself after flashing and says it's safe to unplug. For Linux images it explains that Windows can't read the stick and that you should press Cancel if Windows offers to format it.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.18</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.18"/>
