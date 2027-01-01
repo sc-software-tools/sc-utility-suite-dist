@@ -394,6 +394,10 @@
    "Yes. Every app has an Android version on <a href=\"https://scsoftware.itch.io/\" target=\"_blank\" rel=\"noopener\">itch.io</a>. You pay once and get the full app. Each app's page links straight to it."
   ],
   [
+   "Can I use my key on more than one computer?",
+   "Yes. One Gumroad licence key works on up to 10 computers at once, Windows and Linux mixed. Reinstalling on the same computer never uses up a place, and you can see and remove computers from inside the app. Copies from the Microsoft Store or Google Play unlock through the store instead. <a href=\"support.html#licence-keys\">More about licence keys</a>."
+  ],
+  [
    "Are my files uploaded anywhere?",
    "No. File processing happens on your PC. Pro purchases and activation contact Microsoft Store or Gumroad; standalone activation initially needs an internet connection. The desktop apps do not run background analytics. This website uses GoatCounter for page views and download/Store-link click counts."
   ],
