@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2027-01-01T10:45:22Z</updated>
+  <updated>2027-01-01T12:24:17Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Pulse Cut 1.2.6</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.2.6"/>
+    <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.2.6</id>
+    <updated>2027-01-01T12:24:17Z</updated>
+    <summary>SC Pulse Cut 1.2.6 for Windows and Linux. Fixed: the app could close when you pressed Play or added a clip from the Library after placing several videos one after another. Projects saved with clips on top of each other now open, with the clips moved apart and nothing removed.</summary>
+  </entry>
   <entry>
     <title>SC Software paid desktop apps 1.2.14</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.14"/>
