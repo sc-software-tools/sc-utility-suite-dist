@@ -1,0 +1,62 @@
+name: Licence Alerts
+
+# Reads the licence server's abuse alerts (a key added on more than 10 computers in 30 days, or more than 3 removals
+# in a day) and opens one issue per alert, so GitHub emails the owner. The server clears them once read (?ack=1).
+# An issue holds no key and nothing personal: app, product id, counts, the first 6 characters of the key's hash, time.
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: licence-alerts
+  cancel-in-progress: false
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read alerts and open issues
+        env:
+          STATS_UPLOAD_TOKEN: ${{ secrets.STATS_UPLOAD_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ -z "${STATS_UPLOAD_TOKEN}" ]; then echo "STATS_UPLOAD_TOKEN is not set, nothing to do."; exit 0; fi
+          code=$(curl -sS -o alerts.json -w '%{http_code}' --max-time 30 \
+            -H "Authorization: Bearer ${STATS_UPLOAD_TOKEN}" \
+            "https://sc-stats.sc-developer.workers.dev/api/licence/alerts?ack=1")
+          if [ "$code" != "200" ]; then echo "Licence server answered HTTP $code."; exit 1; fi
+          count=$(jq '.alerts | length' alerts.json)
+          echo "Alerts: $count"
+          jq -c '.alerts[]' alerts.json | while read -r a; do
+            app=$(jq -r '.app // "" | if . == "" then "unknown app" else . end' <<<"$a")
+            product=$(jq -r '.product // ""' <<<"$a")
+            hash=$(jq -r '.hash // ""' <<<"$a")
+            reason=$(jq -r '.reason // ""' <<<"$a")
+            adds=$(jq -r '.adds_30d // 0' <<<"$a")
+            removes=$(jq -r '.removes_24h // 0' <<<"$a")
+            active=$(jq -r '.devices_active // 0' <<<"$a")
+            time=$(jq -r '.time // ""' <<<"$a")
+            body=$(printf '%s\n' \
+              "The licence server flagged a key that may be shared." \
+              "" \
+              "- App: ${app}" \
+              "- Product id: ${product}" \
+              "- Key hash (first 6): ${hash}" \
+              "- Reason: ${reason}" \
+              "- Computers added in the last 30 days: ${adds}" \
+              "- Removals in the last 24 hours: ${removes}" \
+              "- Computers active now: ${active}" \
+              "- Time (UTC): ${time}" \
+              "" \
+              "To see the computers on this key, list the LICENCES keys in the sc-stats Worker that start with k:${hash} (see the sc-stats-worker README, section Licences).")
+            gh issue create --title "Licence alert: ${app}, key ${hash}" --body "$body"
+          done
+          rm -f alerts.json
