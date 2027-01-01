@@ -4,9 +4,23 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2027-01-01T10:00:00Z</updated>
+  <updated>2027-01-01T10:45:22Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Software paid desktop apps 1.2.14</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/expansion-v1.2.14"/>
+    <id>https://apps.scsoftwarehq.com/#release-expansion-v1.2.14</id>
+    <updated>2027-01-01T10:45:22Z</updated>
+    <summary>SC Creator Forge, SC FileFlow, SC PaperTrail, SC ROM &amp; Disc Smith and Pulse Studio 1.2.14 for Windows and Linux. One licence key now works on up to 10 computers at the same time, and the app no longer asks for your licence key again after 30 days.</summary>
+  </entry>
+  <entry>
+    <title>SC Pulse Cut 1.2.5</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/pulsecut-v1.2.5"/>
+    <id>https://apps.scsoftwarehq.com/#release-pulsecut-v1.2.5</id>
+    <updated>2027-01-01T10:45:22Z</updated>
+    <summary>SC Pulse Cut 1.2.5 for Windows and Linux. A Premium licence key now works on up to 10 computers at the same time, and the app no longer asks for your key again after 30 days.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.21</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.21"/>
