@@ -4,9 +4,16 @@
   <subtitle>New versions of SC Software's offline apps for Windows, Linux and Android</subtitle>
   <link href="https://apps.scsoftwarehq.com/feed.xml" rel="self"/>
   <link href="https://apps.scsoftwarehq.com/"/>
-  <updated>2027-01-02T12:00:00Z</updated>
+  <updated>2027-01-02T18:00:00Z</updated>
   <id>https://apps.scsoftwarehq.com/</id>
   <author><name>SC Software</name><uri>https://scsoftwarehq.com/</uri></author>
+  <entry>
+    <title>SC Utility Suite 1.2.24</title>
+    <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.24"/>
+    <id>https://apps.scsoftwarehq.com/#release-suite-v1.2.24</id>
+    <updated>2027-01-02T18:00:00Z</updated>
+    <summary>Opens faster on slower computers, and clicking the icon again while it starts no longer opens extra copies.</summary>
+  </entry>
   <entry>
     <title>SC Utility Suite 1.2.23</title>
     <link href="https://github.com/sc-software-tools/sc-utility-suite-dist/releases/tag/suite-v1.2.23"/>
